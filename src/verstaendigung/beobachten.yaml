@@ -44,7 +44,7 @@ blocks:
       - type: figure
         image: images/hund-unterwuerfig.webp
         alt: "Schwarz-weiße Zeichnung eines Hundes von der Seite. Die Vorderbeine liegen flach am Boden, der Hinterkörper ist hoch, der Kopf ist nach oben gestreckt, die Ohren hängen und die Rute ist gebogen und hängt tief."
-        caption: "Derselbe Hund noch einmal (1872). Darwin nannte diese Haltung „demütig und zugewandt“. Das ist seine Deutung."
+        caption: "Derselbe Hund noch einmal (1872)."
         source: "Wikimedia Commons, File:Expression_of_the_Emotions_Figure_6.png (https://commons.wikimedia.org/wiki/File:Expression_of_the_Emotions_Figure_6.png); in Graustufen umgewandelt, verkleinert, als WebP gespeichert"
         author: Briton Riviere (Zeichnung für Charles Darwin, 1872)
         licence: gemeinfrei
@@ -63,7 +63,7 @@ blocks:
               „Der Hund droht.“ Bei einer Deutung irrst du dich leichter als bei einer genauen Beobachtung.
               Darum kommt die Beobachtung zuerst. Dein Protokoll bekommt eine dritte Spalte: die **Signalart**. Sie sagt, auf welchem Weg ein Tier etwas zeigt, hier durch seine Körperhaltung. Laute, Farben, Düfte und Tänze kommen auf den nächsten Seiten dazu.
               Sagst du „Mika lächelt“, deutest du ihn wie einen Menschen. Das nennt man **vermenschlichen**. Ein Hund hat ein anderes Gesicht
-              als ein Mensch und zeigt damit andere Dinge.
+              als ein Mensch.
           - type: definition
             term: Beobachtung
             explanation: Eine Beobachtung sagt, was du siehst oder hörst, ohne zu erklären, warum.
@@ -80,7 +80,7 @@ blocks:
           - type: text
             text: |
               Ein Tier sendet ein **Signal**, wenn es etwas zeigt, das ein anderes Tier wahrnimmt und versteht. Das Tier, das zeigt,
-              ist der **Sender**. Das Tier, das wahrnimmt, ist der **Empfänger**. Beim Hund gehört zu jedem Teil ein Bau, eine
+              ist der **Sender**. Das Tier, das wahrnimmt, ist der **Empfänger**. Bei Mikas Drohhaltung ist Mika der Sender und der fremde Hund der Empfänger. Beim Hund gehört zu jedem Teil ein Bau, eine
               Aufgabe und ein Grund:
           - type: labelled-figure
             image: images/hund-drohend.webp
@@ -109,15 +109,12 @@ blocks:
                 vor allem, dass der Hund erregt, also aufgeregt, ist. Ob er sich freut oder angespannt ist, sagt erst die Haltung des ganzen Körpers.
               - **Körperhaltung:** Muskeln halten Rumpf und Beine. Sind die Beine gestreckt und das Gewicht
                 vorn, ist der Hund bereit, loszuspringen. Duckt er sich mit gebeugten Beinen nach unten, kann er nicht sofort
-                zuspringen. Das sieht ein anderer Hund. Meist ist ein geduckter Hund unsicher oder ängstlich. Halte dann Abstand.
+                zuspringen. Das sieht ein anderer Hund. Meist ist ein geduckter Hund unsicher oder ängstlich. Halte dann Abstand. Ist der Körper locker, ist der Hund weder auf Streit noch auf Flucht vorbereitet.
               - **Maul:** Die Lefzen sind die Lippen des Hundes. Sie können sich zurückziehen, dann werden die Zähne sichtbar. Weil Zähne seine Waffe sind, heißt
                 das für den anderen: Ich kann beißen.
               - **Spielverbeugung:** Der Hund senkt den Vorderkörper tief, das Hinterteil bleibt oben, die Rute wedelt locker, das Maul
                 ist offen. Er hüpft oft hin und her. Er zeigt es kurz vor einem Spiel oder mitten darin. Weil seine Beine locker
                 bleiben und er sofort wieder aufspringen kann, versteht der andere: Ich will spielen.
-              - **Entspannt:** Der Körper ist locker, die Rute liegt in Verlängerung des Rückens und schwingt weit, die Ohren sind
-                weich. Weil der Körper nicht gespannt ist, ist der Hund nicht auf Streit oder Flucht vorbereitet. Ob er sich dabei freut,
-                ist eine Deutung.
           - type: note
             title: "Das Protokoll der Klasse 6b, Zeile 1, zu Mikas Drohhaltung"
             blocks:
@@ -223,8 +220,8 @@ blocks:
         pairs:
           - left: Vorderkörper tief, Hinterteil oben, Rute wedelt locker, Mika hüpft hin und her
             right: Mika fordert zum Spielen auf
-          - left: Ohren nach vorn, Blick starr zur Tür, Körper still
-            right: Mika achtet auf etwas an der Tür
+          - left: Ohren nach vorn, Blick starr auf einen Punkt im Gras, Körper still
+            right: Mika achtet gespannt auf etwas
           - left: Ohren flach, Körper locker, Rute wedelt weit
             right: Mika begrüßt freundlich
           - left: Rute steil hoch, Haare im Nacken gesträubt, Körper steif
