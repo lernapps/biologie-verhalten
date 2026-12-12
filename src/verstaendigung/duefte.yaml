@@ -1,0 +1,175 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Düfte als Signale
+description: "Erklären, warum ein Duft ein Signal ist, das bleibt, und wie Hundenase und Ameisenfühler gebaut sind."
+competencies: [tierkommunikation]
+scope: |
+  Ein Duftstoff ist ein winziger Stoff, den ein Tier mit dem Riechsinn wahrnimmt. Ein Duft braucht keine Sicht und bleibt
+  zurück, wenn der Sender fort ist, aber er wirkt nicht sofort und verfliegt mit der Zeit. Der Hund markiert Gegenstände mit
+  Duft und liest die Zeichen anderer Hunde. Seine Riechschleimhaut ist in Falten gelegt und hat viele Millionen Riechzellen
+  mehr als beim Menschen. Schnüffeln bringt mehr Duft zur Schleimhaut. Die Ameise legt eine Duftspur zum Futter, ihre Fühler
+  tragen Riechzellen. Ohne Nachlegen verfliegt die Spur. Eine Deutung bleibt offen, wenn die Beobachtung nicht reicht.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Mika bleibt auf dem Heimweg an einem Pfosten stehen und schnüffelt lange. Niemand sieht und hört dort etwas. Was
+          erfährt er? Nach dieser Seite kannst du erklären, warum ein Duft ein Signal sein kann, das bleibt, und wie die Nase
+          eines Hundes und die Fühler einer Ameise dafür gebaut sind.
+  - type: section
+    id: einstieg
+    title: Erst beschreiben
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Beobachte aus der Ferne einen Hund auf dem Gehweg, ohne ihn zu stören. Zähl, wie lange er an einer Stelle
+              schnüffelt. Schreib nur auf, was du siehst.
+      - type: figure
+        image: images/ameise-fuehler.webp
+        alt: "Eine rote Waldameise mit dunklem Hinterleib läuft auf einem trockenen Blatt. Vom Kopf gehen zwei lange dünne Fühler nach vorn, der obere ist nach oben gebogen und der untere nach unten."
+        caption: "Eine Rote Waldameise. Beschreib, was du am Kopf siehst."
+        source: "iNaturalist-Beobachtung 164495603, https://www.inaturalist.org/observations/164495603; verkleinert, als WebP gespeichert"
+        author: iNaturalist-Nutzer (CC0, ohne Namensnennung)
+        licence: CC0-1.0
+  - type: section
+    id: erklaerung
+    title: Wie Duft zum Signal wird
+    blocks:
+      - type: section
+        id: duft
+        title: Duft bleibt, wenn der Sender weg ist
+        blocks:
+          - type: text
+            text: |
+              Ein **Duftstoff** ist ein winziger Stoff in der Luft oder auf dem Boden, den ein Tier mit dem Riechsinn wahrnimmt.
+              Ein Hund setzt ein paar Tropfen Urin an einen Pfosten. Das ist ein Duftzeichen: Es bleibt dort, auch wenn der Hund
+              längst fort ist. Ein anderer Hund liest es später. Weil ein Duft zurückbleibt und keine Sicht braucht, passt er zum
+              Markieren eines Gebiets und wirkt auch im Dunkeln. Dafür wirkt er nicht sofort. Er braucht Zeit, bis er ankommt,
+              und er verfliegt nach einiger Zeit.
+      - type: section
+        id: hundenase
+        title: Die Nase des Hundes
+        blocks:
+          - type: text
+            text: |
+              Tief in der Hundenase liegt die Riechschleimhaut, eine feuchte Haut mit vielen Riechzellen. Sie ist in Falten
+              gelegt, darum hat sie viel Fläche, so wie ein zusammengeknülltes Handtuch mehr Platz einnimmt als ein glattes. Der Vergleich
+              hinkt: Die Falten fangen Duftteilchen, kein Wasser. Auf viel Fläche sitzen viel mehr Riechzellen. Ein Hund hat
+              Schätzungen zufolge mehr als hundert Millionen, ein Mensch nur einige Millionen. Weil nur wenige Duftteilchen in der
+              Luft sind, fängt ein Hund mit mehr Riechzellen mehr davon. Bei Hunden mit langer Schnauze hat die Schleimhaut mehr
+              Platz, bei Hunden mit sehr kurzer Schnauze weniger. Beim Schnüffeln atmet der Hund kurz und schnell ein. Das wirbelt Luft
+              nach oben zur Schleimhaut, sodass mehr Duft ankommt.
+          - type: figure
+            image: images/hund-nase.webp
+            alt: "Das Gesicht eines Hundes von vorn. Das Fell ist braun mit hellerem Muster, die Augen sind bernsteinfarben und die Nase ist dunkel und glänzend."
+            caption: "Die Nase eines Hundes. Die Riechschleimhaut sitzt innen und ist von außen nicht zu sehen."
+            source: "iNaturalist-Beobachtung 382216141, https://www.inaturalist.org/observations/382216141; verkleinert, als WebP gespeichert"
+            author: Donsky
+            licence: CC-BY-4.0
+      - type: section
+        id: ameise
+        title: Die Fühler der Ameise
+        blocks:
+          - type: text
+            text: |
+              Eine Ameise hat zwei **Fühler** am Kopf. Auf ihnen sitzen viele Riechzellen. Die Ameise hält sie vor sich und bewegt
+              sie am Boden, so riecht sie, wo sie hinläuft. Findet sie Futter, legt sie auf dem Heimweg einen Duftstoff auf den Boden. Andere
+              Ameisen riechen die Spur mit den Fühlern und laufen ihr nach. Wenn viele Ameisen laufen, wird die Spur stärker. Legt niemand
+              nach, verfliegt der Duft, und die Spur verschwindet. Weil das so ist, führt eine alte Spur nicht für immer zu einer leeren Stelle.
+          - type: note
+            title: "Das Protokoll der Klasse 6b, Zeilen 7 und 8"
+            blocks:
+              - type: text
+                text: |
+                  - **Zeile 7, Beobachtung:** Mika bleibt am Pfosten stehen und schnüffelt lange. **Deutung:** Er liest Duftzeichen anderer Hunde, ob sie ihm etwas bedeuten, ist offen. **Signalart:** Duft.
+                  - **Zeile 8, Beobachtung:** Ameisen laufen hintereinander, die Fühler berühren den Boden. **Deutung:** Sie folgen einer Duftspur. **Signalart:** Duft.
+          - type: definition
+            term: Duftstoff
+            explanation: "Ein Duftstoff ist ein winziger Stoff, den ein Tier mit dem Riechsinn wahrnimmt und der ein Signal sein kann."
+          - type: definition
+            term: Fühler
+            explanation: Fühler sind dünne Anhänge am Kopf von Insekten. Sie tragen Zellen, mit denen das Tier riecht und tastet.
+          - type: note
+            title: Merke
+            blocks:
+              - type: text
+                text: "Ein Duft bleibt zurück und braucht keine Sicht, aber er wirkt langsam und verfliegt."
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: ameisen-leer
+        text: Eine Ameisenstraße führt zu einem Apfelstück. Menschen tragen den Apfel am Abend weg. Was geschieht mit der Straße in den nächsten Stunden?
+        options:
+          - text: Erst laufen noch viele hin, dann löst sich die Spur auf.
+            correct: true
+            info: Richtig. Ohne frischen Duft verfliegt die Spur. Dann folgen immer weniger Ameisen.
+          - text: Die Straße bleibt für immer bestehen, weil der Duft bleibt.
+            correct: false
+            info: Der Duft verfliegt, wenn niemand nachlegt. Die Spur verschwindet mit der Zeit.
+          - text: Die Ameisen sehen den leeren Platz und gehen von selbst fort.
+            correct: false
+            info: Ameisen verlassen sich beim Laufen vor allem auf den Duft, nicht auf das Sehen. Der Duft führt sie.
+          - text: Die Ameisen rufen laut, wo das Futter war, und halten die Straße.
+            correct: false
+            info: Ameisen verständigen sich hier mit Duft, nicht mit Rufen.
+        explanation: Weil die Spur aus Duft besteht und der verfliegt, hält sie sich nur, solange Ameisen nachlegen. Ohne Futter hören sie damit auf.
+      - type: single-choice
+        id: mops-nase
+        text: Ein Mops hat eine sehr kurze, flache Schnauze, ein Schäferhund eine lange. Was ist deshalb wahrscheinlich bei der Suche nach einer Duftspur?
+        options:
+          - text: Der Mops riecht genauso gut, denn jeder Hund hat dieselbe Nase.
+            correct: false
+            info: Die Länge der Schnauze bestimmt, wie viel Platz die Riechschleimhaut hat. Das ist bei Hunden verschieden.
+          - text: Der Schäferhund hat mehr Platz für Schleimhaut und riecht eher besser.
+            correct: true
+            info: Richtig. Mehr Platz heißt mehr Fläche und mehr Riechzellen. Das ist ein Bau, der zur Aufgabe passt.
+          - text: Der Mops riecht besser, denn seine Nase liegt näher am Boden.
+            correct: false
+            info: Wie nah die Nase am Boden ist, ändert die Zahl der Riechzellen nicht.
+          - text: Der Schäferhund riecht schlechter, denn eine lange Nase ist zu weit vom Gehirn.
+            correct: false
+            info: Die Länge der Nase macht den Weg zum Gehirn nicht schlechter. Mehr Schleimhaut bedeutet mehr Riechzellen.
+        explanation: Auf mehr Fläche sitzen mehr Riechzellen, sie fangen mehr Duftteilchen. Darum riecht ein Hund mit langer Schnauze meist besser.
+      - type: open-task
+        id: duft-oder-ruf
+        task: "Erkläre in zwei Sätzen, warum ein Duft gut zum Markieren eines Reviers passt, aber schlecht, um schnell vor einem Fuchs zu warnen."
+        points:
+          - text: "Ein Duft bleibt zurück, auch wenn der Sender fort ist, und braucht keine Sicht. Darum passt er zum Markieren."
+            source: "/verstaendigung/duefte/#erklaerung"
+          - text: "Ein Duft wirkt nicht sofort. Zum schnellen Warnen ist ein Ruf besser."
+            source: "/verstaendigung/duefte/#erklaerung"
+        solution: |
+          Ein Duft bleibt am Ort zurück, auch wenn der Sender längst fort ist, darum eignet er sich zum Markieren. Er wirkt aber
+          nicht sofort, darum warnt ein Ruf schneller vor einem Fuchs.
+      - type: single-choice
+        id: pfosten-deutung
+        text: "Selin sieht, dass Mika lange an einem Pfosten schnüffelt. Sie schreibt in die Spalte „Deutung“: „Mika liest eine Nachricht von seinem Freund Rex.“ Wie beurteilst du das?"
+        options:
+          - text: Das ist richtig, denn Hunde schreiben sich Nachrichten.
+            correct: false
+            info: Hunde schreiben nicht. Ein Duftzeichen ist ein Signal, aber keine Nachricht mit Wörtern.
+          - text: Das ist falsch, denn Mika riecht am Pfosten gar nichts.
+            correct: false
+            info: Mika kann am Pfosten Duft wahrnehmen. Das Schnüffeln ist beobachtet, nur die Deutung ist offen.
+          - text: Das lässt sich nicht beurteilen, denn Düfte kann man nicht deuten.
+            correct: false
+            info: Man kann Düfte deuten, wenn man sagt, wie sicher man ist. Die Beobachtung gibt eine Vermutung.
+          - text: Er liest wohl Duftzeichen, wessen, ist offen; „Rex“ ist geraten.
+            correct: true
+            info: Richtig. Dass er einen Duft prüft, ist wahrscheinlich. Von wem er ist und was er bedeutet, weiß man nicht.
+        explanation: Das Schnüffeln ist beobachtet, was Mika dabei erfährt, ist eine Deutung. Einen Namen wie „Rex“ kann man nicht beobachten.
+  - type: section
+    id: ausblick
+    title: Vom Duft zum Tanz
+    blocks:
+      - type: text
+        text: |
+          Düfte, Laute, Farben und Haltungen zeigen alle etwas. Eine letzte Verständigung der Klasse 6b findet in einem Bienenstock
+          statt, hinter Glas. Auf der nächsten Seite entschlüsselst du, was ein Tanz der Bienen zeigt.
