@@ -230,16 +230,17 @@ page, which a link. -->
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite beobachten: Bilder (Darwin Abb. 5/6 nach src/images mit Nachweis), Text mit Struktur-Funktion, Beobachtungsprotokoll, 4+ Übungen nach Nachtrag 4; Tabelle struktur-funktion.md anlegen
+- [x] Musterseite beobachten: Bilder (Darwin Abb. 5/6 nach src/images mit Nachweis), Text mit Struktur-Funktion, Beobachtungsprotokoll, 4+ Übungen nach Nachtrag 4; Tabelle struktur-funktion.md anlegen
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster (erst beschreiben, dann deuten; Protokoll als Liste; Bau, Aufgabe, Grund; offene Deutung, wo die Wissenschaft sie offen lässt). Teilen: beobachten und spielen-oder-drohen. Danach einmal den Fachprüfer (nur Übungen, Nachtrag 4 und 7) über beide Seiten, bevor sehen-und-hoeren gebaut wird. Offene Deutung bei Graugans, Stichling, Bienen durchhalten (was sieht man, was schließt man, wie sicher). Steckbrief von #406 für Tierkarten, Feld Signale darf ergänzt werden.
 - [ ] Seite sehen-und-hoeren (Graugans, Stichling, Laute und Farben) mit Bildern und Übungen
 - [ ] Seite duefte (Hundenase, Ameisenspur) mit Bildern und Übungen
 - [ ] Komponente Bienentanz (Fable-Agent für Wabe/Karte-Grafik, Logik, Test, nojs) und Seite bienentanz mit Übungen
