@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: biologie/wirbeltierklassen
+scope: |
+  Wiederholung der fünf Wirbeltierklassen (Fische, Lurche, Kriechtiere, Vögel, Säugetiere) mit Körperbedeckung, Atmung, Körpertemperatur
+  und Fortpflanzung. Die Honigbiene ist ein Insekt. Keine neuen Inhalte.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Du kannst die fünf Wirbeltierklassen an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung
+      unterscheiden und ein Tier einer Klasse zuordnen. In diesem Kapitel kommen ein Hund, eine Graugans und ein Stichling vor.
+      Die Honigbiene ist ein Insekt und kein Wirbeltier.
+  - type: text
+    text: |
+      - **Fische** (Stichling): Schuppen, atmen mit Kiemen, wechselwarm, legen Eier im Wasser.
+      - **Lurche** (Frosch): feuchte Haut, als Larve Kiemen, später Lungen, wechselwarm, legen Eier im Wasser.
+      - **Kriechtiere** (Eidechse): trockene Schuppen, Lungen, wechselwarm, legen Eier mit Schale an Land.
+      - **Vögel** (Graugans): Federn, Lungen, gleichwarm, legen Eier mit Hartschale.
+      - **Säugetiere** (Hund): Haare, Lungen, gleichwarm, bringen lebende Junge zur Welt und säugen sie.
+  - type: self-test
+    question: Zu welcher Wirbeltierklasse gehört ein Hund?
+    options:
+      - text: Vögel
+        correct: false
+        info: Vögel haben Federn und legen Eier mit Hartschale. Ein Hund hat Haare und bekommt lebende Junge.
+      - text: Säugetiere
+        correct: true
+        info: Ein Hund hat Haare, ist gleichwarm und säugt seine Jungen.
+      - text: Fische
+        correct: false
+        info: Fische atmen mit Kiemen und sind wechselwarm.
+    right: Richtig, ein Hund ist ein Säugetier.
+    wrong: Schau noch einmal auf die Körperbedeckung und darauf, wie die Jungen zur Welt kommen.
