@@ -23,11 +23,11 @@ blocks:
     blocks:
       - type: text
         text: |
-          Hier ist derselbe Hund aus der Zeichnung von Darwin noch einmal. Schreib wieder drei Sätze, die nur sagen, was du siehst.
+          Darwins Zeichner hat noch einen Hund gezeichnet. Schreib wieder drei Sätze, die nur sagen, was du siehst.
       - type: figure
         image: images/hund-unterwuerfig.webp
         alt: "Schwarz-weiße Zeichnung eines Hundes von der Seite. Die Vorderbeine liegen flach am Boden, der Hinterkörper ist hoch, der Kopf ist nach oben gestreckt, das Maul ist offen, die Ohren hängen und die Rute ist gebogen und hängt tief."
-        caption: "Derselbe Hund noch einmal (1872)."
+        caption: "Noch eine Zeichnung von Briton Riviere für Darwin (1872)."
         source: "Wikimedia Commons, File:Expression_of_the_Emotions_Figure_6.png (https://commons.wikimedia.org/wiki/File:Expression_of_the_Emotions_Figure_6.png); in Graustufen umgewandelt, verkleinert, als WebP gespeichert"
         author: Briton Riviere (Zeichnung für Charles Darwin, 1872)
         licence: gemeinfrei
@@ -102,25 +102,25 @@ blocks:
             info: Ein starrer Körper zeigt Anspannung, aber nicht sicher Drohen. Jona bleibt trotzdem besser stehen.
         explanation: Wenn Signale sich widersprechen, ist die Deutung unsicher. Dann hält man Abstand, statt zu raten.
       - type: single-choice
-        id: ohren-allein
-        text: "Ben sagt: „Der Hund hat die Ohren flach, den Körper starr und die Rute eingeklemmt, also begrüßt er mich freundlich.“ Was antwortest du?"
+        id: welche-beobachtung
+        text: Ein Hund hat die Ohren flach am Kopf. Ben fragt, ob der Hund unsicher ist oder freundlich begrüßt. Welche zweite Beobachtung hilft dir am meisten?
         options:
-          - text: Das stimmt, flache Ohren sind eine freundliche Begrüßung.
+          - text: Wie alt der Hund ist und wie groß er ist.
             correct: false
-            info: Flache Ohren gibt es bei Begrüßung und bei Unsicherheit. Hier sprechen Körper und Rute für Unsicherheit.
-          - text: Das stimmt, denn eingeklemmte Rute zeigt Freude beim Hund.
+            info: Das Alter sagt wenig über die Stimmung. Entscheidend sind Signale, die der Hund gerade zeigt.
+          - text: Welche Farbe sein Fell hat und wie lang es ist.
             correct: false
-            info: Eine eingeklemmte Rute macht den Hund klein. Sie zeigt Unsicherheit, nicht Freude.
-          - text: Das lässt sich nicht sagen, denn Hunde kann man nicht deuten.
-            correct: false
-            info: Man kann Hunde deuten, wenn man mehrere Signale zusammen betrachtet.
-          - text: Eher nicht, Körper und Rute zeigen eine unsichere Stimmung.
+            info: Die Fellfarbe zeigt keine Stimmung. Sie ändert sich nicht, wenn der Hund unsicher oder froh ist.
+          - text: Ob sein Körper starr oder locker ist.
             correct: true
-            info: Richtig. Flache Ohren sind nur ein Teil. Starrer Körper und eingeklemmte Rute zeigen Unsicherheit.
-        explanation: Ein Signal besteht aus mehreren Teilen. Erst Ohren, Körper und Rute zusammen sagen, wie der Hund gestimmt ist.
+            info: Richtig. Ein lockerer Körper spricht für Begrüßung, ein starrer für Unsicherheit. Erst Ohren und Körper zusammen helfen.
+          - text: Ob er gerade atmet oder hechelt.
+            correct: false
+            info: Hecheln zeigt Erregung oder Hitze, trennt aber Begrüßung und Unsicherheit nicht. Der Körper tut es.
+        explanation: Flache Ohren gibt es bei Begrüßung und bei Unsicherheit. Erst eine zweite Beobachtung, wie Körperspannung, macht die Deutung sicherer.
       - type: single-choice
         id: langes-fell
-        text: Ein Hund hat so langes Fell vor dem Maul, dass man seine Lippen nicht sieht. Welches Signal dieser Seite ist bei ihm schwer zu lesen, und warum?
+        text: Ein Hund hat so langes Fell vor dem Maul, dass man das Maul kaum sieht. Welches Signal dieser Seite ist bei ihm schwer zu lesen, und warum?
         options:
           - text: Das Zähnezeigen, denn das Fell verdeckt die Lefzen.
             correct: true

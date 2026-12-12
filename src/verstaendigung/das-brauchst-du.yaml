@@ -18,16 +18,16 @@ blocks:
       - **Vögel** (Graugans): Federn, Lungen, gleichwarm, legen Eier mit Hartschale.
       - **Säugetiere** (Hund): Haare, Lungen, gleichwarm, bringen lebende Junge zur Welt und säugen sie.
   - type: self-test
-    question: Zu welcher Wirbeltierklasse gehört ein Hund?
+    question: Ein Tier hat Federn, ist gleichwarm und legt Eier mit Hartschale. Zu welcher Klasse gehört es?
     options:
-      - text: Vögel
-        correct: false
-        info: Vögel haben Federn und legen Eier mit Hartschale. Ein Hund hat Haare und bekommt lebende Junge.
       - text: Säugetiere
-        correct: true
-        info: Ein Hund hat Haare, ist gleichwarm und säugt seine Jungen.
-      - text: Fische
         correct: false
-        info: Fische atmen mit Kiemen und sind wechselwarm.
-    right: Richtig, ein Hund ist ein Säugetier.
-    wrong: Schau noch einmal auf die Körperbedeckung und darauf, wie die Jungen zur Welt kommen.
+        info: Säugetiere haben Haare und säugen ihre Jungen. Federn und Hartschalen-Eier haben sie nicht.
+      - text: Vögel
+        correct: true
+        info: Vögel haben Federn, sind gleichwarm und legen Eier mit Hartschale. Die Graugans ist ein Vogel.
+      - text: Kriechtiere
+        correct: false
+        info: Kriechtiere haben trockene Schuppen und sind wechselwarm.
+    right: Richtig, es ist ein Vogel.
+    wrong: Schau noch einmal auf die Körperbedeckung und die Körpertemperatur.

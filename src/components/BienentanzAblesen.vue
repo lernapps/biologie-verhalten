@@ -43,6 +43,8 @@ function choose(letter: string): void {
 }
 
 const CENTRE = 140;
+// the index of the word for north in the labels of the drawings
+const NORD = 3;
 const sun = computed(() => place(current.value.sun, 4.9, CENTRE, CENTRE, UNIT));
 const spots = computed(() =>
   current.value.meadows.map((m) => ({ ...spot(m.azimuth, m.ring, CENTRE, CENTRE), letter: m.letter })),
@@ -74,6 +76,9 @@ const run = computed(() => waggle(current.value.angle, 28 + current.value.ring *
         <line :x1="CENTRE" :y1="CENTRE" :x2="sun.x" :y2="sun.y" class="bienentanz-sonnenlinie" />
         <circle :cx="sun.x" :cy="sun.y" r="10" class="bienentanz-sonne" />
         <text :x="sun.x" :y="sun.y + 22" text-anchor="middle" class="bienentanz-text">{{ beschriftung[1] }}</text>
+        <line x1="22" y1="40" x2="22" y2="14" class="bienentanz-nord" />
+        <path d="M17 20 L22 12 L27 20 Z" class="bienentanz-pfeil" />
+        <text x="32" y="30" class="bienentanz-text">{{ beschriftung[NORD] }}</text>
         <rect :x="CENTRE - 7" :y="CENTRE - 7" width="14" height="14" class="bienentanz-stock" />
         <text :x="CENTRE" :y="CENTRE + 22" text-anchor="middle" class="bienentanz-text">{{ beschriftung[2] }}</text>
         <g v-for="spot in spots" :key="spot.letter">
@@ -178,5 +183,13 @@ const run = computed(() => waggle(current.value.angle, 28 + current.value.ring *
   align-items: center;
   gap: 0.5rem;
   min-height: 2.75rem;
+}
+.bienentanz-nord {
+  stroke: var(--page-text);
+  stroke-width: 2;
+}
+
+.bienentanz-pfeil {
+  fill: var(--page-text);
 }
 </style>

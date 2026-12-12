@@ -34,7 +34,7 @@ blocks:
         alt: "Eine rote Waldameise mit dunklem Hinterleib läuft auf einem trockenen Blatt. Vom Kopf gehen zwei lange dünne Fühler nach vorn, der obere ist nach oben gebogen und der untere nach unten."
         caption: "Eine Rote Waldameise. Beschreib, was du am Kopf siehst."
         source: "iNaturalist-Beobachtung 164495603, https://www.inaturalist.org/observations/164495603; verkleinert, als WebP gespeichert"
-        author: iNaturalist-Nutzer (CC0, ohne Namensnennung)
+        author: Philipp Hoenle (iNaturalist myrmecophil)
         licence: CC0-1.0
   - type: section
     id: erklaerung
@@ -59,8 +59,8 @@ blocks:
             text: |
               Tief in der Hundenase liegt die Riechschleimhaut, eine feuchte Haut mit vielen Riechzellen. Sie ist in Falten
               gelegt, darum hat sie viel Fläche, so wie ein zusammengeknülltes Handtuch mehr Platz einnimmt als ein glattes. Der Vergleich
-              hinkt: Die Falten fangen Duftteilchen, kein Wasser. Auf viel Fläche sitzen viel mehr Riechzellen. Ein Hund hat
-              Schätzungen zufolge mehr als hundert Millionen, ein Mensch nur einige Millionen. Weil nur wenige Duftteilchen in der
+              hinkt: Die Falten fangen Duftteilchen, kein Wasser. Auf viel Fläche sitzen viel mehr Riechzellen. Ein Mensch hat
+              grob 5 bis 30 Millionen, ein Hund Schätzungen zufolge mehr als 100 Millionen. Genaue Zahlen sind unsicher. Weil nur wenige Duftteilchen in der
               Luft sind, fängt ein Hund mit mehr Riechzellen mehr davon. Bei Hunden mit langer Schnauze hat die Schleimhaut mehr
               Platz, bei Hunden mit sehr kurzer Schnauze weniger. Beim Schnüffeln atmet der Hund kurz und schnell ein. Das wirbelt Luft
               nach oben zur Schleimhaut, sodass mehr Duft ankommt.
@@ -127,27 +127,27 @@ blocks:
           - text: Der Mops riecht genauso gut, denn jeder Hund hat dieselbe Nase.
             correct: false
             info: Die Länge der Schnauze bestimmt, wie viel Platz die Riechschleimhaut hat. Das ist bei Hunden verschieden.
-          - text: Der Schäferhund hat mehr Platz für Schleimhaut und riecht eher besser.
-            correct: true
-            info: Richtig. Mehr Platz heißt mehr Fläche und mehr Riechzellen. Das ist ein Bau, der zur Aufgabe passt.
           - text: Der Mops riecht besser, denn seine Nase liegt näher am Boden.
             correct: false
             info: Wie nah die Nase am Boden ist, ändert die Zahl der Riechzellen nicht.
+          - text: Der Schäferhund hat mehr Platz für Schleimhaut und riecht eher besser.
+            correct: true
+            info: Richtig. Mehr Platz heißt mehr Fläche und mehr Riechzellen. Das ist ein Bau, der zur Aufgabe passt.
           - text: Der Schäferhund riecht schlechter, denn eine lange Nase ist zu weit vom Gehirn.
             correct: false
             info: Die Länge der Nase macht den Weg zum Gehirn nicht schlechter. Mehr Schleimhaut bedeutet mehr Riechzellen.
         explanation: Auf mehr Fläche sitzen mehr Riechzellen, sie fangen mehr Duftteilchen. Darum riecht ein Hund mit langer Schnauze meist besser.
       - type: open-task
         id: duft-oder-ruf
-        task: "Erkläre in zwei Sätzen, warum ein Duft gut zum Markieren eines Reviers passt, aber schlecht, um schnell vor einem Fuchs zu warnen."
+        task: "Eine Ameise wird von einem Feind angegriffen und will andere Ameisen warnen. Eine Duftspur kann das nur schlecht. Nenne in zwei Sätzen einen Vorteil und einen Nachteil von Duft als Signal."
         points:
-          - text: "Ein Duft bleibt zurück, auch wenn der Sender fort ist, und braucht keine Sicht. Darum passt er zum Markieren."
+          - text: "Vorteil: Ein Duft bleibt zurück und braucht keine Sicht."
             source: "/verstaendigung/duefte/#erklaerung"
-          - text: "Ein Duft wirkt nicht sofort. Zum schnellen Warnen ist ein Ruf besser."
+          - text: "Nachteil: Ein Duft wirkt nicht sofort und verfliegt, zum schnellen Warnen ist er schlecht."
             source: "/verstaendigung/duefte/#erklaerung"
         solution: |
-          Ein Duft bleibt am Ort zurück, auch wenn der Sender längst fort ist, darum eignet er sich zum Markieren. Er wirkt aber
-          nicht sofort, darum warnt ein Ruf schneller vor einem Fuchs.
+          Ein Vorteil von Duft ist, dass er zurückbleibt und keine Sicht braucht. Ein Nachteil ist, dass er nicht sofort wirkt und
+          verfliegt, darum warnt er andere Ameisen nicht schnell vor einem Feind.
       - type: single-choice
         id: pfosten-deutung
         text: "Selin sieht, dass Mika lange an einem Pfosten schnüffelt. Sie schreibt in die Spalte „Deutung“: „Mika liest eine Nachricht von seinem Freund Rex.“ Wie beurteilst du das?"
@@ -158,10 +158,10 @@ blocks:
           - text: Das ist falsch, denn Mika riecht am Pfosten gar nichts.
             correct: false
             info: Mika kann am Pfosten Duft wahrnehmen. Das Schnüffeln ist beobachtet, nur die Deutung ist offen.
-          - text: Das lässt sich nicht beurteilen, denn Düfte kann man nicht deuten.
+          - text: Das ist falsch, denn Hunde schnüffeln nur, um Futter zu finden.
             correct: false
-            info: Man kann Düfte deuten, wenn man sagt, wie sicher man ist. Die Beobachtung gibt eine Vermutung.
-          - text: Er liest wohl Duftzeichen, wessen, ist offen; „Rex“ ist geraten.
+            info: Hunde schnüffeln auch, um Duftzeichen zu lesen. Futter ist nur einer von mehreren Gründen.
+          - text: "Er liest wohl Duftzeichen; „Rex“ ist geraten."
             correct: true
             info: Richtig. Dass er einen Duft prüft, ist wahrscheinlich. Von wem er ist und was er bedeutet, weiß man nicht.
         explanation: Das Schnüffeln ist beobachtet, was Mika dabei erfährt, ist eine Deutung. Einen Namen wie „Rex“ kann man nicht beobachten.

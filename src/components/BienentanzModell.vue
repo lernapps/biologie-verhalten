@@ -24,6 +24,10 @@ const props = defineProps<{
   ergebnis: string;
   /** The result of a round dance, with {Sonne}. */
   ergebnisRund: string;
+  /** The result when the run goes straight up or straight down, with {Mitte}, {Laenge}, {Sonne} and {Futter}. */
+  ergebnisGerade: string;
+  /** "Up" and "down" for that result. */
+  mitten: string[];
   /** The words "up", "sun", "hive" and "food" in the drawings. */
   beschriftung: string[];
   /** The description of the comb for screen readers. */
@@ -42,6 +46,8 @@ const round = computed(() => length.value === 0);
 const food = computed(() => foodAzimuth(sun.value, angle.value));
 const ring = computed(() => Math.max(length.value, 1));
 const CENTRE = 140;
+// the index of the word for north in the labels of the drawings
+const NORD = 4;
 const sunSpot = computed(() => place(sun.value, 4.9, CENTRE, CENTRE, UNIT));
 const foodSpot = computed(() => spot(food.value, ring.value, CENTRE, CENTRE));
 const run = computed(() => waggle(angle.value, 28 + ring.value * 18, 100, 120));
@@ -49,8 +55,10 @@ const run = computed(() => waggle(angle.value, 28 + ring.value * 18, 100, 120));
 const sentence = computed(() => {
   const direction = props.richtungen[compassIndex(food.value)] ?? "";
   const place_ = props.richtungen[compassIndex(sun.value)] ?? "";
-  const text = round.value ? props.ergebnisRund : props.ergebnis;
+  const straight = angle.value % 180 === 0;
+  const text = round.value ? props.ergebnisRund : straight ? props.ergebnisGerade : props.ergebnis;
   return text
+    .replace(/\{Mitte\}/g, props.mitten[angle.value === 0 ? 0 : 1] ?? "")
     .replace(/\{Winkel\}/g, String(Math.abs(signed(angle.value))))
     .replace(/\{Seite\}/g, props.seiten[angle.value < 0 ? 0 : 1] ?? "")
     .replace(/\{Laenge\}/g, props.laengenNamen[length.value] ?? "")
@@ -99,6 +107,9 @@ const sentence = computed(() => {
         <text :x="sunSpot.x" :y="sunSpot.y + 22" text-anchor="middle" class="bienentanz-text">
           {{ beschriftung[1] }}
         </text>
+        <line x1="22" y1="40" x2="22" y2="14" class="bienentanz-nord" />
+        <path d="M17 20 L22 12 L27 20 Z" class="bienentanz-pfeil" />
+        <text x="32" y="30" class="bienentanz-text">{{ beschriftung[NORD] }}</text>
         <rect :x="CENTRE - 7" :y="CENTRE - 7" width="14" height="14" class="bienentanz-stock" />
         <text :x="CENTRE" :y="CENTRE + 22" text-anchor="middle" class="bienentanz-text">{{ beschriftung[2] }}</text>
         <circle v-if="round" :cx="CENTRE" :cy="CENTRE" :r="UNIT * 1.2" class="bienentanz-nah" />
@@ -211,5 +222,13 @@ const sentence = computed(() => {
   fill: var(--page-text);
   font-size: 11px;
   font-weight: 600;
+}
+.bienentanz-nord {
+  stroke: var(--page-text);
+  stroke-width: 2;
+}
+
+.bienentanz-pfeil {
+  fill: var(--page-text);
 }
 </style>

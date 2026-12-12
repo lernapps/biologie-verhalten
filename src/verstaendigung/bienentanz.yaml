@@ -46,7 +46,9 @@ blocks:
           seiten: [links, rechts]
           ergebnis: "Der Lauf zeigt {Winkel}° {Seite} von „oben“, {Laenge}. Die Sonne steht im {Sonne}, also liegt das Futter im {Futter}."
           ergebnisRund: Die Biene tanzt im Kreis. Das Futter liegt ganz nah am Stock, eine Richtung zeigt der Rundtanz nicht.
-          beschriftung: [oben, Sonne, Stock, Futter]
+          ergebnisGerade: Der Lauf zeigt genau nach {Mitte}, {Laenge}. Die Sonne steht im {Sonne}, also liegt das Futter im {Futter}.
+          mitten: [oben, unten]
+          beschriftung: [oben, Sonne, Stock, Futter, N]
           wabeText: Eine senkrechte Wabe. Von der Mitte geht eine gestrichelte Linie nach oben. Die Biene läuft mit wackelndem Hinterleib in der Richtung, die der Regler einstellt, oder im Kreis.
           kartenText: Karte von oben. In der Mitte der Stock, drei gestrichelte Ringe für nah, mittel und weit, außen die Sonne und die Futterstelle.
         nojs: |
@@ -65,7 +67,7 @@ blocks:
           - type: text
             text: |
               Eine Honigbiene hat Futter gefunden. Im dunklen Stock tanzt sie auf der senkrechten Wabe. Andere Bienen folgen ihr
-              dicht. Es gibt zwei Tänze. Beim **Rundtanz** läuft die Biene im Kreis. Das Futter liegt nah am Stock, unter etwa
+              dicht. Im Dunkeln sehen sie nichts, sie spüren die Tänzerin und hören ihr Schwirren. Einzelheiten erforschen Forschende noch. Es gibt zwei Tänze. Beim **Rundtanz** läuft die Biene im Kreis. Das Futter liegt nah am Stock, unter etwa
               100 Metern. Beim **Schwänzeltanz** läuft die Biene eine gerade Strecke und wackelt dabei mit dem Hinterleib, den
               **Schwänzellauf**. Dann läuft sie im Bogen zurück und beginnt von vorn. Das Futter liegt weiter weg.
           - type: figure
@@ -131,12 +133,12 @@ blocks:
           wahl: Welche Wiese zeigt die Biene?
           wabeText: Eine Wabe. Der Schwänzellauf zeigt {Winkel}° {Seite} von „oben“, er ist {Laenge}.
           kartenText: Karte von oben mit dem Stock in der Mitte, der Sonne im {Sonne} und fünf Wiesen A bis E.
-          beschriftung: [oben, Sonne, Stock]
+          beschriftung: [oben, Sonne, Stock, N]
           mistakes:
             - Du hast rechts und links vertauscht. Der Winkel liegt auf der Seite, auf der der Lauf von „oben“ abweicht.
             - Du hast vom Norden aus gemessen. „Oben“ auf der Wabe steht für die Sonne, nicht für Norden.
             - Die Richtung stimmt, aber nicht der Abstand. Ein längerer Lauf heißt ein weiteres Ziel.
-            - Das ist die Gegenrichtung. Der Winkel wird von der Sonne aus gemessen.
+            - Das ist die Gegenrichtung. Miss den Winkel von der Sonne aus zur Futterstelle, nicht von der Futterstelle aus.
         examples:
           accepted:
             - { answer: E, seed: 1 }
@@ -152,15 +154,15 @@ blocks:
           - text: Ihr Lauf zeigt auch 45° rechts, denn das Futter liegt am selben Ort.
             correct: false
             info: Das Futter liegt am selben Ort, aber „oben“ steht für die Sonne. Die Sonne ist weitergewandert, darum ändert sich der Winkel.
-          - text: Ihr Lauf zeigt einen anderen Winkel, denn die Sonne ist weitergewandert.
-            correct: true
-            info: Richtig. Der Winkel gilt von der Sonne aus. Steht die Sonne anders, ist auch der Winkel zum selben Futter anders.
           - text: Ihr Lauf zeigt 45° rechts, denn Bienen messen vom Norden aus.
             correct: false
             info: Bienen messen von der Sonne aus. „Oben“ auf der Wabe steht für die Sonne, nicht für Norden.
           - text: Sie tanzt nachmittags keinen Schwänzeltanz, sondern nur Rundtänze.
             correct: false
             info: Rundtänze zeigen nahes Futter. Der Tanz hängt von der Entfernung ab, nicht von der Uhrzeit.
+          - text: Ihr Lauf zeigt einen anderen Winkel, denn die Sonne wandert.
+            correct: true
+            info: Richtig. Der Winkel gilt von der Sonne aus. Steht die Sonne anders, ist auch der Winkel zum selben Futter anders.
         explanation: Weil „oben“ auf der Wabe für die Sonne steht und die Sonne wandert, ändert sich der Winkel im Laufe des Tages, obwohl das Futter am selben Ort bleibt.
       - type: single-choice
         id: tanzsprache-deutung
@@ -169,7 +171,7 @@ blocks:
           - text: Sie ist richtig, denn Bienen sprechen in ihrer eigenen Sprache.
             correct: false
             info: Der Tanz ist keine Sprache mit Wörtern und Sätzen. Er zeigt nur Richtung und Länge.
-          - text: Sie macht aus Richtung und Entfernung Wörter wie „Wiese“ und „Zaun“.
+          - text: Sie macht aus Richtung und Länge Wörter wie „Wiese“.
             correct: true
             info: Richtig. Der Tanz zeigt Richtung und Entfernung. Von einer Wiese oder einem Zaun weiß er nichts.
           - text: Bienen tanzen nur, um sich im Stock zu wärmen.
@@ -180,16 +182,15 @@ blocks:
             info: Der Tanz zeigt den Weg vom Stock zum Futter.
         explanation: Der Tanz zeigt Richtung und Länge, mehr nicht. Wörter, Wiesen oder Zäune kann er nicht ausdrücken.
       - type: open-task
-        id: wabe-oben
-        task: "Erkläre in zwei Sätzen, warum eine Biene im dunklen Stock ihre Richtung als Winkel zu „oben“ tanzt und nicht als Winkel zur Sonne."
+        id: richtung-berechnen
+        task: "Die Sonne steht im Osten. Der Schwänzellauf einer Biene zeigt 90° links von „oben“. In welche Himmelsrichtung fliegt die Biene zum Futter? Schreib die Richtung und in einem Satz, wie du darauf kommst."
         points:
-          - text: "Im dunklen Stock sieht die Biene die Sonne nicht."
+          - text: "Die Richtung ist Norden."
             source: "/verstaendigung/bienentanz/#erklaerung"
-          - text: "Sie spürt aber, wo oben ist, und übersetzt den Winkel zur Sonne in einen Winkel zu „oben“."
+          - text: "Begründung: „Oben“ steht für die Sonne, 90° links von der Sonne im Osten liegt Norden."
             source: "/verstaendigung/bienentanz/#erklaerung"
         solution: |
-          Im dunklen Stock sieht die Biene die Sonne nicht, aber sie spürt die Schwerkraft und weiß, wo oben ist. Darum übersetzt sie
-          den Winkel zur Sonne in einen Winkel zu „oben“ auf der Wabe.
+          Die Biene fliegt nach Norden. „Oben“ steht für die Sonne. Die Sonne steht im Osten, und 90° links davon liegt Norden.
   - type: section
     id: ausblick
     title: Das Protokoll ist fertig

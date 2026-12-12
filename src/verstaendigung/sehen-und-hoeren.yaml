@@ -133,7 +133,7 @@ blocks:
             info: Richtig. Schall läuft um Halme herum. Der Partner hört den Ruf, auch wenn er den Rufer nicht sieht.
           - text: Ein starker Duft, der nur im Dunkeln wirkt
             correct: false
-            info: Ein Duft wirkt auch am Tag. Er ist nicht an die Dunkelheit gebunden und sagt nichts über die Richtung.
+            info: Ein Duft wirkt auch am Tag, er ist nicht an die Dunkelheit gebunden. Im Schilf trägt ihn der Wind nur langsam zum Partner.
         explanation: Weil Schall um Hindernisse läuft und keine Sicht braucht, passt ein Ruf zum Leben im Schilf. Farben und Tänze brauchen freie Sicht.
       - type: single-choice
         id: stichling-truebe
@@ -142,15 +142,15 @@ blocks:
           - text: Das Männchen färbt sich blau, damit man es besser sieht.
             correct: false
             info: Ein Stichling ändert seine Farbe nicht nach dem Wetter. Das Rot gehört zur Laichzeit.
-          - text: Das Rot wirkt schwächer, denn man sieht es schlechter.
-            correct: true
-            info: Richtig. Ein Signal wirkt nur, wenn der Empfänger es wahrnehmen kann. Trübes Wasser schluckt Licht und Farbe.
           - text: Nichts ändert sich, weil die Farbe auf dem Fisch bleibt.
             correct: false
             info: Die Farbe bleibt, aber ein Signal gehört dem Sender und dem Empfänger. Wenn der Empfänger es nicht sieht, kommt es nicht an.
           - text: Das Rot leuchtet im Trüben noch heller als im klaren Wasser.
             correct: false
             info: Im trüben Wasser wird Licht gestreut und geschluckt. Farben sieht man dort schlechter.
+          - text: Das Rot wirkt schwächer, denn man sieht es schlechter.
+            correct: true
+            info: Richtig. Ein Signal wirkt nur, wenn der Empfänger es wahrnehmen kann. Trübes Wasser schluckt Licht und Farbe.
         explanation: Ob ein Signal wirkt, hängt vom Sender und vom Empfänger ab. Der Empfänger muss das Rot sehen können. Im trüben Wasser gelingt das schlechter.
       - type: multiple-choice
         id: sender-empfaenger
@@ -158,7 +158,7 @@ blocks:
         options:
           - text: ein Weibchen in der Nähe, das Eier legen will
             correct: true
-            info: "Richtig. Für das Weibchen heißt das Rot: Hier ist ein Männchen mit einem Nest."
+            info: "Richtig. Für ein Weibchen zeigt das Rot vermutlich: Hier ist ein Männchen in Laichstimmung. Ein Beweis dafür steht hier nicht."
           - text: ein Fischreiher am Ufer, der den Fisch sieht
             correct: false
             info: Der Reiher sieht das Rot, aber er versteht kein Signal darin. Ein Empfänger ist, wer das Signal versteht.
@@ -190,7 +190,7 @@ blocks:
           - text: Das stimmt, denn ein gestreckter Hals bedeutet Warnung an die Schar.
             correct: false
             info: Ein gestreckter Hals zeigt zuerst Aufmerksamkeit. Dass sie warnt, ist eine Deutung.
-          - text: Das stimmt nicht, denn eine Gans zeigt nur mit Lauten etwas.
+          - text: Vielleicht, aber Gänse zeigen eher mit Lauten etwas als mit Haltung.
             correct: false
             info: Gänse zeigen auch mit Körperhaltung etwas. Beide Wege gibt es.
           - text: Dazu lässt sich nichts sagen, denn Tiere kann man nicht deuten.
