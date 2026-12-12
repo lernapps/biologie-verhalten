@@ -124,15 +124,15 @@ blocks:
         id: mops-nase
         text: Ein Mops hat eine sehr kurze, flache Schnauze, ein Schäferhund eine lange. Was ist deshalb wahrscheinlich bei der Suche nach einer Duftspur?
         options:
+          - text: Der Schäferhund hat mehr Platz für Schleimhaut und riecht eher besser.
+            correct: true
+            info: Richtig. Mehr Platz heißt mehr Fläche und mehr Riechzellen. Das ist ein Bau, der zur Aufgabe passt.
           - text: Der Mops riecht genauso gut, denn jeder Hund hat dieselbe Nase.
             correct: false
             info: Die Länge der Schnauze bestimmt, wie viel Platz die Riechschleimhaut hat. Das ist bei Hunden verschieden.
           - text: Der Mops riecht besser, denn seine Nase liegt näher am Boden.
             correct: false
             info: Wie nah die Nase am Boden ist, ändert die Zahl der Riechzellen nicht.
-          - text: Der Schäferhund hat mehr Platz für Schleimhaut und riecht eher besser.
-            correct: true
-            info: Richtig. Mehr Platz heißt mehr Fläche und mehr Riechzellen. Das ist ein Bau, der zur Aufgabe passt.
           - text: Der Schäferhund riecht schlechter, denn eine lange Nase ist zu weit vom Gehirn.
             correct: false
             info: Die Länge der Nase macht den Weg zum Gehirn nicht schlechter. Mehr Schleimhaut bedeutet mehr Riechzellen.
@@ -152,7 +152,7 @@ blocks:
         id: pfosten-deutung
         text: "Selin sieht, dass Mika lange an einem Pfosten schnüffelt. Sie schreibt in die Spalte „Deutung“: „Mika liest eine Nachricht von seinem Freund Rex.“ Wie beurteilst du das?"
         options:
-          - text: Das ist richtig, denn Hunde schreiben sich Nachrichten.
+          - text: Das stimmt wohl, denn Hunde schreiben sich Nachrichten.
             correct: false
             info: Hunde schreiben nicht. Ein Duftzeichen ist ein Signal, aber keine Nachricht mit Wörtern.
           - text: Das ist falsch, denn Mika riecht am Pfosten gar nichts.

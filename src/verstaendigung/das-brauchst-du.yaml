@@ -18,7 +18,7 @@ blocks:
       - **Vögel** (Graugans): Federn, Lungen, gleichwarm, legen Eier mit Hartschale.
       - **Säugetiere** (Hund): Haare, Lungen, gleichwarm, bringen lebende Junge zur Welt und säugen sie.
   - type: self-test
-    question: Ein Pinguin lebt im Wasser, hat Federn und legt Eier mit Hartschale. Zu welcher Klasse gehört er?
+    question: Ein Pinguin lebt im Wasser, kann nicht fliegen und hat einen Schnabel. Zu welcher Klasse gehört er?
     options:
       - text: Fische, weil er im Wasser lebt
         correct: false
