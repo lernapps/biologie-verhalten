@@ -67,8 +67,8 @@ Auf der letzten Seite hast du Ohren, Haare, Rute und Haltung gelesen. Hier komme
 Kopfes, eine Haltung, die gar nicht droht, und eine Frage, wie sicher du dir sein kannst.
 
 - **Maul:** Die Lefzen sind die Lippen des Hundes. Sie können sich zurückziehen, dann werden die Zähne sichtbar. Zähne
-  sind die Waffe des Hundes. Weil der andere das weiß, versteht er: Ich kann beißen. Zähne zu zeigen ist darum meist eine Drohung. Beim Spielen ist das Maul nur locker offen, die Lefzen sind nicht hochgezogen.
-- **Spielverbeugung:** Der Hund senkt den Vorderkörper tief, das Hinterteil bleibt oben, die Rute wedelt locker und das
+  sind die Waffe des Hundes. Weil der andere das weiß, versteht er: Ich kann beißen. Zähne zu zeigen ist darum meist eine Drohung, auch ein ängstlicher Hund kann die Zähne zeigen. Beim Spielen ist das Maul nur locker offen, die Lefzen sind nicht hochgezogen.
+- **Spielverbeugung:** Der Hund senkt den Vorderkörper tief, oft bleibt das Hinterteil oben, die Rute wedelt locker und das
   Maul ist offen. Er hüpft oft hin und her. Weil er dabei locker und tief steht, wirkt er nicht bedrohlich,
   und der andere versteht: Ich will spielen.
 - **Ohren allein:** Flache Ohren gibt es bei einem Hund, der unsicher ist, und bei einem, der freundlich begrüßt. Der

@@ -71,11 +71,11 @@ Bild: Eine Gans läuft auf die Kamera zu. Die Flügel sind weit nach oben gestre
 Ein **Laut** ist ein Signal für die Ohren. Schall breitet sich in alle Richtungen aus und läuft um Büsche und
 Schilf herum. Darum hört man einen Ruf, auch wenn man den Rufer nicht sieht. Vögel haben Ohren: kleine Öffnungen
 seitlich am Kopf, von Federn bedeckt. Weil Rufe weit tragen und keine Sicht brauchen, eignen sie sich zum Warnen.
-Graugänse rufen kurz, wenn etwas stört. Im Streit zischen sie. Droht eine Gans, streckt sie den Kopf vor, hebt die Flügel an und wirkt dadurch breiter.
+Graugänse rufen, und der NABU schreibt: Eine Gans kann den ganzen Trupp warnen. Zu ihren Lauten gehören auch zischende. Auf dem Foto am Anfang sind der Schnabel offen und die Flügel hoch. Ob die Gans droht, ruft oder zischt, kann man dem Bild nicht ansehen.
 
-Eine **Haltung** ist ein Signal für die Augen. In einer Schar, einer Gruppe von Gänsen, steht oft eine Gans still, den Hals gestreckt, den Kopf
-hoch. Weil sie dann weit sieht und von den anderen gut gesehen wird, können andere Gänse an ihr erkennen: Sie achtet
-auf etwas. Ob sie die anderen warnen will, ist eine Deutung.
+Eine **Haltung** ist ein Signal für die Augen. Auf dem Foto der Tierkarte stehen junge Gänse mit gestrecktem Hals und hoch gehobenem Kopf. Weil sie so weit sehen und
+von den anderen gut gesehen werden, könnte das heißen: Sie achten auf etwas. Das ist nur eine Deutung. Ob sie wirklich
+wachsam sind oder nur nach Futter schauen, sieht man dem Bild nicht an.
 
 **Merke: Die fertige Tierkarte der Graugans**
 
@@ -96,7 +96,7 @@ dieses Signal freie Sicht.
 
 **Merke: Die fertige Tierkarte des Stichlings**
 
-Bild: Ein kleiner dunkler Fisch liegt schräg auf einer hellen Fläche. Kehle und Bauch hinter dem Kopf sind rot, das Auge ist türkis. Die Schwanzflosse ist durchscheinend. Bildunterschrift: Ein Stichlingsmännchen in der Laichzeit. Die Kehle ist rot.
+Bild: Ein kleiner Fisch liegt in einer Hand. Kehle und Bauch sind leuchtend rot, der Rücken ist grünlich, das Auge ist türkis. Die Schwanzflosse ist durchscheinend. Bildunterschrift: Ein Stichlingsmännchen im Frühjahr, kurz von Forschenden gehalten. Kehle und Bauch sind rot.
 
 - **Klasse:** Fische
 - **Lebensraum:** flache Ufer von Teichen und Bächen
@@ -105,8 +105,8 @@ Bild: Ein kleiner dunkler Fisch liegt schräg auf einer hellen Fläche. Kehle un
 
 **Merke: Das Protokoll der Klasse 6b, Zeilen 4 bis 6**
 
-- **Zeile 4, Beobachtung:** Eine Gans steht still, Hals gestreckt, Kopf hoch. **Deutung:** Sie achtet auf etwas, ob sie warnt, ist offen. **Signalart:** Körperhaltung.
-- **Zeile 5, Beobachtung:** Eine Gans zischt und die Flügel sind hoch. **Deutung:** Sie droht oder verteidigt sich. **Signalart:** Laut und Körperhaltung.
+- **Zeile 4, Beobachtung:** Gänse stehen still, Hals gestreckt, Kopf hoch. **Deutung:** Sie achten vielleicht auf etwas, ob sie warnen, ist offen. **Signalart:** Körperhaltung.
+- **Zeile 5, Beobachtung:** Eine Gans hat den Schnabel offen und die Flügel hoch. **Deutung:** Sie droht, verteidigt sich oder ruft, das ist offen. **Signalart:** Körperhaltung, vielleicht Laut.
 - **Zeile 6, Beobachtung:** Ein Stichling hat im Frühjahr eine rote Kehle. **Deutung:** Er verteidigt ein Revier oder wirbt um ein Weibchen. **Signalart:** Farbe.
 
 - **Revier**: Ein Revier ist ein Stück Land oder Wasser, das ein Tier gegen andere seiner Art verteidigt.

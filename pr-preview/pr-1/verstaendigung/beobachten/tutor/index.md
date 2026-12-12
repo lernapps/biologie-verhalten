@@ -96,7 +96,7 @@ Bild: Zeichnung des drohenden Hundes von der Seite. 1 Ohren, die beiden aufrecht
 
 - **Ohren:** Die Ohrmuschel, der sichtbare Teil des Ohres, sitzt auf Muskeln und lässt sich drehen. Dadurch fängt der Hund Geräusche aus einer
   bestimmten Richtung auf. Weil das so ist, sieht ein anderer Hund an den Ohren, worauf Mika achtet: Stehen sie
-  nach vorn, achtet er auf etwas vor sich. Schwere Hängeohren richten sich nur wenig auf. Liegen sie flach am Kopf, ist der Kopf kleiner und das Ohr bei einem Streit weniger angreifbar. Der Hund ist dann oft unsicher und macht sich klein. Flache Ohren allein sagen aber noch nicht genug. Mehr dazu auf der nächsten Seite.
+  nach vorn, achtet er auf etwas vor sich. Schwere Hängeohren richten sich nur wenig auf. Liegen sie flach am Kopf, ist der Kopf kleiner und das Ohr bei einem Streit weniger angreifbar. Der Hund ist dann oft unsicher und macht sich klein. Hunde legen die Ohren auch an, um zu beschwichtigen. Flache Ohren allein sagen darum noch nicht genug. Mehr dazu auf der nächsten Seite.
 - **Haare im Nacken:** An jeder Haarwurzel sitzt ein kleiner Muskel. Zieht er sich zusammen, stellt sich das Haar
   auf. Weil dann mehr Fell absteht, wirkt der Hund größer, als er ist. Ein Gegner traut sich dann weniger. Gesträubte Haare zeigen auch: Der Hund ist erregt. Auch die Katze
   stellt das Fell auf und wölbt den Rücken, damit sie größer aussieht.
@@ -167,7 +167,7 @@ Die Klasse 6b hat Mikas Haltung in ihr Protokoll geschrieben. Haltung ist nur ei
 
 ### Aufgabe stummelschwanz
 
-- Aufgabe: Manche Hunde haben von Geburt an nur einen kurzen Stummel statt einer Rute. Warum verstehen andere Hunde ihre Stimmung oft schlechter?
+- Aufgabe: Manche Hunde haben von Geburt an nur einen kurzen Stummel statt einer Rute. Warum verstehen andere Hunde ihre Stimmung wahrscheinlich schlechter?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ohne Rute fühlt der Hund keine Stimmung mehr. – Ein Hund fühlt auch ohne Rute. Es fehlt nur ein Signal, das andere sehen.
@@ -191,7 +191,7 @@ Die Klasse 6b hat Mikas Haltung in ihr Protokoll geschrieben. Haltung ist nur ei
 
 ### Aufgabe schlappohren
 
-- Aufgabe: Ein Hund hat lange, schwere Schlappohren. Welches Signal dieser Seite kann man bei ihm schlechter lesen, und warum?
+- Aufgabe: Ein Hund hat lange, schwere Schlappohren. Welches Signal dieser Seite kann man bei ihm wahrscheinlich schlechter lesen, und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das Sträuben der Haare, denn lange Ohren liegen auf dem Nacken. – Die Haare im Nacken kann man trotzdem sehen. Ohren verdecken sie nicht.
