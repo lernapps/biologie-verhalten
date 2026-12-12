@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -115,9 +115,10 @@ Konditionierung (Kapitel 2, 7-8); Körperbau der Tiere (#406); Nerven und Reiz-R
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter. Umfang, Seitenplan, Protokoll, Klasse 6b mit Hund Mika gut; Beschreiben gegen Deuten auf allen Seiten. Ohne Video (Simulation besser), nur mit klarer Lizenz melden. Steckbrief: Tabellenform aus #407. Bilder nach Nachtrag 8 (iNaturalist, Commons über Web-Fetch-Agent). Schema Schwänzeltanz: erst freie Vorlage, sonst Fable. Volltext Menzel 2024 vor dem Schreiben.
 
 ### Answers
 
@@ -152,15 +153,15 @@ der Auftrag des Orchestrators in der Rolle des Menschen (Session-Start). Keine F
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -171,6 +172,45 @@ der Auftrag des Orchestrators in der Rolle des Menschen (Session-Start). Keine F
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+- **Seitenaufbau** (Muster biologie-koerper): `ziel` (Frage) · `einstieg` (Beobachten, bevor erklärt wird) · `erklaerung`
+  (Bild, Legende, Definition; je Teil Bau → Funktion → Grund) · Merke · `uebung` (mind. 4, Hälfte Anwenden/Deuten) · `ausblick`.
+  Auf jeder Seite: erst **beschreiben**, was man sieht, dann **deuten** (Vorgabe des Orchestrators).
+- **Geschichte:** Klasse 6b (Jona, Selin, Mia, Frau Berg) und Frau Bergs Hund Mika. Die Klasse führt ein Beobachtungsprotokoll.
+- **Wiederkehrendes Bild:** das Beobachtungsprotokoll (Tabelle Beobachtung | Deutung | Signalart, höchstens 3 Spalten), wächst
+  je Seite um Zeilen: Seite 1 Mika, 2 Graugans und Stichling, 3 Hund markiert und Ameise, 4 Biene.
+- **Steckbrief:** bis #406 liefert, Tabellenform wie #407 (Tier | Signal | Sinn des Empfängers).
+- **Struktur-Funktions-Tabelle** `.vibe/research/struktur-funktion.md` (Teil | Bau | Funktion | Grund | Stelle | Übung) je Seite.
+- **Seite 1 beobachten:** Einstieg: Fotos/Darwin-Zeichnungen von Hund feindlich und unterwürfig, Kinder schreiben nur auf, was sie
+  sehen. Erklärung: Beobachtung vs. Deutung; Ohren (beweglich, zeigen Aufmerksamkeit), Rute, Körperhaltung, Zähne; Sender, Empfänger,
+  Signal. Übungen: Beschreibung oder Deutung zuordnen (`matching`), Fehler in einer Protokollzeile finden („Mika lächelt“),
+  Rutenwedeln deuten (hohe steife Rute vs. tiefe weiche), Fall: Fuchs/Katze mit Fauchen und Buckel (neuer Fall), Zuordnung Haltung → Signal.
+- **Seite 2 sehen-und-hoeren:** Körperhaltung, Laute, Farbe. Bau → Funktion: Stichlingsmännchen roter Bauch (nur wirksam, weil
+  Weibchen und Rivalen Farben sehen), Graugans Hals und Schnabel beim Drohen, Warnruf trägt weit (hören statt sehen, auch im Gebüsch).
+  Übungen: Signal passend zum Ort (Nebel/Dunkelheit/dichter Schilf: Ruf oder Farbe?), Datenaufgabe Reaktion auf Attrappen? (nein: Kapitel 2),
+  Deuten einer Beobachtungsreihe, Vorhersage (Stichling im trüben Wasser).
+- **Seite 3 duefte:** Hundenase (viele Riechzellen, Nasenschleimhaut feucht), Markieren, Ameisenspur und Fühler. Duft bleibt, wirkt
+  ohne Sichtkontakt, Richtung durch Stärke. Übungen: Fall Spurversuch beschreiben und deuten, Vergleich Signalarten (Tabelle),
+  Vorhersage (Wind/Regen).
+- **Seite 4 bienentanz:** Wabe, Richtung zur Sonne = Winkel zur Senkrechten, Dauer des Schwänzellaufs = Entfernung, Rundtanz = nah
+  (unter etwa 100 m, Menzel). Komponente `Bienentanz` (Vue, ≤ 20 kB gzip): Kinder stellen Winkel und Dauer ein und sehen die
+  Futterstelle auf einer Landkarte; zweiter Modus: Tanz ablesen, Futterstelle finden (`vue-component`, Übung mit `check`).
+  Gegen Fehlvorstellung „Sprache mit Wörtern“. Abschluss: Protokoll fertig, Rückblick auf alle Signalarten.
+- **Übungsarten:** `matching`, `single-choice` mit Fall, `multiple-choice`, `true-false` mit Fehlersuche, Komponente, `number`
+  (Winkel ablesen mit typischen Fehlwerten 180°-Spiegelung). Prüfung der Optionen nach Nachtrag 4 (Länge, Platz, Wörter der Frage).
+- **Bilder:** Darwin Abb. 5/6 (PD, Riviere), Schema Schwänzeltanz Tautz/Kleinhenz (CC BY 2.5, `Bee_waggle_dance.png`) als Vorlage oder
+  `Bee_dance.svg` (CC BY-SA 2.5); Stichling Männchen (iNaturalist Lee Cain CC BY, obs 6821115; besser: Commons-Männchen, noch prüfen);
+  Graugans-Kopf (iNaturalist, CC BY, obs 281640151 o. ä.); Ameise Fühler (iNaturalist Formica rufa CC0 obs 164495603); Honigbiene
+  (CC0 obs 128011193). Lücke: Hund Freude (Foto) und Ameisenstraße, Fuchs/Katze-Fall; kein Fable-Bild nötig außer Wabe/Landkarte der Simulation.
+- **Videos:** keins.
+- **Engagement je Seite** (Öffnung · Wechsel · Belohnung · Geschichte):
+  - 1 beobachten: Zwei Zeichnungen von Hund Mika (feindlich/unterwürfig), Kinder beschreiben, dann erst deuten · Sehen, Lesen, Zuordnen ·
+    erste Protokollzeilen · Frau Berg bringt Mika mit, Klasse 6b schreibt mit.
+  - 2 sehen-und-hoeren: Bild Graugans und Stichling, Frage „Was sieht oder hört das andere Tier?“ · Sehen, Lesen, Vorhersage ·
+    Protokoll um zwei Tiere länger · Ausflug an den Teich (nur Beobachten, Abstand).
+  - 3 duefte: Ameisenfoto mit Fühlern, Beobachtung beschreiben · Lesen, Fall deuten, Tabelle · Protokoll um Duft ergänzt · Mika schnüffelt am Zaun.
+  - 4 bienentanz: Simulation sofort ausprobieren (Winkel drehen, Futterstelle erscheint) · Probieren, Lesen, Ablesen · Protokoll fertig, Rückblick ·
+    Imkerin zeigt der Klasse den Beobachtungsstock hinter Glas (Abstand).
+- **Wie ein späterer Agent Kapitel 2 ergänzt:** neues Kapitel in `app.yaml`, Protokoll-Zeilen aus Kapitel 1 aufgreifen.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -193,12 +233,18 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite beobachten: Bilder (Darwin Abb. 5/6 nach src/images mit Nachweis), Text mit Struktur-Funktion, Beobachtungsprotokoll, 4+ Übungen nach Nachtrag 4; Tabelle struktur-funktion.md anlegen
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite sehen-und-hoeren (Graugans, Stichling, Laute und Farben) mit Bildern und Übungen
+- [ ] Seite duefte (Hundenase, Ameisenspur) mit Bildern und Übungen
+- [ ] Komponente Bienentanz (Fable-Agent für Wabe/Karte-Grafik, Logik, Test, nojs) und Seite bienentanz mit Übungen
+- [ ] Recap-Seite das-brauchst-du, app.yaml, chapter.yaml, Glossar, Medien, Lizenzdateien, Lernlandkarten-Felder, selfAssessment
+- [ ] Prüfer: Lernende (page.md) und Fachprüfer (subject.md) über die Musterseite, später über die ganze App; Nachtrag 4 und 7 wörtlich
+<!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
