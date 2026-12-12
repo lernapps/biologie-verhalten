@@ -91,14 +91,14 @@ blocks:
                 bestimmten Richtung auf. Weil das so ist, sieht ein anderer Hund an den Ohren, worauf Mika achtet: Stehen sie
                 nach vorn, achtet er auf etwas vor sich. Liegen sie flach am Kopf, ist der Kopf kleiner und das Ohr bei einem Streit weniger angreifbar. Der Hund ist dann oft unsicher und macht sich klein. Flache Ohren allein sagen aber noch nicht genug. Mehr dazu auf der nächsten Seite.
               - **Haare im Nacken:** An jeder Haarwurzel sitzt ein kleiner Muskel. Zieht er sich zusammen, stellt sich das Haar
-                auf. Weil dann mehr Fell absteht, wirkt der Hund größer, als er ist. Ein Gegner traut sich dann weniger. Auch die Katze
+                auf. Weil dann mehr Fell absteht, wirkt der Hund größer, als er ist. Ein Gegner traut sich dann weniger. Gesträubte Haare zeigen auch: Der Hund ist erregt. Auch die Katze
                 stellt das Fell auf und wölbt den Rücken, damit sie größer aussieht.
               - **Rute:** Die Rute ist der Schwanz des Hundes. Sie ist die Verlängerung der Wirbelsäule und hat Muskeln. Weil sie hinten weit herausragt, sieht man sie schon von Weitem. Steht sie steif hoch, wirkt der Hund
                 groß und angespannt. Hängt sie tief oder ist sie eingeklemmt, macht er sich klein. Wedeln zeigt
                 vor allem, dass der Hund erregt, also aufgeregt, ist. Ob er sich freut oder angespannt ist, sagt erst die Haltung des ganzen Körpers.
               - **Körperhaltung:** Muskeln halten Rumpf und Beine. Sind die Beine gestreckt und das Gewicht
                 vorn, kann er sich sofort abstoßen und loslaufen. Duckt er sich mit gebeugten Beinen nach unten, kann er nicht sofort
-                zuspringen. Das sieht ein anderer Hund. Meist ist ein geduckter Hund unsicher oder ängstlich. Halte dann Abstand. Ist der Körper locker, ist der Hund weder auf Streit noch auf Flucht vorbereitet.
+                zuspringen. Auch der Blick gehört dazu: Ein starrer Blick auf den anderen zeigt Anspannung. Das sieht ein anderer Hund. Meist ist ein geduckter Hund unsicher oder ängstlich. Halte dann Abstand. Ist der Körper locker, ist der Hund weder auf Streit noch auf Flucht vorbereitet.
           - type: note
             title: "Das Protokoll der Klasse 6b, Zeile 1, zu Mikas Drohhaltung"
             blocks:
@@ -120,16 +120,16 @@ blocks:
         id: beschreibung-oder-deutung
         text: Mia schreibt Sätze für das Protokoll. In welchem Satz steht nur eine Beobachtung?
         options:
-          - text: Mika duckt sich, weil er Angst hat.
+          - text: Mika duckt sich tief auf den Boden, weil er Angst hat.
             correct: false
             info: Dass er sich duckt, kann man sehen. „Weil er Angst hat“ ist eine Deutung. Der Satz mischt beides.
-          - text: Mika wirkt nervös und zittert.
+          - text: Mika wirkt vor dem Besucher nervös und zittert.
             correct: false
             info: Das Zittern kann man sehen. „Nervös“ ist eine Deutung, auch wenn das Wort kurz ist.
           - text: Mika steht still, die Ohren zeigen nach vorn.
             correct: true
             info: Richtig. Stillstehen und Ohren nach vorn kann man sehen. Es steht keine Erklärung dabei.
-          - text: Mika wedelt und ist darum froh.
+          - text: Mika wedelt mit der Rute und ist darum froh.
             correct: false
             info: Das Wedeln kann man sehen. „Darum froh“ ist eine Deutung, und eine unsichere dazu.
         explanation: Eine Beobachtung nennt nur, was man sieht oder hört. Sobald ein Gefühl oder ein „weil“ vorkommt, ist ein Teil davon eine Deutung.
@@ -137,7 +137,7 @@ blocks:
         id: wedeln-vergleich
         text: "Jona sieht zwei Hunde, die beide die Rute hoch tragen und wedeln. Hund A: Körper locker, Ohren entspannt, geht langsam auf Selin zu. Hund B: Körper steif, Blick starr, Ohren nach vorn. Welcher Satz ist am besten begründet?"
         options:
-          - text: Das Wedeln ist gleich, doch Hund A wirkt locker und Hund B angespannt.
+          - text: Hund A wirkt locker, Hund B angespannt, obwohl beide wedeln.
             correct: true
             info: Richtig. Wedeln zeigt nur Erregung. Körper, Blick und Ohren zeigen den Unterschied.
           - text: Beide Hunde zeigen dasselbe, denn beide wedeln mit hoher Rute.
@@ -154,12 +154,12 @@ blocks:
         id: stummelschwanz
         text: Manche Hunde haben von Geburt an nur einen kurzen Stummel statt einer Rute. Warum verstehen andere Hunde ihre Stimmung oft schlechter?
         options:
-          - text: Hunde erkennen Stimmung nur an der Rute, ohne sie sind sie stumm.
+          - text: Ohne Rute fühlt der Hund keine Stimmung mehr.
             correct: false
-            info: Hunde nutzen auch Ohren, Körper und Fell. Ohne Rute fehlt nur ein Signal.
-          - text: Am Stummel können sich keine Haare im Nacken aufstellen.
+            info: Ein Hund fühlt auch ohne Rute. Es fehlt nur ein Signal, das andere sehen.
+          - text: Der Stummel hat keine Muskeln und kann nicht wedeln.
             correct: false
-            info: Die Haare im Nacken haben mit der Rute nichts zu tun. Sie hängen an eigenen Muskeln im Nacken.
+            info: Auch ein Stummel bewegt sich. Er ist nur aus der Ferne schwer zu erkennen.
           - text: Der Stummel zeigt Höhe und Schwung aus der Ferne kaum.
             correct: true
             info: Richtig. Eine lange Rute sieht man weit. Ein kurzer Stummel ist schwer zu erkennen.
@@ -178,21 +178,23 @@ blocks:
         solution: |
           Sicher kann ich sagen, dass Mika erregt ist, denn die Haare im Nacken sind aufgestellt. Ob er droht, weiß ich nicht:
           Rute und Wedeln sprechen dagegen. Ich müsste noch Körperhaltung und Ohren beobachten.
-      - type: matching
-        id: teil-aufgabe
-        text: Ordne jedem Körperteil des Hundes zu, warum es als Signal taugt.
-        pairs:
-          - left: Ohren
-            right: Sie lassen sich drehen, darum zeigen sie, worauf der Hund achtet.
-          - left: Haare im Nacken
-            right: Ein Muskel an jeder Wurzel stellt sie auf, darum wirkt der Hund größer.
-          - left: Rute
-            right: Sie ragt hinten heraus, darum sieht man sie schon von Weitem.
-          - left: Gestreckte Beine
-            right: Das Gewicht liegt vorn, darum kann sich der Hund sofort abstoßen.
-        distractors:
-          - Sie halten das Fell warm, darum wirkt der Hund größer.
-        explanation: Bei jedem Teil gehört der Bau zur Aufgabe. Weil sich die Ohren drehen, zeigen sie die Richtung der Aufmerksamkeit. Weil sich Haare aufstellen, wirkt das Fell größer.
+      - type: single-choice
+        id: schlappohren
+        text: Ein Hund hat lange, schwere Schlappohren. Welches Signal dieser Seite kann man bei ihm schlechter lesen, und warum?
+        options:
+          - text: Das Sträuben der Haare, denn lange Ohren liegen auf dem Nacken.
+            correct: false
+            info: Die Haare im Nacken kann man trotzdem sehen. Ohren verdecken sie nicht.
+          - text: Die Ohrstellung, denn lange Ohren richten sich kaum auf oder an.
+            correct: true
+            info: Richtig. Hängende, schwere Ohren bewegen sich weniger sichtbar. Der Hund zeigt mehr mit Körper und Rute.
+          - text: Die Rute, denn Schlappohren verdecken sie von der Seite.
+            correct: false
+            info: Die Rute sitzt hinten und ragt heraus. Ohren verdecken sie nicht.
+          - text: Alle Signale, denn Schlappohren sind schlecht zum Hören.
+            correct: false
+            info: Schlappohren sind kein Zeichen für schlechtes Hören. Der Hund zeigt trotzdem viel mit Körper, Rute und Fell.
+        explanation: Die Ohren zeigen ihre Stellung nur, wenn sie sich gut bewegen lassen. Weil lange Ohren das kaum tun, sieht man hier weniger. Der Körper zeigt dann mehr.
   - type: section
     id: ausblick
     title: Das Protokoll wird länger

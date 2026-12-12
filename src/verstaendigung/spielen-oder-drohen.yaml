@@ -42,7 +42,7 @@ blocks:
       - type: text
         text: |
           - **Maul:** Die Lefzen sind die Lippen des Hundes. Sie können sich zurückziehen, dann werden die Zähne sichtbar. Zähne
-            sind die Waffe des Hundes. Weil der andere das weiß, versteht er: Ich kann beißen. Zähne zu zeigen ist darum meist eine Drohung.
+            sind die Waffe des Hundes. Weil der andere das weiß, versteht er: Ich kann beißen. Zähne zu zeigen ist darum meist eine Drohung. Beim Spielen ist das Maul nur locker offen, die Lefzen sind nicht hochgezogen.
           - **Spielverbeugung:** Der Hund senkt den Vorderkörper tief, das Hinterteil bleibt oben, die Rute wedelt locker und das
             Maul ist offen. Er hüpft oft hin und her. Weil er dabei locker und tief steht, wirkt er nicht bedrohlich,
             und der andere versteht: Ich will spielen.
@@ -64,7 +64,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: Ein Signal allein reicht oft nicht. Erst mehrere Beobachtungen zusammen machen eine Deutung sicherer. Reichen sie nicht, bleibt die Deutung offen.
+            text: "Ein Signal allein reicht oft nicht. Erst mehrere Beobachtungen zusammen machen eine Deutung sicherer. Reichen sie nicht, bleibt die Deutung offen. Bei einem fremden Hund: Abstand halten und eine erwachsene Person fragen."
   - type: section
     id: uebung
     title: Aufgaben
@@ -93,7 +93,7 @@ blocks:
             info: Wedeln zeigt Erregung. Der starre Körper und der feste Blick sprechen gegen Freundlichkeit.
           - text: Stehen bleiben, denn die Signale widersprechen sich.
             correct: true
-            info: Richtig. Wedeln spricht für Freundlichkeit, der starre Körper und der Blick dagegen. Jona hält Abstand und fragt eine erwachsene Person.
+            info: Richtig. Wedeln zeigt Erregung. Der starre Körper und der Blick sprechen eher gegen Freundlichkeit. Jona hält Abstand und fragt eine erwachsene Person.
           - text: Hingehen, denn flache Ohren zeigen eine freundliche Begrüßung.
             correct: false
             info: Flache Ohren gibt es bei Begrüßung und bei Unsicherheit. Sie reichen allein nicht für eine Entscheidung.
@@ -103,21 +103,38 @@ blocks:
         explanation: Wenn Signale sich widersprechen, ist die Deutung unsicher. Dann hält man Abstand, statt zu raten.
       - type: single-choice
         id: ohren-allein
-        text: "Selin sagt: „Der Hund hat die Ohren flach, also hat er Angst.“ Sein Körper ist locker und er wedelt weit. Was antwortest du?"
+        text: "Ben sagt: „Der Hund hat die Ohren flach, den Körper starr und die Rute eingeklemmt, also begrüßt er mich freundlich.“ Was antwortest du?"
         options:
-          - text: Du hast recht, flache Ohren zeigen Angst.
+          - text: Das stimmt, flache Ohren sind eine freundliche Begrüßung.
             correct: false
-            info: Flache Ohren gibt es auch bei einer freundlichen Begrüßung. Ein lockerer Körper spricht gegen Angst.
-          - text: Ohren zeigen bei Hunden gar nichts, nur die Rute zählt.
+            info: Flache Ohren gibt es bei Begrüßung und bei Unsicherheit. Hier sprechen Körper und Rute für Unsicherheit.
+          - text: Das stimmt, denn eingeklemmte Rute zeigt Freude beim Hund.
             correct: false
-            info: Ohren sind ein Signal, aber nur eines von mehreren. Auch die Rute allein reicht nicht.
-          - text: Die Ohren allein reichen nicht, Körper und Wedeln sprechen für Begrüßung.
+            info: Eine eingeklemmte Rute macht den Hund klein. Sie zeigt Unsicherheit, nicht Freude.
+          - text: Das lässt sich nicht sagen, denn Hunde kann man nicht deuten.
+            correct: false
+            info: Man kann Hunde deuten, wenn man mehrere Signale zusammen betrachtet.
+          - text: Eher nicht, Körper und Rute zeigen eine unsichere Stimmung.
             correct: true
-            info: Richtig. Erst Ohren, Körper und Rute zusammen sagen, wie der Hund gestimmt ist.
-          - text: Er wedelt, also ist er sicher freundlich.
+            info: Richtig. Flache Ohren sind nur ein Teil. Starrer Körper und eingeklemmte Rute zeigen Unsicherheit.
+        explanation: Ein Signal besteht aus mehreren Teilen. Erst Ohren, Körper und Rute zusammen sagen, wie der Hund gestimmt ist.
+      - type: single-choice
+        id: langes-fell
+        text: Ein Hund hat so langes Fell vor dem Maul, dass man seine Lippen nicht sieht. Welches Signal dieser Seite ist bei ihm schwer zu lesen, und warum?
+        options:
+          - text: Das Zähnezeigen, denn die Lefzen sind unter dem Fell verdeckt.
+            correct: true
+            info: Richtig. Das Zähnezeigen braucht freie Sicht auf die Lippen. Unter langem Fell sieht man es kaum.
+          - text: Die Spielverbeugung, denn man sieht seine Beine nicht.
             correct: false
-            info: Wedeln zeigt Erregung und ist allein kein sicheres Zeichen. Der lockere Körper hilft bei der Deutung.
-        explanation: Ein Signal besteht aus mehreren Teilen. Nur zusammen sagen Ohren, Körper und Rute, wie der Hund gestimmt ist.
+            info: Die Spielverbeugung zeigt der ganze Körper. Langes Fell vor dem Maul verdeckt die Beine nicht.
+          - text: Die flachen Ohren, denn langes Fell macht den Hund taub.
+            correct: false
+            info: Fell vor dem Maul macht nicht taub. Die Ohren sind trotzdem zu sehen.
+          - text: Alles, denn ohne sichtbares Maul gibt es keine Signale.
+            correct: false
+            info: Ein Hund zeigt viel mit Körper, Ohren und Rute. Nur das Maul ist hier verdeckt.
+        explanation: Weil das Zähnezeigen nur wirkt, wenn man die Lefzen sieht, ist es unter langem Fell schwer zu erkennen. Körper, Ohren und Rute bleiben lesbar.
       - type: matching
         id: beobachtung-deutung
         text: Ordne jeder Beobachtung die Deutung zu, die am besten dazu passt.
@@ -132,6 +149,7 @@ blocks:
             right: Mika wirkt groß und droht
         distractors:
           - Mika schämt sich
+          - Mika ist wütend auf Selin
         explanation: Zu jeder Deutung gehören mehrere Beobachtungen zusammen. Reichen sie nicht aus, bleibt die Deutung offen.
   - type: section
     id: ausblick
