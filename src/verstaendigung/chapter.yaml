@@ -4,3 +4,24 @@ summary: |
   Frau Berg bringt ihren Hund Mika mit in die Klasse 6b. Die Kinder führen ein Beobachtungsprotokoll: Was sehen wir, und was
   könnte es heißen? In diesem Kapitel lernst du, wie Tiere mit Haltung, Lauten, Farben, Düften und Tänzen Signale senden.
 pages: [das-brauchst-du, beobachten, spielen-oder-drohen, sehen-und-hoeren, duefte, bienentanz]
+selfAssessment:
+  pages:
+    - exercises:
+        - /verstaendigung/beobachten/#beschreibung-oder-deutung
+        - /verstaendigung/beobachten/#wedeln-vergleich
+        - /verstaendigung/beobachten/#stummelschwanz
+    - exercises:
+        - /verstaendigung/spielen-oder-drohen/#hund-zaun
+        - /verstaendigung/spielen-oder-drohen/#welche-beobachtung
+        - /verstaendigung/spielen-oder-drohen/#langes-fell
+    - exercises:
+        - /verstaendigung/sehen-und-hoeren/#stichling-truebe
+        - /verstaendigung/sehen-und-hoeren/#sender-empfaenger
+        - /verstaendigung/sehen-und-hoeren/#gans-wache
+    - exercises:
+        - /verstaendigung/duefte/#ameisen-leer
+        - /verstaendigung/duefte/#mops-nase
+        - /verstaendigung/duefte/#pfosten-deutung
+    - exercises:
+        - /verstaendigung/bienentanz/#sonne-wandert
+        - /verstaendigung/bienentanz/#tanzsprache-deutung

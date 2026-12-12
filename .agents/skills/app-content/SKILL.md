@@ -58,7 +58,8 @@ Klexikon „Bienen“, „Hunde“ (Fakten); Menzel, „100 Jahre Schwänzeltanz
 
 1. Neues Kapitel in `src/<kapitel>/chapter.yaml`, in `chapters` von `src/app.yaml`. 2. Seiten wie `src/verstaendigung/beobachten.yaml`
 (gleiche Abschnitts-Ids). 3. Kompetenz aus der Karte (Kapitel 2: `angeborenes-verhalten`, `konditionierung`). 4. Protokoll-Zeilen aus
-Kapitel 1 wieder aufgreifen. 5. Tabelle in `.vibe/research/struktur-funktion.md` ergänzen. 6. `npx --no -- lernapps check`, Commit.
+Kapitel 1 wieder aufgreifen. 5. Tabelle in `.vibe/research/struktur-funktion.md` ergänzen. 6. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (Datei `chapter.yaml`).
+7. `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
