@@ -1,0 +1,54 @@
+---
+name: app-content
+description: Use for any content work in this app - researching, writing, extending, correcting or reviewing its competencies, chapters, pages, rounds, questions, exercises, figures, terms or sources. This app's own content decisions; they take precedence over the generic lernapps content skills. Load it before you change any content.
+---
+
+# Content guide of this app
+
+## Curriculum
+
+Biologie, Klasse 5-6 (Welle 1), später 7-8. Keine Lehrplan-Bindung; Ordnung aus der Lernlandkarte (`biologie`, Strang
+`biologie/umwelt`) und den KMK-Bildungsstandards Biologie (2024). Kapitel 2 (7-8: `angeborenes-verhalten`, `konditionierung`) kommt
+als Inkrement.
+
+## Competencies
+
+- Kapitel `verstaendigung` „Wie Tiere sich verständigen“: `tierkommunikation` · „Ich kann an Beispielen beschreiben, wie Tiere mit Lauten,
+  Duftstoffen, Farben oder Bewegungen miteinander kommunizieren.“ Seiten: `beobachten`, `sehen-und-hoeren`, `duefte`, `bienentanz`.
+- Recap `das-brauchst-du` (`biologie/wirbeltierklassen`), keine eigene Kompetenz.
+
+## Content structure
+
+Jede Seite: `ziel` · `einstieg` (Beobachten, erst beschreiben) · `erklaerung` (je Teil Bau → Aufgabe → Grund, Bild mit Legende, Definitionen,
+Merke) · `uebung` (4+ Übungen, Hälfte Anwenden/Deuten) · `ausblick`. Geschichte: Klasse 6b (Jona, Selin, Mia, Frau Berg) und Frau Bergs
+Hund Mika. Das **Beobachtungsprotokoll** (Beobachtung | Deutung | Signalart) wächst von Seite zu Seite. Tabelle Teil | Bau | Funktion |
+Grund | Stelle | Übung: `.vibe/research/struktur-funktion.md`.
+
+## Terminology
+
+Beschreiben (was ich sehe) und Deuten (was es heißen könnte) werden auf jeder Seite getrennt. Wörter: Beobachtung, Deutung, Signal,
+Sender, Empfänger, Protokoll, Duftstoff, Bienentanz (nicht „Bienensprache“; einmal erwähnt: „Tanzsprache“ ist keine Sprache mit Wörtern). Nicht
+vermenschlichen („Mika lächelt“ ist eine Deutung). Du-Anrede, Dezimalkomma, Einheiten mit Leerzeichen.
+
+## Exercise patterns
+
+- Beschreibung oder Deutung zuordnen (`matching`) · Fehler im Protokoll finden (`single-choice`) · Fall mit neuem Tier deuten
+  (`single-choice`/`multiple-choice`) · Vorhersage begründen · Bienentanz ablesen (Komponente `Bienentanz`, Seite `bienentanz`).
+- Falsche Optionen sind echte Fehlvorstellungen; richtige Option nicht die längste, nicht immer an Platz 1 (Nachtrag 4, `.epic/regeln.md`).
+
+## Figures
+
+Darwin-Zeichnungen (gemeinfrei), Fotos von iNaturalist (CC0/CC BY/CC BY-SA, mit `author`), Schema Bienentanz (Tautz/Kleinhenz, CC BY 2.5).
+Beschriftung über `labelled-figure` und Legende, kein Text im Bild. Alt-Texte beschreiben, was man sehen soll. Nachweis in `src/images/`
+und auf der Medienübersicht.
+
+## Sources
+
+Klexikon „Bienen“, „Hunde“ (Fakten); Menzel, „100 Jahre Schwänzeltanz“, Biologie in unserer Zeit 54 (2024), CC BY-SA 4.0 (Rundtanz unter etwa
+100 m, Dauer wächst mit Entfernung); Darwin 1872. Weitere Quellen stehen in `src/app.yaml`.
+
+## Adding a chapter or round
+
+1. Neues Kapitel in `src/<kapitel>/chapter.yaml`, in `chapters` von `src/app.yaml`. 2. Seiten wie `src/verstaendigung/beobachten.yaml`
+(gleiche Abschnitts-Ids). 3. Kompetenz aus der Karte (Kapitel 2: `angeborenes-verhalten`, `konditionierung`). 4. Protokoll-Zeilen aus
+Kapitel 1 wieder aufgreifen. 5. Tabelle in `.vibe/research/struktur-funktion.md` ergänzen. 6. `npx --no -- lernapps check`, Commit.
