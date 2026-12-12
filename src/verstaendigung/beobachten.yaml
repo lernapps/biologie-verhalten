@@ -44,7 +44,7 @@ blocks:
       - type: figure
         image: images/hund-unterwuerfig.webp
         alt: "Schwarz-weiße Zeichnung eines Hundes von der Seite. Die Vorderbeine liegen flach am Boden, der Hinterkörper ist hoch, der Kopf ist nach oben gestreckt, die Ohren hängen und die Rute ist gebogen und hängt tief."
-        caption: "Derselbe Zeichner, ein anderer Hund (1872). Darwin nannte diese Haltung unterwürfig und zugewandt."
+        caption: "Derselbe Hund noch einmal (1872). Darwin nannte diese Haltung „demütig und zugewandt“. Das ist seine Deutung."
         source: "Wikimedia Commons, File:Expression_of_the_Emotions_Figure_6.png (https://commons.wikimedia.org/wiki/File:Expression_of_the_Emotions_Figure_6.png); in Graustufen umgewandelt, verkleinert, als WebP gespeichert"
         author: Briton Riviere (Zeichnung für Charles Darwin, 1872)
         licence: gemeinfrei
@@ -85,7 +85,7 @@ blocks:
           - type: labelled-figure
             image: images/hund-drohend.webp
             alt: "Zeichnung des drohenden Hundes von der Seite. 1 Ohren, die beiden aufrechten Ohren oben am Kopf. 2 Haare im Nacken, die gesträubte Linie hinter dem Kopf. 3 Rute, die steil nach oben stehende Rute hinten. 4 Körperhaltung, der steife Körper auf geraden Beinen."
-            caption: "Vier Teile, die der Hund als Signal nutzt."
+            caption: "Vier Teile in der Zeichnung, mit denen der Hund etwas zeigt."
             legend: true
             labels:
               - { marker: "1", x: 24, y: 18, text: Ohren }
@@ -99,25 +99,25 @@ blocks:
             text: |
               - **Ohren:** Die Ohrmuschel, der sichtbare Teil des Ohres, sitzt auf Muskeln und lässt sich drehen. Dadurch fängt der Hund Geräusche aus einer
                 bestimmten Richtung auf. Weil das so ist, sieht ein anderer Hund an den Ohren, worauf Mika achtet: Stehen sie
-                nach vorn, achtet er auf etwas vor sich. Liegen sie flach am Kopf, macht er sich oft klein und will keinen Streit.
+                nach vorn, achtet er auf etwas vor sich. Liegen sie flach am Kopf, ist der Hund oft unsicher und macht sich klein. Flache Ohren gibt es auch bei einer freundlichen Begrüßung. Darum zählt der ganze Körper.
               - **Haare im Nacken:** An jeder Haarwurzel sitzt ein kleiner Muskel. Zieht er sich zusammen, stellt sich das Haar
-                auf. Weil dann mehr Fell absteht, wirkt der Hund größer, als er ist. Das ist wie bei einer Katze mit Buckel:
-                Ein größerer Körper wirkt stärker.
+                auf. Weil dann mehr Fell absteht, wirkt der Hund größer, als er ist. Auch die Katze
+                stellt das Fell auf und wölbt den Rücken zum Buckel, damit sie größer und höher aussieht. Ein größerer Körper wirkt stärker.
               - **Rute:** Die Rute ist der Schwanz des Hundes. Sie ist die Verlängerung der Wirbelsäule und hat Muskeln. Der Hund kann sie heben, senken und
                 bewegen. Weil sie hinten weit herausragt, sieht man sie schon von Weitem. Steht sie steif hoch, wirkt der Hund
-                groß und droht. Hängt sie tief oder ist sie zwischen die Hinterbeine geklemmt, macht er sich klein. Wedeln zeigt
+                groß und angespannt. Er imponiert oder droht. Hängt sie tief oder ist sie zwischen die Hinterbeine geklemmt, macht er sich klein. Wedeln zeigt
                 vor allem, dass der Hund erregt, also aufgeregt, ist. Ob er sich freut oder angespannt ist, sagt erst die Haltung des ganzen Körpers.
-              - **Körperhaltung:** Steht der Hund steif, mit dem Gewicht nach vorn, ist er bereit, sich zu bewegen. Duckt er
-                sich mit dem ganzen Körper nach unten, zeigt er: Ich bin keine Gefahr. Wer tief am Boden ist, kann nicht
-                sofort zuspringen. Das sieht ein anderer Hund.
+              - **Körperhaltung:** Muskeln halten Rumpf und Beine. Sind die Beine gestreckt und das Gewicht
+                vorn, ist der Hund bereit, loszuspringen. Duckt er sich mit gebeugten Beinen nach unten, kann er nicht sofort
+                zuspringen. Das sieht ein anderer Hund. Meist ist ein geduckter Hund unsicher oder ängstlich. Halte dann Abstand.
               - **Maul:** Die Lefzen sind die Lippen des Hundes. Sie können sich zurückziehen, dann werden die Zähne sichtbar. Weil Zähne seine Waffe sind, heißt
                 das für den anderen: Ich kann beißen.
-              - **Spielverbeugung:** Der Hund senkt den Vorderkörper tief, das Hinterteil bleibt oben, die Rute wedelt locker, die Ohren
-                sind aufmerksam. Er hüpft oft hin und her. Weil sein Körper dabei locker ist und nicht tief angespannt am Boden
-                liegt, versteht der andere: Ich will spielen.
-              - **Entspannt:** Der ganze Körper ist locker, die Rute hängt auf Rückenhöhe und schwingt weit, die Ohren sind
-                weich und die Bewegungen sind rund. Weil keine Muskeln angespannt sind, ist der Hund nicht auf Streit oder Flucht
-                vorbereitet. Ob er sich dabei freut, ist eine Deutung.
+              - **Spielverbeugung:** Der Hund senkt den Vorderkörper tief, das Hinterteil bleibt oben, die Rute wedelt locker, das Maul
+                ist offen. Er hüpft oft hin und her. Er zeigt es kurz vor einem Spiel oder mitten darin. Weil seine Beine locker
+                bleiben und er sofort wieder aufspringen kann, versteht der andere: Ich will spielen.
+              - **Entspannt:** Der Körper ist locker, die Rute liegt in Verlängerung des Rückens und schwingt weit, die Ohren sind
+                weich. Weil der Körper nicht gespannt ist, ist der Hund nicht auf Streit oder Flucht vorbereitet. Ob er sich dabei freut,
+                ist eine Deutung.
           - type: note
             title: "Das Protokoll der Klasse 6b, Zeile 1, zu Mikas Drohhaltung"
             blocks:
@@ -137,85 +137,86 @@ blocks:
     blocks:
       - type: open-task
         id: zeichnung-beschreiben
-        task: "Sieh dir noch einmal die zweite Zeichnung an, den Hund, der sich duckt. Schreib eine Protokollzeile: Was siehst du (Beobachtung), was könnte es heißen (Deutung) und auf welchem Weg zeigt er es (Signalart)?"
+        task: "Sieh dir noch einmal die zweite Zeichnung an. Schreib eine Protokollzeile: Was siehst du (Beobachtung)? Was könnte es heißen (Deutung)? Auf welchem Weg zeigt der Hund es (Signalart)?"
         points:
-          - text: "In der Beobachtung stehen nur sichtbare Dinge, zum Beispiel tiefer Vorderkörper, hängende Ohren, tief hängende Rute."
+          - text: "In der Beobachtung stehen nur sichtbare Dinge, zum Beispiel tiefer Vorderkörper, Hinterteil oben, offenes Maul, hängende Ohren."
             source: "/verstaendigung/beobachten/#erklaerung"
-          - text: "In der Deutung steht, was die Haltung bedeuten könnte, ohne ein Gefühl wie „schämt sich“."
+          - text: "Die Deutung sagt, was es heißen könnte, zum Beispiel freundlich oder spielerisch, und nennt kein menschliches Gefühl wie „schämt sich“."
             source: "/verstaendigung/beobachten/#erklaerung"
           - text: "Als Signalart steht die Körperhaltung."
             source: "/verstaendigung/beobachten/#erklaerung"
         solution: |
-          Beobachtung: Der Vorderkörper liegt tief am Boden, die Ohren hängen, die Rute hängt gebogen nach unten, der Kopf ist
-          nach oben gereckt. Deutung: Der Hund macht sich klein und zeigt, dass er keine Gefahr ist. Signalart: Körperhaltung.
+          Beobachtung: Der Vorderkörper ist tief, das Hinterteil oben, das Maul offen, die Ohren hängen, der Kopf ist gereckt.
+          Deutung: Das könnte eine freundliche Aufforderung sein, ähnlich der Spielverbeugung. Darwin nannte es „demütig und
+          zugewandt“. Weil sich beide Deutungen unterscheiden, braucht man mehr Beobachtungen. Signalart: Körperhaltung.
       - type: single-choice
         id: beschreibung-oder-deutung
-        text: "Selin schreibt in die Spalte „Beobachtung“: „Mika guckt schuldbewusst und senkt den Kopf.“ Welches Wort gehört nicht in diese Spalte?"
+        text: Mia soll nur eine Beobachtung in die Spalte „Beobachtung“ schreiben. Welcher Satz ist eine reine Beobachtung?
         options:
-          - text: guckt
+          - text: Mika ist traurig und lässt den Kopf hängen.
             correct: false
-            info: Dass Mika irgendwohin guckt, kann man sehen. Es gehört in die Spalte „Beobachtung“.
-          - text: schuldbewusst
+            info: Dass der Kopf hängt, kann man sehen. „Traurig“ ist ein Gefühl und eine Deutung.
+          - text: Mika wedelt mit der Rute, also freut er sich.
+            correct: false
+            info: Das „also“ macht daraus eine Deutung. Wedeln zeigt vor allem Erregung.
+          - text: Mika fühlt sich wohl, denn er liegt ruhig da.
+            correct: false
+            info: Dass er ruhig daliegt, kann man sehen. „Fühlt sich wohl“ ist ein Gefühl und eine Deutung.
+          - text: Mika hat die Ohren angelegt und die Rute zwischen die Hinterbeine geklemmt.
             correct: true
-            info: "Richtig. Schuld ist ein Gefühl, das man nicht sieht. Hier deutet Selin Mika wie einen Menschen."
-          - text: senkt
-            correct: false
-            info: Dass der Kopf nach unten geht, kann man sehen und beschreiben.
-          - text: Kopf
-            correct: false
-            info: Der Kopf ist ein Körperteil, das man sieht. Die Deutung steckt in einem anderen Wort.
-        explanation: "In der Beobachtung steht nur, was du siehst: Kopf gesenkt. Ob Mika sich schuldig fühlt, ist eine Deutung."
+            info: Richtig. Beides kann man sehen. Es steht keine Erklärung dabei, was Mika fühlt.
+        explanation: Eine Beobachtung nennt, was man sieht, zum Beispiel Ohren und Rute. Sobald ein Gefühl oder ein „also“ vorkommt, ist es eine Deutung.
       - type: single-choice
         id: wedeln-vergleich
-        text: "Jona beobachtet zwei Hunde, die beide wedeln. Hund A: Rute hoch, Körper steif, Ohren nach vorn, kurzes schnelles Wedeln. Hund B: Rute auf Rückenhöhe, Körper locker, Ohren entspannt, weites Wedeln. Was folgt daraus?"
+        text: "Jona beobachtet zwei Hunde, die beide wedeln. Hund A: Rute hoch, Körper steif, Ohren nach vorn, kurzes schnelles Wedeln. Hund B: Rute in Verlängerung des Rückens, Körper locker, Ohren entspannt, weites Wedeln. Was folgt daraus?"
         options:
           - text: Beide Hunde freuen sich, denn beide wedeln mit der Rute.
             correct: false
             info: Wedeln allein sagt nicht, ob sich ein Hund freut. Es zeigt Erregung.
-          - text: "Hund A wirkt angespannt, Hund B locker, denn die Haltung unterscheidet die beiden."
+          - text: Hund A freut sich mehr, denn er wedelt schneller als Hund B.
+            correct: false
+            info: Schnelles Wedeln zeigt Erregung, aber nicht Freude. Hund A ist steif und aufmerksam, das spricht für Anspannung.
+          - text: Hund A wirkt angespannt, Hund B locker, denn die Haltung unterscheidet die beiden.
             correct: true
             info: Richtig. Erst Rute, Körper und Ohren zusammen sagen, wie ein Hund gestimmt ist.
           - text: Hund B droht, denn er schwingt die Rute weiter als Hund A.
             correct: false
-            info: Wie weit eine Rute schwingt, sagt allein noch nicht, ob ein Hund droht. Ein lockerer Körper spricht eher gegen Drohen.
-          - text: Hund A ist müde, denn er wedelt nur ganz kurz und schnell.
-            correct: false
-            info: Ein müder Hund steht nicht steif mit Ohren nach vorn. Steif und aufmerksam heißt angespannt.
-        explanation: Das Wedeln ist bei beiden gleich, es zeigt Erregung. Ob die Hunde angespannt oder entspannt sind, sieht man an Körper und Ohren.
+            info: Wie weit eine Rute schwingt, sagt allein nichts über Drohen. Ein lockerer Körper spricht gegen Drohen.
+        explanation: Das Wedeln ist bei beiden da, es zeigt Erregung. Ob sie angespannt oder entspannt sind, sieht man an Körper und Ohren.
       - type: single-choice
-        id: hund-zaun
-        text: "Jona sieht einen Hund hinter einem Zaun. Die Ohren liegen flach am Kopf, die Rute ist zwischen die Hinterbeine geklemmt, der ganze Körper ist tief geduckt, der Blick geht zur Seite. Welche Deutung passt zu dem, was er sieht?"
+        id: ohren-allein
+        text: "Zwei Hunde haben flache Ohren. Hund 1 begrüßt Selin, sein Körper ist locker und er wedelt weich. Hund 2 steht starr, die Rute ist eingeklemmt und er sieht zur Seite. Warum reicht der Blick auf die Ohren nicht?"
         options:
-          - text: Der Hund droht, denn Ohren nach hinten bedeuten Angriff.
+          - text: Flache Ohren zeigen bei beiden Hunden dasselbe, nämlich Angst.
             correct: false
-            info: Zum Drohen macht sich ein Hund groß. Er steht steif, die Rute steht hoch, die Haare sind gesträubt. Hier ist alles klein und tief.
-          - text: Der Hund horcht auf ein Geräusch vor ihm.
+            info: Hund 1 ist locker und wedelt weich. Das passt nicht zu Angst.
+          - text: Ohren kann man bei Hunden nicht deuten, nur die Rute zählt.
             correct: false
-            info: Beim Horchen stehen die Ohren nach vorn. Hier liegen sie flach am Kopf.
-          - text: Der Hund fordert Jona zum Spielen auf.
-            correct: false
-            info: Bei der Spielverbeugung ist das Hinterteil oben, die Rute wedelt locker und der Körper ist locker. Hier ist der ganze Körper tief und angespannt.
-          - text: Der Hund macht sich klein und zeigt, dass er keine Gefahr ist.
+            info: Ohren sind ein Signal, aber nur eines von mehreren. Auch die Rute allein reicht nicht.
+          - text: Die Ohren sind nur ein Teil des Signals, Körper und Rute zeigen den Unterschied.
             correct: true
-            info: Richtig. Ohren angelegt, Rute eingeklemmt und tiefer Körper machen den Hund klein. Das ist das Gegenteil von Drohen.
-        explanation: Wer sich klein macht, will keinen Streit. Das Signal ist das Gegenstück zum Drohen mit hoher Rute und gesträubtem Fell.
+            info: Richtig. Flache Ohren gibt es bei Begrüßung und bei Unsicherheit. Erst Körper und Rute zeigen, was gemeint ist.
+          - text: Flache Ohren zeigen, dass der Hund schlecht hört.
+            correct: false
+            info: Flache Ohren sind ein Signal der Stimmung und sagen nichts über das Hören. Ein Hund hört auch mit angelegten Ohren.
+        explanation: Ein Signal besteht aus mehreren Teilen. Nur zusammen sagen Ohren, Rute und Körper, wie der Hund gestimmt ist.
       - type: single-choice
         id: katze-buckel
-        text: "Mia sieht zwei Katzen. Katze A: Fell glatt, Rücken gerade, Ohren aufrecht. Katze B: Fell gesträubt, Rücken gewölbt, Schwanz buschig. Ein Kater schaut beide an. Was nimmt er bei Katze B wahr?"
+        text: "Eine Katze sitzt im Winter draußen, Fell aufgestellt, Rücken rund, Ohren ruhig, kein anderes Tier in der Nähe. Katze B steht seitlich zu einem Kater, Fell gesträubt, Rücken gewölbt, Schwanz buschig. Was reicht allein nicht, um bei Katze B zu sagen: Sie droht?"
         options:
-          - text: Sie ist größer geworden, weil sich ihre Knochen gestreckt haben.
+          - text: Dass sie ihren Schwanz buschig macht.
             correct: false
-            info: Knochen wachsen nicht in Sekunden. Nur das Aussehen ändert sich.
-          - text: Sie hat sich aufgebläht, weil sie tief eingeatmet hat.
-            correct: false
-            info: Beim Atmen wird der Brustkorb nur etwas weiter. Das Fell macht den größten Unterschied.
-          - text: Sie wirkt größer, weil ihr Fell aufgestellt ist.
+            info: Ein buschiger Schwanz zeigt Erregung. Zusammen mit dem Gegenüber passt er zu Drohen.
+          - text: Dass ihr Fell aufgestellt ist, denn das tut auch eine frierende Katze.
             correct: true
-            info: Richtig. Die Katze ist nicht größer geworden, sie sieht nur größer aus. Das ist ein Signal an den Kater.
-          - text: Ihr ist kalt, deshalb hat sie das Fell aufgestellt.
+            info: Richtig. Aufgestelltes Fell wärmt auch bei Kälte. Erst zusammen mit Buckel, Kater und Haltung wird es ein Drohsignal.
+          - text: Dass sie seitlich zum Kater steht.
             correct: false
-            info: Aufgestelltes Fell kann bei Kälte wärmen. Zusammen mit dem Buckel ist es aber ein Signal an den Kater.
-        explanation: Muskeln an den Haarwurzeln stellen das Fell auf, der Buckel wölbt den Rücken. Katze B wirkt dadurch größer und stärker, ohne dass sie kämpfen muss.
+            info: Die Seitenstellung macht den Körper größer. Das passt zu einem Signal an den Kater.
+          - text: Dass der Kater sie ansieht.
+            correct: false
+            info: Das Ansehen gehört zur Situation, es ist kein Körperteil der Katze, das man deutet.
+        explanation: Aufgestelltes Fell hat zwei Gründe, Kälte und Erregung. Erst Buckel, Haltung und Gegenüber zeigen, welches gemeint ist.
       - type: matching
         id: beobachtung-deutung
         text: Ordne jeder Beobachtung die Deutung zu, die am besten dazu passt.
@@ -224,10 +225,10 @@ blocks:
             right: Mika fordert zum Spielen auf
           - left: Ohren nach vorn, Blick starr zur Tür, Körper still
             right: Mika achtet auf etwas an der Tür
-          - left: Rute eingeklemmt, Ohren flach, ganzer Körper tief
-            right: Mika macht sich klein und will keinen Streit
+          - left: Ohren flach, Körper locker, Rute wedelt weit
+            right: Mika begrüßt freundlich
           - left: Rute steil hoch, Haare im Nacken gesträubt, Körper steif
-            right: Mika droht und will größer wirken
+            right: Mika wirkt groß und droht
         distractors:
           - Mika schämt sich
         explanation: Zu jeder Deutung gehören mehrere Beobachtungen zusammen. Ohren, Rute, Fell und Körper müssen zusammenpassen.
