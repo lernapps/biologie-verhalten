@@ -52,3 +52,10 @@ Klexikon „Bienen“, „Hunde“ (Fakten); Menzel, „100 Jahre Schwänzeltanz
 1. Neues Kapitel in `src/<kapitel>/chapter.yaml`, in `chapters` von `src/app.yaml`. 2. Seiten wie `src/verstaendigung/beobachten.yaml`
 (gleiche Abschnitts-Ids). 3. Kompetenz aus der Karte (Kapitel 2: `angeborenes-verhalten`, `konditionierung`). 4. Protokoll-Zeilen aus
 Kapitel 1 wieder aufgreifen. 5. Tabelle in `.vibe/research/struktur-funktion.md` ergänzen. 6. `npx --no -- lernapps check`, Commit.
+
+## Rules learned from mistakes
+
+- Wedeln ist kein Zeichen von Freude; Freude oder Anspannung zeigt erst die Haltung des ganzen Körpers.
+- Die Darwin-Zeichnung „Figure 6“ zeigt einen Hund in unterwürfiger Haltung, nicht Angst; im Text „macht sich klein“ sagen.
+- Übungen: richtige Option nicht die längste, nicht immer an Platz 1; Wörter der Frage nicht in der richtigen Option (Nachtrag 4).
+- Protokoll bei 360 px als Liste in einer `note`, nicht als Tabelle mit drei Spalten (sie scrollt seitlich).
