@@ -33,7 +33,7 @@ blocks:
         image: images/ameise-fuehler.webp
         alt: "Eine rote Waldameise mit dunklem Hinterleib läuft auf einem trockenen Blatt. Vom Kopf gehen zwei lange dünne Fühler nach vorn, der obere ist nach oben gebogen und der untere nach unten."
         caption: "Eine Rote Waldameise. Beschreib, was du am Kopf siehst."
-        source: "iNaturalist-Beobachtung 164495603, https://www.inaturalist.org/observations/164495603; verkleinert, als WebP gespeichert"
+        source: "iNaturalist-Beobachtung 164495603, https://www.inaturalist.org/observations/164495603; verkleinert, als WebP gespeichert; Lizenz laut GBIF-Medienangabe CC0"
         author: Philipp Hoenle (iNaturalist myrmecophil)
         licence: CC0-1.0
   - type: section
@@ -68,7 +68,7 @@ blocks:
             image: images/hund-nase.webp
             alt: "Das Gesicht eines Hundes von vorn. Das Fell ist braun mit hellerem Muster, die Augen sind bernsteinfarben und die Nase ist dunkel und glänzend."
             caption: "Die Nase eines Hundes. Die Riechschleimhaut sitzt innen und ist von außen nicht zu sehen."
-            source: "iNaturalist-Beobachtung 382216141, https://www.inaturalist.org/observations/382216141; verkleinert, als WebP gespeichert"
+            source: "iNaturalist-Beobachtung 382216141, https://www.inaturalist.org/observations/382216141; verkleinert, als WebP gespeichert; Lizenz laut GBIF-Medienangabe CC BY 4.0"
             author: Donsky
             licence: CC-BY-4.0
       - type: section

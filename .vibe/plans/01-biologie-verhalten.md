@@ -86,8 +86,13 @@ Seiten (nur Übungen) und über die ganze App. Behoben: „derselbe Hund“ (Dar
 Spielverbeugung gegen Unterwürfigkeit (Deutung offen), Riechzellen-Zahl beim Menschen (5 bis 30 Millionen), Stichling-Rot für das
 Weibchen nur „vermutlich“, Nordpfeil auf der Bienenkarte, „0° rechts“ im Modell, Empfänger = wahrnimmt und versteht, Glossar
 (Signal, Sender, Empfänger, Signalart, Protokoll, Wabe, innere Uhr), Personen (Ben entfernt), Übergänge Seite 4 zu 5,
-Positionen der richtigen Option (3: 6, 1: 4, 2: 3, 4: 4, keine längste), Selbsttest Pinguin. Ungeprüft: Hundeverhalten,
-Graugans (Zischen, gestreckter Hals), Radar, iNaturalist-Lizenzversion (CC BY 4.0 angenommen). Offen (Hinweise der Prüfung):
+Positionen der richtigen Option (keine längste), Selbsttest Pinguin. Belege nach Rückfrage des Orchestrators geöffnet:
+Hundesignale (Ohren, Rute, Wedeln = Erregung, gesträubtes Fell, Zähne, starrer Blick, Spielaufforderung: Stadt Wien MA 60 „Hunde
+verstehen“ und Tierschutz-Broschüre „Hunde sicher verstehen“), Graugans (NABU: Rufe, Warnen des Trupps, zischende Laute; gestreckter
+Hals und Flügel hoch nicht belegt, darum als offene Deutung formuliert), Radar (Menzel 2024: Radargerät mit Transponder auf der Biene,
+bei Bienen, nicht Fledermäusen), iNaturalist-Lizenzen (GBIF-Medienangaben: CC BY 4.0, CC0; Stichling-Foto ersetzt, weil die
+Version des alten Fotos nicht belegbar war). Nicht belegt: Haarbalgmuskel (Physiologie), Schlappohren und Stummelschwanz (als „wahrscheinlich“
+formuliert). Offen (Hinweise der Prüfung):
 Seite `beobachten` hat rund 700 Wörter (Hinweis, kein Fehler), Schwerkraftsinn und Wahrnehmung des Tanzes nur kurz erklärt, Lefzen
 dünn. Schreib-Lehre: Zuordnungen mit Seitensätzen und die längste richtige Option rutschten mir immer wieder durch.
 

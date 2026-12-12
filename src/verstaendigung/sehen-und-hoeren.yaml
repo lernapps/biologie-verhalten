@@ -33,7 +33,7 @@ blocks:
         image: images/graugans-drohend.webp
         alt: "Eine Gans läuft auf die Kamera zu. Die Flügel sind weit nach oben gestreckt, der Schnabel ist offen und man sieht die rosa Zunge, der Kopf ist nach vorn gestreckt, der Körper ist schräg nach vorn geneigt."
         caption: "Eine Gans läuft nach vorn. Frau Berg sagt: Schreibt nur auf, was ihr seht."
-        source: "iNaturalist-Beobachtung 107582628, https://www.inaturalist.org/observations/107582628; verkleinert, als WebP gespeichert; Lizenz laut iNaturalist: CC BY"
+        source: "iNaturalist-Beobachtung 107582628, https://www.inaturalist.org/observations/107582628; verkleinert, als WebP gespeichert; Lizenz laut GBIF-Medienangabe CC BY 4.0"
         author: Alexis Lours
         licence: CC-BY-4.0
   - type: section
@@ -49,12 +49,12 @@ blocks:
               Ein **Laut** ist ein Signal für die Ohren. Schall breitet sich in alle Richtungen aus und läuft um Büsche und
               Schilf herum. Darum hört man einen Ruf, auch wenn man den Rufer nicht sieht. Vögel haben Ohren: kleine Öffnungen
               seitlich am Kopf, von Federn bedeckt. Weil Rufe weit tragen und keine Sicht brauchen, eignen sie sich zum Warnen.
-              Graugänse rufen kurz, wenn etwas stört. Im Streit zischen sie. Droht eine Gans, streckt sie den Kopf vor, hebt die Flügel an und wirkt dadurch breiter.
+              Graugänse rufen, und der NABU schreibt: Eine Gans kann den ganzen Trupp warnen. Zu ihren Lauten gehören auch zischende. Auf dem Foto am Anfang sind der Schnabel offen und die Flügel hoch. Ob die Gans droht, ruft oder zischt, kann man dem Bild nicht ansehen.
           - type: text
             text: |
-              Eine **Haltung** ist ein Signal für die Augen. In einer Schar, einer Gruppe von Gänsen, steht oft eine Gans still, den Hals gestreckt, den Kopf
-              hoch. Weil sie dann weit sieht und von den anderen gut gesehen wird, können andere Gänse an ihr erkennen: Sie achtet
-              auf etwas. Ob sie die anderen warnen will, ist eine Deutung.
+              Eine **Haltung** ist ein Signal für die Augen. Auf dem Foto der Tierkarte stehen junge Gänse mit gestrecktem Hals und hoch gehobenem Kopf. Weil sie so weit sehen und
+              von den anderen gut gesehen werden, könnte das heißen: Sie achten auf etwas. Das ist nur eine Deutung. Ob sie wirklich
+              wachsam sind oder nur nach Futter schauen, sieht man dem Bild nicht an.
           - type: note
             title: "Die fertige Tierkarte der Graugans"
             blocks:
@@ -62,7 +62,7 @@ blocks:
                 image: images/graugans-schar.webp
                 alt: "Junge Graugänse stehen im hohen Gras zwischen weißen Blumen. Mehrere haben den Hals gestreckt und den Kopf hoch gehoben. Im Vordergrund liegt ein weißer Höckerschwan."
                 caption: "Junge Graugänse mit gestrecktem Hals, vorn ein Höckerschwan."
-                source: "iNaturalist-Beobachtung 375785886, https://www.inaturalist.org/observations/375785886; verkleinert, als WebP gespeichert"
+                source: "iNaturalist-Beobachtung 375785886, https://www.inaturalist.org/observations/375785886; verkleinert, als WebP gespeichert; Lizenz laut GBIF-Medienangabe CC BY 4.0"
                 author: Dave
                 licence: CC-BY-4.0
               - type: text
@@ -87,10 +87,10 @@ blocks:
             blocks:
               - type: figure
                 image: images/stichling-maennchen.webp
-                alt: "Ein kleiner dunkler Fisch liegt schräg auf einer hellen Fläche. Kehle und Bauch hinter dem Kopf sind rot, das Auge ist türkis. Die Schwanzflosse ist durchscheinend."
-                caption: "Ein Stichlingsmännchen in der Laichzeit. Die Kehle ist rot."
-                source: "iNaturalist-Beobachtung 6821115, https://www.inaturalist.org/observations/6821115; verkleinert, als WebP gespeichert"
-                author: Lee Cain
+                alt: "Ein kleiner Fisch liegt in einer Hand. Kehle und Bauch sind leuchtend rot, der Rücken ist grünlich, das Auge ist türkis. Die Schwanzflosse ist durchscheinend."
+                caption: "Ein Stichlingsmännchen im Frühjahr, kurz von Forschenden gehalten. Kehle und Bauch sind rot."
+                source: "iNaturalist-Beobachtung 353702095, https://www.inaturalist.org/observations/353702095; zugeschnitten, verkleinert, als WebP gespeichert; Lizenz laut GBIF-Medienangabe CC BY 4.0"
+                author: Joshua O’Leary
                 licence: CC-BY-4.0
               - type: text
                 text: |
@@ -103,8 +103,8 @@ blocks:
             blocks:
               - type: text
                 text: |
-                  - **Zeile 4, Beobachtung:** Eine Gans steht still, Hals gestreckt, Kopf hoch. **Deutung:** Sie achtet auf etwas, ob sie warnt, ist offen. **Signalart:** Körperhaltung.
-                  - **Zeile 5, Beobachtung:** Eine Gans zischt und die Flügel sind hoch. **Deutung:** Sie droht oder verteidigt sich. **Signalart:** Laut und Körperhaltung.
+                  - **Zeile 4, Beobachtung:** Gänse stehen still, Hals gestreckt, Kopf hoch. **Deutung:** Sie achten vielleicht auf etwas, ob sie warnen, ist offen. **Signalart:** Körperhaltung.
+                  - **Zeile 5, Beobachtung:** Eine Gans hat den Schnabel offen und die Flügel hoch. **Deutung:** Sie droht, verteidigt sich oder ruft, das ist offen. **Signalart:** Körperhaltung, vielleicht Laut.
                   - **Zeile 6, Beobachtung:** Ein Stichling hat im Frühjahr eine rote Kehle. **Deutung:** Er verteidigt ein Revier oder wirbt um ein Weibchen. **Signalart:** Farbe.
           - type: definition
             term: Revier
