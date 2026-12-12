@@ -15,7 +15,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Frau Berg bringt ihren Hund Mika in die Klasse 6b mit. Mika sagt nichts, und doch zeigt er allen, wie es ihm geht.
+          Frau Berg, die Lehrerin der Klasse 6b, bringt ihren Hund Mika mit. Jona, Selin und Mia sind Kinder aus der Klasse. Mika sagt nichts, und doch zeigt er allen, wie es ihm geht.
           Wie schreibst du das auf, ohne ihm Wörter in den Mund zu legen? Nach dieser Seite kannst du **beschreiben**, was du an
           einem Hund siehst, und das von deiner **Deutung** trennen. Du weißt, mit welchen Körperteilen ein Hund anderen etwas zeigt.
   - type: section
