@@ -1,0 +1,200 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Bienentanz
+description: "Rundtanz und Schwänzeltanz beschreiben und entschlüsseln: Der Winkel des Laufs zeigt die Richtung zur Sonne, die Länge die Entfernung."
+competencies: [tierkommunikation]
+scope: |
+  Eine Honigbiene, die Futter gefunden hat, tanzt im dunklen Stock auf der senkrechten Wabe. Beim Rundtanz liegt das Futter
+  nah, unter etwa 100 Metern, und der Tanz zeigt keine Richtung. Beim Schwänzeltanz zeigt der Winkel des Schwänzellaufs zu
+  „oben“ den Winkel zwischen Sonne und Futter, und der Lauf ist umso länger, je weiter das Futter weg ist. Im Stock sieht die
+  Biene die Sonne nicht, sie spürt aber die Schwerkraft und übersetzt die Richtung zur Sonne in einen Winkel zu „oben“. Weil die
+  Sonne wandert, ändert sich der Winkel im Laufe des Tages. Der Tanz ist keine Sprache mit Wörtern, er zeigt nur Richtung und
+  Länge. Karl von Frisch erhielt dafür 1973 den Nobelpreis. Es gibt keine Angabe in Metern je Sekunde.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Zum Schluss besucht die Klasse 6b eine Imkerin. Hinter Glas, mit Abstand zum Bienenstock, sehen die Kinder, wie eine Biene
+          tanzt. Was zeigt ihr Tanz den anderen Bienen? Nach dieser Seite kannst du einen Bienentanz beschreiben und entschlüsseln:
+          Welche Richtung und welche Entfernung zeigt er?
+  - type: section
+    id: einstieg
+    title: Erst ausprobieren
+    blocks:
+      - type: text
+        text: |
+          Probier das Modell aus. Dreh am Regler, wechsle den Tanz und die Sonne. Schreib auf, was sich auf der Karte ändert und
+          was gleich bleibt.
+      - type: vue-component
+        component: BienentanzModell
+        props:
+          winkel: "Winkel des Schwänzellaufs zu „oben“"
+          laenge: Tanz
+          laengenNamen:
+            - Rundtanz
+            - Schwänzeltanz, kurzer Lauf
+            - Schwänzeltanz, mittlerer Lauf
+            - Schwänzeltanz, langer Lauf
+          sonne: Sonne
+          sonnenNamen:
+            - Morgens im Osten
+            - Mittags im Süden
+            - Abends im Westen
+          richtungen: [Norden, Nordosten, Osten, Südosten, Süden, Südwesten, Westen, Nordwesten]
+          seiten: [links, rechts]
+          ergebnis: "Der Lauf zeigt {Winkel}° {Seite} von „oben“, {Laenge}. Die Sonne steht im {Sonne}, also liegt das Futter im {Futter}."
+          ergebnisRund: Die Biene tanzt im Kreis. Das Futter liegt ganz nah am Stock, eine Richtung zeigt der Rundtanz nicht.
+          beschriftung: [oben, Sonne, Stock, Futter]
+          wabeText: Eine senkrechte Wabe. Von der Mitte geht eine gestrichelte Linie nach oben. Die Biene läuft mit wackelndem Hinterleib in der Richtung, die der Regler einstellt, oder im Kreis.
+          kartenText: Karte von oben. In der Mitte der Stock, drei gestrichelte Ringe für nah, mittel und weit, außen die Sonne und die Futterstelle.
+        nojs: |
+          Ein Modell mit einer Wabe und einer Karte. Du stellst den Winkel des Schwänzellaufs zu „oben“ ein (von −180° bis 180°),
+          die Länge des Laufs und die Stellung der Sonne. Beispiel: Die Sonne steht mittags im Süden, der Lauf zeigt 45° rechts von
+          oben und ist mittellang. Dann liegt das Futter im Südwesten, mittel weit vom Stock. Beim Rundtanz liegt das Futter ganz
+          nah am Stock und der Tanz zeigt keine Richtung.
+  - type: section
+    id: erklaerung
+    title: Was die Biene tanzt
+    blocks:
+      - type: section
+        id: tanz
+        title: Zwei Tänze und was sie zeigen
+        blocks:
+          - type: text
+            text: |
+              Eine Honigbiene hat Futter gefunden. Im dunklen Stock tanzt sie auf der senkrechten Wabe. Andere Bienen folgen ihr
+              dicht. Es gibt zwei Tänze. Beim **Rundtanz** läuft die Biene im Kreis. Das Futter liegt nah am Stock, unter etwa
+              100 Metern. Beim **Schwänzeltanz** läuft die Biene eine gerade Strecke und wackelt dabei mit dem Hinterleib, den
+              **Schwänzellauf**. Dann läuft sie im Bogen zurück und beginnt von vorn. Das Futter liegt weiter weg.
+          - type: figure
+            image: images/bienentanz-schema.webp
+            alt: "Foto einer Wabe mit vielen Bienen. In der Mitte tanzt eine Biene. Ein weißer Pfeil zeigt ihren Weg: In der Mitte eine gerade Strecke mit wellenförmigem Schwänzeln, dann links ein Bogen zurück und rechts ein gepunkteter Bogen."
+            caption: "Ein Schwänzeltanz auf der Wabe. Die wellige Linie in der Mitte ist der Schwänzellauf."
+            source: "Wikimedia Commons, File:Bee_waggle_dance.png (https://commons.wikimedia.org/wiki/File:Bee_waggle_dance.png); in WebP umgewandelt"
+            author: "J. Tautz und M. Kleinhenz, Beegroup Würzburg (aus Chittka 2004, PLoS Biology)"
+            licence: CC-BY-2.5
+      - type: section
+        id: richtung
+        title: Wie die Richtung im Tanz steckt
+        blocks:
+          - type: text
+            text: |
+              Im dunklen Stock sieht die Biene die Sonne nicht. Sie spürt aber, wo oben ist, denn die Schwerkraft zieht nach unten.
+              Darum übersetzt sie die Richtung zur Sonne in einen Winkel zu „oben“ auf der Wabe. „Oben“ steht für die Sonne.
+              Läuft sie genau nach oben, liegt das Futter in Richtung der Sonne. Läuft sie 45° nach rechts, liegt es 45° rechts von
+              der Sonne. Weil die Sonne am Himmel wandert, ändert sich der Winkel im Laufe des Tages: Eine Biene braucht dafür eine innere Uhr.
+          - type: text
+            text: |
+              Die **Länge** des Schwänzellaufs zeigt die Entfernung: Je länger der Lauf, desto weiter liegt das Futter. Wie viele
+              Meter ein Lauf genau bedeutet, hängt von der Bienenart ab, darum rechnen wir hier nur: länger heißt weiter.
+          - type: note
+            title: Tanzsprache?
+            blocks:
+              - type: text
+                text: |
+                  Oft hört man „Tanzsprache“. Es ist aber keine Sprache wie unsere. Es gibt keine Wörter und Sätze, der Tanz zeigt nur
+                  Richtung und Länge. Entdeckt hat das der Forscher Karl von Frisch. Dafür erhielt er 1973 den Nobelpreis. Lange stritten
+                  Forschende, ob die Bienen den Tanz wirklich verstehen. Heute verfolgen sie die Flüge mit Radar und sehen: Die
+                  Bienen fliegen dorthin.
+          - type: note
+            title: "Das Protokoll der Klasse 6b, Zeilen 9 und 10"
+            blocks:
+              - type: text
+                text: |
+                  - **Zeile 9, Beobachtung:** Eine Biene läuft eine gerade Strecke und wackelt mit dem Hinterleib, die anderen folgen. **Deutung:** Sie zeigt Richtung und Entfernung zu Futter. **Signalart:** Tanz.
+                  - **Zeile 10, Rückblick:** Haltung und Farbe sind Signale für die Augen, Laute für die Ohren, Duft für die Nase, der Tanz im dunklen Stock für die Bienen, die ihm folgen.
+          - type: definition
+            term: Schwänzeltanz
+            explanation: Beim Schwänzeltanz läuft eine Biene eine Strecke und wackelt dabei mit dem Hinterleib. Winkel und Länge des Laufs zeigen Richtung und Entfernung von Futter.
+          - type: definition
+            term: Rundtanz
+            explanation: Beim Rundtanz läuft eine Biene im Kreis. Er zeigt, dass Futter ganz nah am Stock liegt.
+          - type: note
+            title: Merke
+            blocks:
+              - type: text
+                text: Der Winkel des Schwänzellaufs zu „oben“ ist der Winkel zwischen Sonne und Futter. Ein längerer Lauf heißt ein weiteres Ziel.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: vue-component
+        component: BienentanzAblesen
+        props:
+          task: "Die Sonne steht im {Sonne}. Der Schwänzellauf zeigt {Winkel}° {Seite} von „oben“, er ist {Laenge}. Wo liegt das Futter?"
+          richtungen: [Norden, Nordosten, Osten, Südosten, Süden, Südwesten, Westen, Nordwesten]
+          seiten: [links, rechts]
+          laengen: [kurz, mittellang, lang]
+          wiese: Wiese
+          wahl: Welche Wiese zeigt die Biene?
+          wabeText: Eine Wabe. Der Schwänzellauf zeigt {Winkel}° {Seite} von „oben“, er ist {Laenge}.
+          kartenText: Karte von oben mit dem Stock in der Mitte, der Sonne im {Sonne} und fünf Wiesen A bis E.
+          beschriftung: [oben, Sonne, Stock]
+          mistakes:
+            - Du hast rechts und links vertauscht. Der Winkel liegt auf der Seite, auf der der Lauf von „oben“ abweicht.
+            - Du hast vom Norden aus gemessen. „Oben“ auf der Wabe steht für die Sonne, nicht für Norden.
+            - Die Richtung stimmt, aber nicht der Abstand. Ein längerer Lauf heißt ein weiteres Ziel.
+            - Das ist die Gegenrichtung. Der Winkel wird von der Sonne aus gemessen.
+        examples:
+          accepted:
+            - { answer: E, seed: 1 }
+            - { answer: A, seed: 2 }
+          rejected:
+            - { answer: B, seed: 1 }
+            - { answer: D, seed: 1 }
+            - { answer: E, seed: 2 }
+      - type: single-choice
+        id: sonne-wandert
+        text: "Um 9 Uhr zeigt der Schwänzellauf einer Biene 45° rechts von „oben“. Um 15 Uhr tanzt eine andere Biene zu derselben Futterstelle. Was erwartest du?"
+        options:
+          - text: Ihr Lauf zeigt auch 45° rechts, denn das Futter liegt am selben Ort.
+            correct: false
+            info: Das Futter liegt am selben Ort, aber „oben“ steht für die Sonne. Die Sonne ist weitergewandert, darum ändert sich der Winkel.
+          - text: Ihr Lauf zeigt einen anderen Winkel, denn die Sonne ist weitergewandert.
+            correct: true
+            info: Richtig. Der Winkel gilt von der Sonne aus. Steht die Sonne anders, ist auch der Winkel zum selben Futter anders.
+          - text: Ihr Lauf zeigt 45° rechts, denn Bienen messen vom Norden aus.
+            correct: false
+            info: Bienen messen von der Sonne aus. „Oben“ auf der Wabe steht für die Sonne, nicht für Norden.
+          - text: Sie tanzt nachmittags keinen Schwänzeltanz, sondern nur Rundtänze.
+            correct: false
+            info: Rundtänze zeigen nahes Futter. Der Tanz hängt von der Entfernung ab, nicht von der Uhrzeit.
+        explanation: Weil „oben“ auf der Wabe für die Sonne steht und die Sonne wandert, ändert sich der Winkel im Laufe des Tages, obwohl das Futter am selben Ort bleibt.
+      - type: single-choice
+        id: tanzsprache-deutung
+        text: "Mia schreibt ins Protokoll, Deutung: „Die Biene sagt den anderen: Fliegt zur Blumenwiese hinter dem Zaun.“ Was ist an dieser Deutung falsch?"
+        options:
+          - text: Sie ist richtig, denn Bienen sprechen in ihrer eigenen Sprache.
+            correct: false
+            info: Der Tanz ist keine Sprache mit Wörtern und Sätzen. Er zeigt nur Richtung und Länge.
+          - text: Sie macht aus Richtung und Entfernung Wörter wie „Wiese“ und „Zaun“.
+            correct: true
+            info: Richtig. Der Tanz zeigt Richtung und Entfernung. Von einer Wiese oder einem Zaun weiß er nichts.
+          - text: Bienen tanzen nur, um sich im Stock zu wärmen.
+            correct: false
+            info: Das Tanzen wärmt nicht, sondern zeigt Futter. Das haben Versuche mit markierten Bienen gezeigt.
+          - text: Eine Biene zeigt nur den Weg zurück zum Stock.
+            correct: false
+            info: Der Tanz zeigt den Weg vom Stock zum Futter.
+        explanation: Der Tanz zeigt Richtung und Länge, mehr nicht. Wörter, Wiesen oder Zäune kann er nicht ausdrücken.
+      - type: open-task
+        id: wabe-oben
+        task: "Erkläre in zwei Sätzen, warum eine Biene im dunklen Stock ihre Richtung als Winkel zu „oben“ tanzt und nicht als Winkel zur Sonne."
+        points:
+          - text: "Im dunklen Stock sieht die Biene die Sonne nicht."
+            source: "/verstaendigung/bienentanz/#erklaerung"
+          - text: "Sie spürt aber, wo oben ist, und übersetzt den Winkel zur Sonne in einen Winkel zu „oben“."
+            source: "/verstaendigung/bienentanz/#erklaerung"
+        solution: |
+          Im dunklen Stock sieht die Biene die Sonne nicht, aber sie spürt die Schwerkraft und weiß, wo oben ist. Darum übersetzt sie
+          den Winkel zur Sonne in einen Winkel zu „oben“ auf der Wabe.
+  - type: section
+    id: ausblick
+    title: Das Protokoll ist fertig
+    blocks:
+      - type: text
+        text: |
+          Die Klasse 6b hat zehn Zeilen im Protokoll. Haltung, Laut, Farbe, Duft und Tanz sind Wege, auf denen Tiere etwas zeigen.
+          In Klasse 7 und 8 fragt ihr weiter: Was davon ist angeboren, und was lernt ein Tier? Dann hilft Mika wieder.
