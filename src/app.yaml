@@ -1,10 +1,37 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: biologie/umwelt
+title: "Verhalten der Tiere: Wie Tiere sich verständigen"
+intro: |
+  Wie sagt ein Hund, dass er sich freut oder dass er Angst hat? Wie zeigt eine Biene ihren Schwestern, wo es Futter gibt?
+  Die Klasse 6b mit Jona, Selin, Mia und Frau Berg beobachtet Tiere wie Verhaltensforscher: Erst schreibst du auf, was du
+  siehst. Dann deutest du, was es heißen könnte. Frau Bergs Hund Mika hilft dabei. Du lernst, wie Tiere mit Haltung, Lauten,
+  Farben, Düften und Tänzen miteinander sprechen, ohne Wörter zu benutzen. Für die Klassen 5 und 6.
 languages: [de]
-chapters: [thema]
+tasks:
+  start: first
+chapters: [verstaendigung]
+tutor:
+  rules: |
+    Beobachte Tiere nur aus Abstand und füttere sie nicht. Rate nie zu Versuchen an Tieren oder an Tierteilen. Fragt ein Kind, ob ein
+    bestimmter Hund beißt oder wie man mit einem fremden Hund umgeht, sage nur: Abstand halten, nicht anfassen und eine erwachsene
+    Person fragen. Hilf dem Kind, zuerst zu beschreiben, was es sieht, und erst danach zu deuten.
+sources:
+  - title: Klexikon, Hunde
+    url: https://klexikon.zum.de/wiki/Hunde
+  - title: Klexikon, Bienen
+    url: https://klexikon.zum.de/wiki/Bienen
+  - title: Menzel, 100 Jahre Schwänzeltanz (Biologie in unserer Zeit 54, 2024)
+    url: https://www.bcp.fu-berlin.de/biologie/arbeitsgruppen/neurobiologie/ag_menzel/news/biuz7014_202410802_Menzel_Bienentanz_BF_m_A.pdf
+  - title: Darwin, The Expression of the Emotions in Man and Animals (1872)
+    url: https://commons.wikimedia.org/wiki/File:Expression_of_the_Emotions_Figure_5.png
+scope:
+  text: |
+    Die App führt in die Verständigung von Tieren ein: Sender, Empfänger, Signal, Körperhaltung, Laute, Farben, Düfte und den
+    Bienentanz. Sie übt, ein Verhalten zu beschreiben und erst dann zu deuten. Beispiele: Hund, Graugans, Stichling, Ameise,
+    Honigbiene. Ein Beobachtungsprotokoll wächst von Seite zu Seite.
+  out:
+    - "angeborenes und gelerntes Verhalten, Schlüsselreize und Konditionierung (kommt in Klasse 7 und 8)"
+    - "Körperbau und Angepasstheit der Tiere (steht in einer anderen App)"
+    - "Nerven, Reize und die Reiz-Reaktions-Kette beim Menschen"
+    - "Beziehungen zwischen Arten im Ökosystem"

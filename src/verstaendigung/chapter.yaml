@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie Tiere sich verständigen
+summary: |
+  Frau Berg bringt ihren Hund Mika mit in die Klasse 6b. Die Kinder führen ein Beobachtungsprotokoll: Was sehen wir, und was
+  könnte es heißen? In diesem Kapitel lernst du, wie Tiere mit Haltung, Lauten, Farben, Düften und Tänzen Signale senden.
+pages: [beobachten]
