@@ -37,8 +37,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Auf der letzten Seite hast du Ohren, Haare, Rute und Haltung gelesen. Hier kommen zwei Dinge dazu. Zuerst ein Teil des
-          Kopfes, dann eine Haltung, die gar nicht droht.
+          Auf der letzten Seite hast du Ohren, Haare, Rute und Haltung gelesen. Hier kommen drei Dinge dazu: ein Teil des
+          Kopfes, eine Haltung, die gar nicht droht, und eine Frage, wie sicher du dir sein kannst.
       - type: text
         text: |
           - **Maul:** Die Lefzen sind die Lippen des Hundes. Sie können sich zurückziehen, dann werden die Zähne sichtbar. Zähne
@@ -103,7 +103,7 @@ blocks:
         explanation: Wenn Signale sich widersprechen, ist die Deutung unsicher. Dann hält man Abstand, statt zu raten.
       - type: single-choice
         id: welche-beobachtung
-        text: Ein Hund hat die Ohren flach am Kopf. Ben fragt, ob der Hund unsicher ist oder freundlich begrüßt. Welche zweite Beobachtung hilft dir am meisten?
+        text: Ein Hund hat die Ohren flach am Kopf. Mia fragt, ob der Hund unsicher ist oder freundlich begrüßt. Welche zweite Beobachtung hilft dir am meisten?
         options:
           - text: Wie alt der Hund ist und wie groß er ist.
             correct: false

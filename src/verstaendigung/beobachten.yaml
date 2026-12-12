@@ -32,7 +32,7 @@ blocks:
               Schreib nur auf, was man sehen oder hören kann.
       - type: text
         text: |
-          Die Klasse 6b sieht eine alte Zeichnung eines Hundes. Der berühmte Forscher Charles Darwin hat sie 1872 in einem Buch gezeigt.
+          Die Klasse 6b sieht eine alte Zeichnung eines Hundes. Sie nennt ihn Mika, so wie Frau Bergs Hund. Der berühmte Forscher Charles Darwin hat sie 1872 in einem Buch gezeigt.
           Schreib drei Sätze, die nur sagen, was du siehst.
       - type: figure
         image: images/hund-drohend.webp
@@ -56,6 +56,12 @@ blocks:
               Darum kommt die Beobachtung zuerst. Dein Protokoll bekommt eine dritte Spalte, die **Signalart**: auf welchem Weg
               ein Tier etwas zeigt, hier durch die Körperhaltung. Sagst du „Mika lächelt“, **vermenschlichst** du ihn.
           - type: definition
+            term: Protokoll
+            explanation: Ein Protokoll ist eine Liste, in die Forschende aufschreiben, was sie beobachten, wie sie es deuten und auf welchem Weg das Tier etwas zeigt.
+          - type: definition
+            term: Signalart
+            explanation: Die Signalart sagt, auf welchem Weg ein Tier etwas zeigt, zum Beispiel durch Körperhaltung, Laut, Farbe, Duft oder Tanz.
+          - type: definition
             term: Beobachtung
             explanation: Eine Beobachtung sagt, was du siehst oder hörst, ohne zu erklären, warum.
           - type: definition
@@ -70,7 +76,7 @@ blocks:
         blocks:
           - type: text
             text: |
-              Ein **Signal** ist etwas, das ein Tier zeigt und ein anderes versteht. Wer zeigt, ist der **Sender**, wer es wahrnimmt, der **Empfänger**. Bei Mikas Drohhaltung ist Mika der Sender und ein fremder Hund der Empfänger. Zu jedem Teil steht hier, wie es gebaut ist, wozu
+              Ein **Signal** ist etwas, das ein Tier zeigt und ein anderes wahrnimmt und versteht. Wer zeigt, ist der **Sender**, wer es wahrnimmt und versteht, der **Empfänger**. Bei Mikas Drohhaltung ist Mika der Sender und ein fremder Hund der Empfänger. Zu jedem Teil steht hier, wie es gebaut ist, wozu
               es dient und warum:
           - type: labelled-figure
             image: images/hund-drohend.webp
@@ -99,6 +105,15 @@ blocks:
               - **Körperhaltung:** Muskeln halten Rumpf und Beine. Sind die Beine gestreckt und das Gewicht
                 vorn, kann er sich sofort abstoßen und loslaufen. Duckt er sich mit gebeugten Beinen nach unten, kann er nicht sofort
                 zuspringen. Auch der Blick gehört dazu: Ein starrer Blick auf den anderen zeigt Anspannung. Das sieht ein anderer Hund. Meist ist ein Hund unsicher oder ängstlich, wenn der ganze Körper tief ist. Halte dann Abstand. Beim Spielen senkt er nur den Vorderkörper, mehr dazu auf der nächsten Seite. Ist der Körper locker, ist der Hund weder auf Streit noch auf Flucht vorbereitet.
+          - type: definition
+            term: Signal
+            explanation: Ein Signal ist etwas, das ein Tier zeigt und ein anderes wahrnimmt und versteht.
+          - type: definition
+            term: Sender
+            explanation: Der Sender ist das Tier, das ein Signal zeigt.
+          - type: definition
+            term: Empfänger
+            explanation: Der Empfänger ist das Tier, das ein Signal wahrnimmt und versteht.
           - type: note
             title: "Das Protokoll der Klasse 6b, Zeile 1, zu Mikas Drohhaltung"
             blocks:

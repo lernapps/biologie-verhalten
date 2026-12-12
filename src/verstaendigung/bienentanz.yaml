@@ -16,7 +16,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zum Schluss besucht die Klasse 6b eine Imkerin. Hinter Glas, mit Abstand zum Bienenstock, sehen die Kinder, wie eine Biene
+          Zum Schluss besucht die Klasse 6b eine Imkerin, die Bienen hält. Hinter Glas, mit Abstand zum Bienenstock, sehen die Kinder, wie eine Biene
           tanzt. Was zeigt ihr Tanz den anderen Bienen? Nach dieser Seite kannst du einen Bienentanz beschreiben und entschlüsseln:
           Welche Richtung und welche Entfernung zeigt er?
   - type: section
@@ -107,6 +107,12 @@ blocks:
                 text: |
                   - **Zeile 9, Beobachtung:** Eine Biene läuft eine gerade Strecke und wackelt mit dem Hinterleib, die anderen folgen. **Deutung:** Sie zeigt Richtung und Entfernung zu Futter. **Signalart:** Tanz.
                   - **Zeile 10, Rückblick:** Haltung und Farbe sind Signale für die Augen, Laute für die Ohren, Duft für die Nase, der Tanz im dunklen Stock für die Bienen, die ihm folgen.
+          - type: definition
+            term: Wabe
+            explanation: Eine Wabe ist die Wand aus Wachs im Bienenstock mit vielen sechseckigen Kammern. Sie steht senkrecht.
+          - type: definition
+            term: innere Uhr
+            explanation: Eine innere Uhr ist ein Zeitsinn im Körper. Er sagt der Biene, wie die Sonne am Himmel gewandert ist.
           - type: definition
             term: Schwänzeltanz
             explanation: Beim Schwänzeltanz läuft eine Biene eine Strecke und wackelt dabei mit dem Hinterleib. Winkel und Länge des Laufs zeigen Richtung und Entfernung von Futter.

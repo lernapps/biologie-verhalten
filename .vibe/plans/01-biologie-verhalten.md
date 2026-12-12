@@ -81,6 +81,16 @@ Konditionierung (Kapitel 2, 7-8); Körperbau der Tiere (#406); Nerven und Reiz-R
 
 **Video:** kein geprüftes YouTube-Video zum Schwänzeltanz gefunden (Suche liefert keine IDs) → Lücke; vorerst keins.
 
+**Prüfungen (Notizen aus Code):** Lernende und Fachprüfer je mehrfach über die Musterseite, nach der Teilung über beide
+Seiten (nur Übungen) und über die ganze App. Behoben: „derselbe Hund“ (Darwins Abb. 6 zeigt einen anderen Hund), Bildunterschrift,
+Spielverbeugung gegen Unterwürfigkeit (Deutung offen), Riechzellen-Zahl beim Menschen (5 bis 30 Millionen), Stichling-Rot für das
+Weibchen nur „vermutlich“, Nordpfeil auf der Bienenkarte, „0° rechts“ im Modell, Empfänger = wahrnimmt und versteht, Glossar
+(Signal, Sender, Empfänger, Signalart, Protokoll, Wabe, innere Uhr), Personen (Ben entfernt), Übergänge Seite 4 zu 5,
+Positionen der richtigen Option (3: 6, 1: 4, 2: 3, 4: 4, keine längste), Selbsttest Pinguin. Ungeprüft: Hundeverhalten,
+Graugans (Zischen, gestreckter Hals), Radar, iNaturalist-Lizenzversion (CC BY 4.0 angenommen). Offen (Hinweise der Prüfung):
+Seite `beobachten` hat rund 700 Wörter (Hinweis, kein Fehler), Schwerkraftsinn und Wahrnehmung des Tanzes nur kurz erklärt, Lefzen
+dünn. Schreib-Lehre: Zuordnungen mit Seitensätzen und die längste richtige Option rutschten mir immer wieder durch.
+
 ## Explore
 
 <!--
