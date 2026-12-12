@@ -52,7 +52,7 @@ Beschreiben, wie Graugans und Stichling mit Lauten, Haltung und Farbe etwas zeig
 ### Was du hier lernst
 
 Die Klasse 6b macht einen Ausflug an einen Teich. Sie bleibt weit weg und füttert nichts. Frau Berg fragt: Wie zeigt
-eine Gans, dass sie etwas bemerkt hat? Und wie zeigt ein Fisch, dass er ein Revier hat? Nach dieser Seite kannst du
+eine Gans, dass sie etwas bemerkt hat? Und wie zeigt ein Fisch, dass ihm ein Stück Ufer gehört? Nach dieser Seite kannst du
 erklären, warum ein Signal zu dem Sinn passen muss, mit dem der Empfänger es wahrnimmt.
 
 ### Erst beschreiben
@@ -73,7 +73,7 @@ Schilf herum. Darum hört man einen Ruf, auch wenn man den Rufer nicht sieht. V�
 seitlich am Kopf, von Federn bedeckt. Weil Rufe weit tragen und keine Sicht brauchen, eignen sie sich zum Warnen.
 Graugänse rufen kurz, wenn etwas stört. Im Streit zischen sie. Droht eine Gans, streckt sie den Kopf vor, hebt die Flügel an und wirkt dadurch breiter.
 
-Eine **Haltung** ist ein Signal für die Augen. In einer Schar steht oft eine Gans still, den Hals gestreckt, den Kopf
+Eine **Haltung** ist ein Signal für die Augen. In einer Schar, einer Gruppe von Gänsen, steht oft eine Gans still, den Hals gestreckt, den Kopf
 hoch. Weil sie dann weit sieht und von den anderen gut gesehen wird, können andere Gänse an ihr erkennen: Sie achtet
 auf etwas. Ob sie die anderen warnen will, ist eine Deutung.
 
@@ -88,7 +88,7 @@ Bild: Junge Graugänse stehen im hohen Gras zwischen weißen Blumen. Mehrere hab
 
 #### Farbe und Tanz beim Stichling
 
-Eine **Farbe** ist ein Signal für die Augen. Der Dreistachlige Stichling ist ein kleiner Fisch. In der Laichzeit im
+Eine **Farbe** ist ein Signal für die Augen. Der Dreistachlige Stichling ist ein kleiner Fisch. In der Laichzeit, wenn Fische Eier legen, im
 Frühjahr werden Kehle und Bauch des Männchens rot. Das Männchen verteidigt dann ein Stück Ufer, sein Revier.
 Taucht ein Weibchen auf, schwimmt das Männchen im Zickzack vor ihm her. Weil Fische Augen haben, die Farben sehen,
 können andere Stichlinge das Rot erkennen. Weil Farbe nur im Licht und in klarem Wasser gut zu sehen ist, braucht
@@ -129,7 +129,7 @@ Ein Signal wirkt nur, wenn der Empfänger es mit einem seiner Sinne wahrnehmen k
 
 ### Was Augen und Ohren nicht zeigen
 
-Gänse rufen, Stichlinge leuchten. Aber Frau Bergs Hund Mika weiß vieles, ohne dass jemand etwas sieht oder hört.
+Gänse rufen, Stichlinge leuchten. Auf dem Heimweg vom Teich schnüffelt Frau Bergs Hund Mika an einem Pfosten, und niemand sieht oder hört etwas.
 Auf der nächsten Seite geht es um Düfte, die Mikas Nase und die Fühler einer Ameise wahrnehmen.
 
 ### Aufgabe signal-schilf

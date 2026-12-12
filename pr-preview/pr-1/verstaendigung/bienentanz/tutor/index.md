@@ -75,9 +75,9 @@ Bild: Foto einer Wabe mit vielen Bienen. In der Mitte tanzt eine Biene. Ein wei�
 
 #### Wie die Richtung im Tanz steckt
 
-Im dunklen Stock sieht die Biene die Sonne nicht. Sie spürt aber, wo oben ist, denn die Schwerkraft zieht nach unten.
+Im dunklen Stock sieht die Biene die Sonne nicht. Sie spürt aber, wo oben ist, denn die Schwerkraft zieht alles nach unten.
 Darum übersetzt sie die Richtung zur Sonne in einen Winkel zu „oben“ auf der Wabe. „Oben“ steht für die Sonne.
-Läuft sie genau nach oben, liegt das Futter in Richtung der Sonne. Läuft sie 45° nach rechts, liegt es 45° rechts von
+Auf der Karte von oben liegt „rechts von der Sonne“ im Uhrzeigersinn um den Stock. Läuft sie genau nach oben, liegt das Futter in Richtung der Sonne. Läuft sie 45° nach rechts, liegt es 45° rechts von
 der Sonne. Weil die Sonne am Himmel wandert, ändert sich der Winkel im Laufe des Tages: Eine Biene braucht dafür eine innere Uhr.
 
 Die **Länge** des Schwänzellaufs zeigt die Entfernung: Je länger der Lauf, desto weiter liegt das Futter. Wie viele
@@ -87,7 +87,7 @@ Meter ein Lauf genau bedeutet, hängt von der Bienenart ab, darum rechnen wir hi
 
 Oft hört man „Tanzsprache“. Es ist aber keine Sprache wie unsere. Es gibt keine Wörter und Sätze, der Tanz zeigt nur
 Richtung und Länge. Entdeckt hat das der Forscher Karl von Frisch. Dafür erhielt er 1973 den Nobelpreis. Lange stritten
-Forschende, ob die Bienen den Tanz wirklich verstehen. Heute verfolgen sie die Flüge mit Radar und sehen: Die
+Forschende, ob die Bienen den Tanz wirklich verstehen. Heute verfolgen sie die Flüge mit einem Radar, einem Gerät, das kleine Sender auf den Bienen findet, und sehen: Die
 Bienen fliegen dorthin.
 
 **Merke: Das Protokoll der Klasse 6b, Zeilen 9 und 10**

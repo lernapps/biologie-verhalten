@@ -78,7 +78,7 @@ und er verfliegt nach einiger Zeit.
 
 Tief in der Hundenase liegt die Riechschleimhaut, eine feuchte Haut mit vielen Riechzellen. Sie ist in Falten
 gelegt, darum hat sie viel Fläche, so wie ein zusammengeknülltes Handtuch mehr Platz einnimmt als ein glattes. Der Vergleich
-hinkt: Die Falten fangen Duftteilchen, kein Wasser. Auf viel Fläche sitzen viel mehr Riechzellen. Ein Mensch hat
+hinkt: Ein Handtuch saugt auf, die Falten fangen Duftteilchen aus der Luft. Auf viel Fläche sitzen viel mehr Riechzellen. Ein Mensch hat
 grob 5 bis 30 Millionen, ein Hund Schätzungen zufolge mehr als 100 Millionen. Genaue Zahlen sind unsicher. Weil nur wenige Duftteilchen in der
 Luft sind, fängt ein Hund mit mehr Riechzellen mehr davon. Bei Hunden mit langer Schnauze hat die Schleimhaut mehr
 Platz, bei Hunden mit sehr kurzer Schnauze weniger. Beim Schnüffeln atmet der Hund kurz und schnell ein. Das wirbelt Luft
