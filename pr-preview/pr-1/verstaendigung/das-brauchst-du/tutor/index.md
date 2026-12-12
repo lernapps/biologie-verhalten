@@ -57,7 +57,7 @@ Honigbiene und Ameise sind Insekten und keine Wirbeltiere: Sie haben keine Wirbe
 - **Vögel** (Graugans): Federn, Lungen, gleichwarm, legen Eier mit Hartschale.
 - **Säugetiere** (Hund): Haare, Lungen, gleichwarm, bringen lebende Junge zur Welt und säugen sie.
 
-Kurztest: Ein Pinguin lebt im Wasser, hat Federn und legt Eier mit Hartschale. Zu welcher Klasse gehört er?
+Kurztest: Ein Pinguin lebt im Wasser, kann nicht fliegen und hat einen Schnabel. Zu welcher Klasse gehört er?
 - Fische, weil er im Wasser lebt: Fische haben Schuppen und atmen mit Kiemen. Ein Pinguin atmet mit Lungen und hat Federn.
 - Säugetiere, weil er warm ist: Auch Vögel sind gleichwarm. Säugetiere haben Haare und säugen ihre Jungen, ein Pinguin nicht.
 - Vögel, weil er Federn hat ✓: Richtig. Federn und Eier mit Hartschale gehören zu den Vögeln, auch wenn ein Pinguin nicht fliegt.

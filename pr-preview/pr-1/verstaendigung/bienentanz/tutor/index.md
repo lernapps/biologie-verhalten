@@ -67,7 +67,7 @@ Interaktiv: Ein Modell mit einer Wabe und einer Karte. Du stellst den Winkel des
 #### Zwei Tänze und was sie zeigen
 
 Eine Honigbiene hat Futter gefunden. Im dunklen Stock tanzt sie auf der senkrechten Wabe. Andere Bienen folgen ihr
-dicht. Im Dunkeln sehen sie nichts, sie spüren die Tänzerin und hören ihr Schwirren. Einzelheiten erforschen Forschende noch. Es gibt zwei Tänze. Beim **Rundtanz** läuft die Biene im Kreis. Das Futter liegt nah am Stock, unter etwa
+dicht. Im Dunkeln sehen sie nichts, sie spüren die Tänzerin und nehmen ihr Schwirren mit den Fühlern wahr. Einzelheiten erforschen Forschende noch. Es gibt zwei Tänze. Beim **Rundtanz** läuft die Biene im Kreis. Das Futter liegt nah am Stock, unter etwa
 100 Metern. Beim **Schwänzeltanz** läuft die Biene eine gerade Strecke und wackelt dabei mit dem Hinterleib, den
 **Schwänzellauf**. Dann läuft sie im Bogen zurück und beginnt von vorn. Das Futter liegt weiter weg.
 

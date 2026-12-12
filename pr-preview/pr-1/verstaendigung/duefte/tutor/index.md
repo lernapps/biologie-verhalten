@@ -140,9 +140,9 @@ entschlüsselst du den Tanz.
 - Aufgabe: Ein Mops hat eine sehr kurze, flache Schnauze, ein Schäferhund eine lange. Was ist deshalb wahrscheinlich bei der Suche nach einer Duftspur?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Schäferhund hat mehr Platz für Schleimhaut und riecht eher besser. – Richtig. Mehr Platz heißt mehr Fläche und mehr Riechzellen. Das ist ein Bau, der zur Aufgabe passt.
   - ✗ Der Mops riecht genauso gut, denn jeder Hund hat dieselbe Nase. – Die Länge der Schnauze bestimmt, wie viel Platz die Riechschleimhaut hat. Das ist bei Hunden verschieden.
   - ✗ Der Mops riecht besser, denn seine Nase liegt näher am Boden. – Wie nah die Nase am Boden ist, ändert die Zahl der Riechzellen nicht.
-  - ✓ Der Schäferhund hat mehr Platz für Schleimhaut und riecht eher besser. – Richtig. Mehr Platz heißt mehr Fläche und mehr Riechzellen. Das ist ein Bau, der zur Aufgabe passt.
   - ✗ Der Schäferhund riecht schlechter, denn eine lange Nase ist zu weit vom Gehirn. – Die Länge der Nase macht den Weg zum Gehirn nicht schlechter. Mehr Schleimhaut bedeutet mehr Riechzellen.
 - Lösung: Der Schäferhund hat mehr Platz für Schleimhaut und riecht eher besser.
 - Erklärung: Auf mehr Fläche sitzen mehr Riechzellen, sie fangen mehr Duftteilchen. Darum riecht ein Hund mit langer Schnauze meist besser.
@@ -164,7 +164,7 @@ entschlüsselst du den Tanz.
 - Aufgabe: Selin sieht, dass Mika lange an einem Pfosten schnüffelt. Sie schreibt in die Spalte „Deutung“: „Mika liest eine Nachricht von seinem Freund Rex.“ Wie beurteilst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das ist richtig, denn Hunde schreiben sich Nachrichten. – Hunde schreiben nicht. Ein Duftzeichen ist ein Signal, aber keine Nachricht mit Wörtern.
+  - ✗ Das stimmt wohl, denn Hunde schreiben sich Nachrichten. – Hunde schreiben nicht. Ein Duftzeichen ist ein Signal, aber keine Nachricht mit Wörtern.
   - ✗ Das ist falsch, denn Mika riecht am Pfosten gar nichts. – Mika kann am Pfosten Duft wahrnehmen. Das Schnüffeln ist beobachtet, nur die Deutung ist offen.
   - ✗ Das ist falsch, denn Hunde schnüffeln nur, um Futter zu finden. – Hunde schnüffeln auch, um Duftzeichen zu lesen. Futter ist nur einer von mehreren Gründen.
   - ✓ Er liest wohl Duftzeichen; „Rex“ ist geraten. – Richtig. Dass er einen Duft prüft, ist wahrscheinlich. Von wem er ist und was er bedeutet, weiß man nicht.

@@ -71,7 +71,7 @@ Bild: Eine Gans läuft auf die Kamera zu. Die Flügel sind weit nach oben gestre
 Ein **Laut** ist ein Signal für die Ohren. Schall breitet sich in alle Richtungen aus und läuft um Büsche und
 Schilf herum. Darum hört man einen Ruf, auch wenn man den Rufer nicht sieht. Vögel haben Ohren: kleine Öffnungen
 seitlich am Kopf, von Federn bedeckt. Weil Rufe weit tragen und keine Sicht brauchen, eignen sie sich zum Warnen.
-Graugänse rufen kurz, wenn etwas stört. Im Streit zischen sie.
+Graugänse rufen kurz, wenn etwas stört. Im Streit zischen sie. Droht eine Gans, streckt sie den Kopf vor, hebt die Flügel an und wirkt dadurch breiter.
 
 Eine **Haltung** ist ein Signal für die Augen. In einer Schar steht oft eine Gans still, den Hals gestreckt, den Kopf
 hoch. Weil sie dann weit sieht und von den anderen gut gesehen wird, können andere Gänse an ihr erkennen: Sie achtet
@@ -138,8 +138,8 @@ Auf der nächsten Seite geht es um Düfte, die Mikas Nase und die Fühler einer 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein auffälliger bunter Fleck am Hals, den der andere sehen muss – Im dichten Schilf versperren Halme die Sicht. Der Fleck würde meist nicht gesehen.
-  - ✗ Ein Tanz mit weit ausgebreiteten Flügeln vor dem Partner – Auch ein Tanz braucht freie Sicht. Im Schilf sieht der Partner ihn nicht.
   - ✓ Ein lauter, weit tragender Ruf, der durch die Halme dringt – Richtig. Schall läuft um Halme herum. Der Partner hört den Ruf, auch wenn er den Rufer nicht sieht.
+  - ✗ Ein Tanz mit weit ausgebreiteten Flügeln vor dem Partner – Auch ein Tanz braucht freie Sicht. Im Schilf sieht der Partner ihn nicht.
   - ✗ Ein starker Duft, der nur im Dunkeln wirkt – Ein Duft wirkt auch am Tag, er ist nicht an die Dunkelheit gebunden. Im Schilf trägt ihn der Wind nur langsam zum Partner.
 - Lösung: Ein lauter, weit tragender Ruf, der durch die Halme dringt
 - Erklärung: Weil Schall um Hindernisse läuft und keine Sicht braucht, passt ein Ruf zum Leben im Schilf. Farben und Tänze brauchen freie Sicht.
@@ -168,7 +168,7 @@ Auf der nächsten Seite geht es um Düfte, die Mikas Nase und die Fühler einer 
   - ✓ ein anderes Stichlingsmännchen im Revier – Richtig. Für ein Männchen heißt das Rot: Das Revier ist besetzt.
   - ✗ das Nest im Sand – Ein Nest nimmt nichts wahr. Ein Empfänger ist immer ein Tier.
 - Lösung: ein Weibchen in der Nähe, das Eier legen will; ein anderes Stichlingsmännchen im Revier
-- Erklärung: Empfänger sind Tiere, die das Signal verstehen, hier das Weibchen und andere Männchen. Ein Tier, das nur zufällig hinsieht, ist kein Empfänger.
+- Erklärung: Empfänger sind Tiere, die das Signal verstehen, hier vermutlich das Weibchen und sicher andere Männchen im Revier. Ein Tier, das nur zufällig hinsieht, ist kein Empfänger.
 - Link: [../?via=tutor#sender-empfaenger](../?via=tutor#sender-empfaenger)
 
 ### Aufgabe gans-protokoll
