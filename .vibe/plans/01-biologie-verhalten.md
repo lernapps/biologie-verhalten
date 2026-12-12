@@ -241,14 +241,14 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen dem Muster (erst beschreiben, dann deuten; Protokoll als Liste; Bau, Aufgabe, Grund; offene Deutung, wo die Wissenschaft sie offen lässt). Teilen: beobachten und spielen-oder-drohen. Danach einmal den Fachprüfer (nur Übungen, Nachtrag 4 und 7) über beide Seiten, bevor sehen-und-hoeren gebaut wird. Offene Deutung bei Graugans, Stichling, Bienen durchhalten (was sieht man, was schließt man, wie sicher). Steckbrief von #406 für Tierkarten, Feld Signale darf ergänzt werden.
-- [ ] Seite sehen-und-hoeren (Graugans, Stichling, Laute und Farben) mit Bildern und Übungen
-- [ ] Seite duefte (Hundenase, Ameisenspur) mit Bildern und Übungen
-- [ ] Komponente Bienentanz (Fable-Agent für Wabe/Karte-Grafik, Logik, Test, nojs) und Seite bienentanz mit Übungen
-- [ ] Recap-Seite das-brauchst-du, app.yaml, chapter.yaml, Glossar, Medien, Lizenzdateien, Lernlandkarten-Felder, selfAssessment
-- [ ] Prüfer: Lernende (page.md) und Fachprüfer (subject.md) über die Musterseite, später über die ganze App; Nachtrag 4 und 7 wörtlich
+- [x] Seite sehen-und-hoeren (Graugans, Stichling, Laute und Farben) mit Bildern und Übungen
+- [x] Seite duefte (Hundenase, Ameisenspur) mit Bildern und Übungen
+- [x] Komponente Bienentanz (Fable-Agent für Wabe/Karte-Grafik, Logik, Test, nojs) und Seite bienentanz mit Übungen
+- [x] Recap-Seite das-brauchst-du, app.yaml, chapter.yaml, Glossar, Medien, Lizenzdateien, Lernlandkarten-Felder, selfAssessment
+- [x] Prüfer: Lernende (page.md) und Fachprüfer (subject.md) über die Musterseite, später über die ganze App; Nachtrag 4 und 7 wörtlich
 <!-- tasks: pages (5 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
 - [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
