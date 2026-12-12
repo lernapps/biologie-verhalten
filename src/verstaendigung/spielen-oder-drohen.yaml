@@ -122,7 +122,7 @@ blocks:
         id: langes-fell
         text: Ein Hund hat so langes Fell vor dem Maul, dass man seine Lippen nicht sieht. Welches Signal dieser Seite ist bei ihm schwer zu lesen, und warum?
         options:
-          - text: Das Zähnezeigen, denn die Lefzen sind unter dem Fell verdeckt.
+          - text: Das Zähnezeigen, denn das Fell verdeckt die Lefzen.
             correct: true
             info: Richtig. Das Zähnezeigen braucht freie Sicht auf die Lippen. Unter langem Fell sieht man es kaum.
           - text: Die Spielverbeugung, denn man sieht seine Beine nicht.

@@ -185,7 +185,7 @@ blocks:
           - text: Das Sträuben der Haare, denn lange Ohren liegen auf dem Nacken.
             correct: false
             info: Die Haare im Nacken kann man trotzdem sehen. Ohren verdecken sie nicht.
-          - text: Die Ohrstellung, denn lange Ohren richten sich kaum auf oder an.
+          - text: Die Ohrstellung, denn lange Ohren richten sich kaum auf.
             correct: true
             info: Richtig. Hängende, schwere Ohren bewegen sich weniger sichtbar. Der Hund zeigt mehr mit Körper und Rute.
           - text: Die Rute, denn Schlappohren verdecken sie von der Seite.
