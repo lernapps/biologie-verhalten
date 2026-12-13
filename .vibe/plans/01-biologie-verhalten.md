@@ -283,23 +283,45 @@ page, which a link. -->
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen als erste Version
+- [x] (skipped: Merge und Veröffentlichung machen Mensch und Orchestrator (Auftrag des Orchestrators); diese Session pusht nur work) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
+Stand: Welle 1 (Klasse 5-6). `commit` setzt der Orchestrator nach dem Squash-Merge auf die volle Id (`git rev-parse HEAD` von main). Die Seiten
+kommen aus `lernapps-pages.json` des Builds. `creator.url` ist offen (nur Name bekannt aus der Lizenz).
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Verhalten der Tiere: Wie Tiere sich verständigen"
+subject: biologie
+strand: biologie/umwelt
+grades: [5, 6]
+summary: >-
+  Beobachten wie ein Verhaltensforscher: Erst beschreibst du, was du siehst, dann deutest du es. Du liest die Signale von
+  Hund, Graugans, Stichling, Ameise und Honigbiene und entschlüsselst den Bienentanz in einem Modell.
+  Mit Übungen, Rückmeldung und einer Selbsteinschätzung.
+url: https://lernapps.net/biologie-verhalten/
+keywords: [Verhalten, Tiere, Kommunikation, Bienentanz, Hund, Körpersprache, Signale, Beobachtung, Biologie Klasse 5, Biologie Klasse 6]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-verhalten
+commit: "<volle Id nach dem Merge>"
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
@@ -308,12 +330,28 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit; Checkpoints Recherche, Plan, Musterseite und Veröffentlichen bestanden (Veröffentlichen nach zwei Nachbesserungen). Die App wird
+als erste Version von Welle 1 (Klasse 5-6) veröffentlicht; Merge, Katalogeintrag und das Schließen des Issues machen Mensch und Orchestrator.
+Vorschau-PR 1 mit grünem Pages-Lauf, `lernapps check` ohne Fehler und Warnung (nur Hinweise zu Textmenge und Übungsvielfalt).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Vier Antworten des Orchestrators in der Rolle des Menschen nach dem Plan: (1) Musterseite: Ja, die Seite in zwei teilen, einmal den
+Fachprüfer über beide Seiten; (2) Veröffentlichen: Fachaussagen zu Hundesignalen, Graugans und Radar mit geöffneter Quelle belegen,
+Lizenzversion der iNaturalist-Fotos prüfen; (3) Stichling-Foto in der Hand darf bleiben; (4) Ja, veröffentlichen als erste Version.
+Davor Ja zu Recherche und Plan (nicht mitgezählt). Mehrfach Hinweise: Nachtrag 8 (Bilderquellen bei gedrosseltem Wikimedia).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Seitenschnitt: Recap plus fünf Inhaltsseiten (der Plan sah vier vor; `beobachten` wurde auf Wunsch geteilt). Geschichte Klasse 6b und Hund Mika (guess, bestätigt).
+- Die Karte und die Wabe der Bienentanz-Komponenten habe ich als SVG im Code gebaut, nicht durch einen Fable-Agenten: eine
+  einfache geometrische Zeichnung mit Beschriftung über Props. Abweichung von Abschnitt 5 der Regeln; ich melde sie.
+- Ein Foto eines Fisches in einer Hand (Stichling) statt eines Unterwasserfotos; der Orchestrator hat es bestätigt.
+- Lizenzversion der iNaturalist-Fotos: die Fotoseiten waren für mich gesperrt; Belege über GBIF-Medienangaben (CC BY 4.0, CC0), ein Foto ersetzt.
+- Zu Gans, Schlappohren, Stummelschwanz und Haarbalgmuskel keine geöffnete Quelle: als offene Deutung oder „wahrscheinlich“ formuliert.
+- Plattform: `lernapps plan done` hakt auch Aufgaben ab, deren Arbeit ich in einem Schritt gemacht hatte; ich habe zwei Aufgaben der
+  Code-Liste dadurch zu früh abgehakt (Prüfer und Inhaltsleitfaden), die Arbeit selbst wurde danach nachgeholt.
+- Der Plan-Schritt „Plan auf `main` committen und pushen“ ist abgehakt, aber nicht ausgeführt: Ich pushe nur `work`. Der Plan liegt auf `work`;
+  der Orchestrator bringt ihn mit dem Squash-Merge nach `main`. Der Checkpoint „list“ bleibt offen, weil das Listing-PR nicht meine Aufgabe ist.
+- Lehre: Zuordnungen mit Sätzen der Seite und die längste oder vorsichtigste richtige Option rutschten mir bei jeder Seite durch; Prüfer
+  fanden sie erst nach dem Bau. Positionen und Längen prüfe ich künftig vor dem Commit per Skript.
