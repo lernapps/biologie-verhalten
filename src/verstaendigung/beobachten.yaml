@@ -1,0 +1,219 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Beobachten wie ein Verhaltensforscher
+description: "Ein Tier beobachten, erst beschreiben und dann deuten, und lesen, was Ohren, Haare, Rute und Haltung eines Hundes zeigen."
+competencies: [tierkommunikation]
+scope: |
+  Verhaltensforscher trennen die Beobachtung (was man sieht oder hört) von der Deutung (was es heißen könnte). Ein Tier sendet
+  ein Signal, ein anderes Tier empfängt es. Beim Hund zeigen Ohren, Haare im Nacken, Rute und Körperhaltung, wie er gestimmt
+  ist. Die Ohren sind beweglich und zeigen Aufmerksamkeit. Aufgestellte Haare machen größer. Die Rute ragt weit sichtbar
+  hinaus, hoch und steif wirkt groß und angespannt, tief und eingeklemmt macht klein. Wedeln zeigt vor allem Erregung. Gestreckte
+  Beine zeigen Sprungbereitschaft. Das Beobachtungsprotokoll hat drei Spalten: Beobachtung, Deutung, Signalart.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Frau Berg, die Lehrerin der Klasse 6b, bringt ihren Hund Mika mit. Jona, Selin und Mia sind Kinder aus der Klasse. Mika sagt nichts, und doch zeigt er allen, wie es ihm geht.
+          Wie schreibst du das auf, ohne ihm Wörter in den Mund zu legen? Nach dieser Seite kannst du **beschreiben**, was du an
+          einem Hund siehst, und das von deiner **Deutung** trennen. Du weißt, mit welchen Körperteilen ein Hund anderen etwas zeigt.
+  - type: section
+    id: einstieg
+    title: Erst genau hinsehen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Such dir ein Tier, das du in Ruhe ansehen kannst: einen Hund auf dem Gehweg, eine Taube, einen Vogel am Fenster.
+              Bleib weit weg, füttere es nicht und stör es nicht. Beobachte zwei Minuten und schreib auf, was du siehst.
+              Schreib nur auf, was man sehen oder hören kann.
+      - type: text
+        text: |
+          Die Klasse 6b sieht eine alte Zeichnung eines Hundes. Sie nennt ihn Mika, so wie Frau Bergs Hund. Der berühmte Forscher Charles Darwin hat sie 1872 in einem Buch gezeigt.
+          Schreib drei Sätze, die nur sagen, was du siehst.
+      - type: figure
+        image: images/hund-drohend.webp
+        alt: "Schwarz-weiße Zeichnung eines Hundes von der Seite. Er steht steif auf geraden Beinen, der Kopf ist gesenkt und nach vorn gerichtet, die Ohren stehen aufrecht, die Haare im Nacken sind gesträubt und die Rute steht steil nach oben."
+        caption: "Ein Hund, gezeichnet von Briton Riviere für Charles Darwin (1872)."
+        source: "Wikimedia Commons, File:Expression_of_the_Emotions_Figure_5.png (https://commons.wikimedia.org/wiki/File:Expression_of_the_Emotions_Figure_5.png); in Graustufen umgewandelt, verkleinert, als WebP gespeichert"
+        author: Briton Riviere (Zeichnung für Charles Darwin, 1872)
+        licence: gemeinfrei
+  - type: section
+    id: erklaerung
+    title: Beschreiben, deuten, Signale lesen
+    blocks:
+      - type: section
+        id: beschreiben-deuten
+        title: Beobachtung und Deutung
+        blocks:
+          - type: text
+            text: |
+              Verhaltensforscher schreiben auf, was sie **beobachten**, und getrennt davon, wie sie es **deuten**. „Die Rute steht
+              steil nach oben“ ist eine Beobachtung. „Der Hund droht“ ist eine Deutung. Bei einer Deutung irrst du dich leichter.
+              Darum kommt die Beobachtung zuerst. Dein Protokoll bekommt eine dritte Spalte, die **Signalart**: auf welchem Weg
+              ein Tier etwas zeigt, hier durch die Körperhaltung. Sagst du „Mika lächelt“, **vermenschlichst** du ihn.
+          - type: definition
+            term: Protokoll
+            explanation: Ein Protokoll ist eine Liste, in die Forschende aufschreiben, was sie beobachten, wie sie es deuten und auf welchem Weg das Tier etwas zeigt.
+          - type: definition
+            term: Signalart
+            explanation: Die Signalart sagt, auf welchem Weg ein Tier etwas zeigt, zum Beispiel durch Körperhaltung, Laut, Farbe, Duft oder Tanz.
+          - type: definition
+            term: Beobachtung
+            explanation: Eine Beobachtung sagt, was du siehst oder hörst, ohne zu erklären, warum.
+          - type: definition
+            term: Deutung
+            explanation: Eine Deutung sagt, was eine Beobachtung bedeuten könnte. Sie kann falsch sein.
+          - type: definition
+            term: vermenschlichen
+            explanation: Man vermenschlicht ein Tier, wenn man ihm Gefühle und Gedanken eines Menschen zuschreibt, die man nicht sehen kann.
+      - type: section
+        id: signale-hund
+        title: Was Ohren, Rute und Fell zeigen
+        blocks:
+          - type: text
+            text: |
+              Ein **Signal** ist etwas, das ein Tier zeigt und ein anderes wahrnimmt und versteht. Wer zeigt, ist der **Sender**, wer es wahrnimmt und versteht, der **Empfänger**. Bei Mikas Drohhaltung ist Mika der Sender und ein fremder Hund der Empfänger. Zu jedem Teil steht hier, wie es gebaut ist, wozu
+              es dient und warum:
+          - type: labelled-figure
+            image: images/hund-drohend.webp
+            alt: "Zeichnung des drohenden Hundes von der Seite. 1 Ohren, die beiden aufrechten Ohren oben am Kopf. 2 Haare im Nacken, die gesträubte Linie hinter dem Kopf. 3 Rute, die steil nach oben stehende Rute hinten. 4 Körperhaltung, der steife Körper auf geraden Beinen."
+            caption: "Vier Teile in der Zeichnung, mit denen der Hund etwas zeigt."
+            legend: true
+            labels:
+              - { marker: "1", x: 24, y: 18, text: Ohren }
+              - { marker: "2", x: 45, y: 22, text: Haare im Nacken }
+              - { marker: "3", x: 76, y: 14, text: Rute }
+              - { marker: "4", x: 50, y: 62, text: Körperhaltung }
+            source: "Wikimedia Commons, File:Expression_of_the_Emotions_Figure_5.png; in Graustufen umgewandelt, verkleinert"
+            author: Briton Riviere (Zeichnung für Charles Darwin, 1872)
+            licence: gemeinfrei
+          - type: text
+            text: |
+              - **Ohren:** Die Ohrmuschel, der sichtbare Teil des Ohres, sitzt auf Muskeln und lässt sich drehen. Dadurch fängt der Hund Geräusche aus einer
+                bestimmten Richtung auf. Weil das so ist, sieht ein anderer Hund an den Ohren, worauf Mika achtet: Stehen sie
+                nach vorn, achtet er auf etwas vor sich. Schwere Hängeohren richten sich nur wenig auf. Liegen sie flach am Kopf, ist der Kopf kleiner und das Ohr bei einem Streit weniger angreifbar. Der Hund ist dann oft unsicher und macht sich klein. Hunde legen die Ohren auch an, um zu beschwichtigen. Flache Ohren allein sagen darum noch nicht genug. Mehr dazu auf der nächsten Seite.
+              - **Haare im Nacken:** An jeder Haarwurzel sitzt ein kleiner Muskel. Zieht er sich zusammen, stellt sich das Haar
+                auf. Weil dann mehr Fell absteht, wirkt der Hund größer, als er ist. Ein Gegner traut sich dann weniger. Gesträubte Haare zeigen auch: Der Hund ist erregt. Auch die Katze
+                stellt das Fell auf und wölbt den Rücken, damit sie größer aussieht.
+              - **Rute:** Die Rute ist der Schwanz des Hundes. Sie ist die Verlängerung der Wirbelsäule und hat Muskeln. Weil sie hinten weit herausragt, sieht man sie schon von Weitem. Steht sie steif hoch, wirkt der Hund
+                groß und angespannt. Hängt sie tief oder ist sie eingeklemmt, macht er sich klein. Wedeln zeigt
+                vor allem, dass der Hund erregt, also aufgeregt, ist. Ob er sich freut oder angespannt ist, sagt erst die Haltung des ganzen Körpers.
+              - **Körperhaltung:** Muskeln halten Rumpf und Beine. Sind die Beine gestreckt und das Gewicht
+                vorn, kann er sich sofort abstoßen und loslaufen. Duckt er sich mit gebeugten Beinen nach unten, kann er nicht sofort
+                zuspringen. Auch der Blick gehört dazu: Ein starrer Blick auf den anderen zeigt Anspannung. Das sieht ein anderer Hund. Meist ist ein Hund unsicher oder ängstlich, wenn der ganze Körper tief ist. Halte dann Abstand. Beim Spielen senkt er nur den Vorderkörper, mehr dazu auf der nächsten Seite. Ist der Körper locker, ist der Hund weder auf Streit noch auf Flucht vorbereitet.
+          - type: definition
+            term: Signal
+            explanation: Ein Signal ist etwas, das ein Tier zeigt und ein anderes wahrnimmt und versteht.
+          - type: definition
+            term: Sender
+            explanation: Der Sender ist das Tier, das ein Signal zeigt.
+          - type: definition
+            term: Empfänger
+            explanation: Der Empfänger ist das Tier, das ein Signal wahrnimmt und versteht.
+          - type: note
+            title: "Das Protokoll der Klasse 6b, Zeile 1, zu Mikas Drohhaltung"
+            blocks:
+              - type: text
+                text: |
+                  - **Beobachtung:** Mika steht steif, die Rute steil hoch, die Haare im Nacken gesträubt.
+                  - **Deutung:** Mika droht und will größer wirken.
+                  - **Signalart:** Körperhaltung.
+          - type: note
+            title: Merke
+            blocks:
+              - type: text
+                text: Erst beschreiben, dann deuten. Ein Signal zeigt oft ein ganzer Hund, nicht ein einzelnes Körperteil. Das Wedeln allein sagt nicht, ob sich ein Hund freut.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: beschreibung-oder-deutung
+        text: Mia schreibt Sätze für das Protokoll. In welchem Satz steht nur eine Beobachtung?
+        options:
+          - text: Mika duckt sich tief auf den Boden, weil er Angst hat.
+            correct: false
+            info: Dass er sich duckt, kann man sehen. „Weil er Angst hat“ ist eine Deutung. Der Satz mischt beides.
+          - text: Mika wirkt vor dem Besucher nervös und zittert.
+            correct: false
+            info: Das Zittern kann man sehen. „Nervös“ ist eine Deutung, auch wenn das Wort kurz ist.
+          - text: Mika steht still, die Ohren zeigen nach vorn.
+            correct: true
+            info: Richtig. Stillstehen und Ohren nach vorn kann man sehen. Es steht keine Erklärung dabei.
+          - text: Mika wedelt mit der Rute und ist darum froh.
+            correct: false
+            info: Das Wedeln kann man sehen. „Darum froh“ ist eine Deutung, und eine unsichere dazu.
+        explanation: Eine Beobachtung nennt nur, was man sieht oder hört. Sobald ein Gefühl oder ein „weil“ vorkommt, ist ein Teil davon eine Deutung.
+      - type: single-choice
+        id: wedeln-vergleich
+        text: "Jona sieht zwei Hunde, die beide die Rute hoch tragen und wedeln. Hund A: Körper locker, Ohren entspannt, geht langsam auf Selin zu. Hund B: Körper steif, Blick starr, Ohren nach vorn. Welcher Satz ist am besten begründet?"
+        options:
+          - text: Hund A wirkt locker, Hund B angespannt, obwohl beide wedeln.
+            correct: true
+            info: Richtig. Wedeln zeigt nur Erregung. Körper, Blick und Ohren zeigen den Unterschied.
+          - text: Beide Hunde zeigen dasselbe, denn beide wedeln mit hoher Rute.
+            correct: false
+            info: Die Rute allein sagt wenig. Körper und Blick unterscheiden die beiden Hunde.
+          - text: Hund B freut sich mehr, denn er steht ruhig da und wedelt.
+            correct: false
+            info: Ruhig heißt hier steif, und das ist eine Anspannung. Ein lockerer Körper spricht eher für Entspannung.
+          - text: Hund A droht, denn er läuft auf Selin zu.
+            correct: false
+            info: Zum Drohen steht ein Hund steif, mit starrem Blick. Das passt zu Hund B, nicht zu Hund A.
+        explanation: Beide Hunde wedeln, das zeigt Erregung. Ob sie entspannt oder angespannt sind, sieht man an Körper, Blick und Ohren.
+      - type: single-choice
+        id: stummelschwanz
+        text: Manche Hunde haben von Geburt an nur einen kurzen Stummel statt einer Rute. Warum verstehen andere Hunde ihre Stimmung wahrscheinlich schlechter?
+        options:
+          - text: Ohne Rute fühlt der Hund keine Stimmung mehr.
+            correct: false
+            info: Ein Hund fühlt auch ohne Rute. Es fehlt nur ein Signal, das andere sehen.
+          - text: Der Stummel hat keine Muskeln und kann nicht wedeln.
+            correct: false
+            info: Auch ein Stummel bewegt sich. Er ist nur aus der Ferne schwer zu erkennen.
+          - text: Der Stummel zeigt Höhe und Schwung aus der Ferne kaum.
+            correct: true
+            info: Richtig. Eine lange Rute sieht man weit. Ein kurzer Stummel ist schwer zu erkennen.
+          - text: Der Stummel wedelt zu schnell, das erkennen andere Hunde nicht.
+            correct: false
+            info: Die Geschwindigkeit ist nicht das Problem. Der kurze Stummel ist aus der Ferne schwer zu erkennen.
+        explanation: Weil die Rute lang ist und hinten herausragt, sieht man ihre Höhe und ihren Schwung schon von Weitem. Ein kurzer Stummel zeigt das kaum.
+      - type: open-task
+        id: haare-erklaeren
+        task: "Jona sieht Mika im Gras. Die Haare im Nacken sind gesträubt, die Rute hängt locker, und Mika wedelt langsam. Droht er? Schreib in zwei Sätzen, was du sicher sagen kannst und was du noch beobachten müsstest."
+        points:
+          - text: "Sicher ist nur, dass die Haare gesträubt sind und Mika erregt ist. Mehr sagt das Fell allein nicht."
+            source: "/verstaendigung/beobachten/#erklaerung"
+          - text: "Rute und Wedeln sprechen eher gegen Drohen. Man müsste noch Körper und Ohren beobachten."
+            source: "/verstaendigung/beobachten/#erklaerung"
+        solution: |
+          Sicher kann ich sagen, dass Mika erregt ist, denn die Haare im Nacken sind aufgestellt. Ob er droht, weiß ich nicht:
+          Rute und Wedeln sprechen dagegen. Ich müsste noch Körperhaltung und Ohren beobachten.
+      - type: single-choice
+        id: schlappohren
+        text: Ein Hund hat lange, schwere Schlappohren. Welches Signal dieser Seite kann man bei ihm wahrscheinlich schlechter lesen, und warum?
+        options:
+          - text: Das Sträuben der Haare, denn lange Ohren liegen auf dem Nacken.
+            correct: false
+            info: Die Haare im Nacken kann man trotzdem sehen. Ohren verdecken sie nicht.
+          - text: Die Ohrstellung, denn lange Ohren richten sich kaum auf.
+            correct: true
+            info: Richtig. Hängende, schwere Ohren bewegen sich weniger sichtbar. Der Hund zeigt mehr mit Körper und Rute.
+          - text: Die Rute, denn Schlappohren verdecken sie von der Seite.
+            correct: false
+            info: Die Rute sitzt hinten und ragt heraus. Ohren verdecken sie nicht.
+          - text: Alle Signale, denn Schlappohren sind schlecht zum Hören.
+            correct: false
+            info: Schlappohren sind kein Zeichen für schlechtes Hören. Der Hund zeigt trotzdem viel mit Körper, Rute und Fell.
+        explanation: Die Ohren zeigen ihre Stellung nur, wenn sie sich gut bewegen lassen. Weil lange Ohren das kaum tun, sieht man hier weniger. Der Körper zeigt dann mehr.
+  - type: section
+    id: ausblick
+    title: Das Protokoll wird länger
+    blocks:
+      - type: text
+        text: |
+          Die Klasse 6b hat Mikas Haltung in ihr Protokoll geschrieben. Haltung ist nur ein Weg, auf dem Tiere etwas zeigen. Auf der nächsten Seite hilft ein zweiter Blick auf Hund und Haltung: Wann spielt Mika, wann begrüßt er jemanden, wann droht er?

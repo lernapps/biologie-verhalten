@@ -1,0 +1,161 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Spielen, begrüßen oder drohen?
+description: "Mehrere Signale eines Hundes zusammen deuten und eine Deutung offen halten, wenn die Beobachtungen nicht reichen."
+competencies: [tierkommunikation]
+scope: |
+  Ein einzelnes Signal reicht oft nicht für eine Deutung. Flache Ohren gibt es bei Unsicherheit und bei freundlicher
+  Begrüßung. Die Lefzen sind die Lippen, mit den Zähnen zeigt ein Hund seine Waffe. Die Spielverbeugung (Vorderkörper tief,
+  Hinterteil oben, lockere Rute) lädt zum Spielen ein. Eine Deutung bleibt offen, solange die Beobachtungen zwei Deutungen
+  erlauben. Darwin deutete 1872 eine Haltung als demütig und zugewandt, heute wird sie oft als Spielverbeugung gedeutet.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Mika begrüßt Selin, und kurz danach springt er auf Jonas Ball zu. Sieht das für andere Hunde gleich aus? Nach dieser Seite
+          kannst du erklären, warum ein einzelnes Signal oft nicht reicht, und du kannst eine Deutung offen lassen, wenn deine
+          Beobachtungen nicht genügen.
+  - type: section
+    id: einstieg
+    title: Noch einmal hinsehen
+    blocks:
+      - type: text
+        text: |
+          Darwins Zeichner hat noch einen Hund gezeichnet. Schreib wieder drei Sätze, die nur sagen, was du siehst.
+      - type: figure
+        image: images/hund-unterwuerfig.webp
+        alt: "Schwarz-weiße Zeichnung eines Hundes von der Seite. Die Vorderbeine liegen flach am Boden, der Hinterkörper ist hoch, der Kopf ist nach oben gestreckt, das Maul ist offen, die Ohren hängen und die Rute ist gebogen und hängt tief."
+        caption: "Noch eine Zeichnung von Briton Riviere für Darwin (1872)."
+        source: "Wikimedia Commons, File:Expression_of_the_Emotions_Figure_6.png (https://commons.wikimedia.org/wiki/File:Expression_of_the_Emotions_Figure_6.png); in Graustufen umgewandelt, verkleinert, als WebP gespeichert"
+        author: Briton Riviere (Zeichnung für Charles Darwin, 1872)
+        licence: gemeinfrei
+  - type: section
+    id: erklaerung
+    title: Ein Signal reicht nicht
+    blocks:
+      - type: text
+        text: |
+          Auf der letzten Seite hast du Ohren, Haare, Rute und Haltung gelesen. Hier kommen drei Dinge dazu: ein Teil des
+          Kopfes, eine Haltung, die gar nicht droht, und eine Frage, wie sicher du dir sein kannst.
+      - type: text
+        text: |
+          - **Maul:** Die Lefzen sind die Lippen des Hundes. Sie können sich zurückziehen, dann werden die Zähne sichtbar. Zähne
+            sind die Waffe des Hundes. Weil der andere das weiß, versteht er: Ich kann beißen. Zähne zu zeigen ist darum meist eine Drohung, auch ein ängstlicher Hund kann die Zähne zeigen. Beim Spielen ist das Maul nur locker offen, die Lefzen sind nicht hochgezogen.
+          - **Spielverbeugung:** Der Hund senkt den Vorderkörper tief, oft bleibt das Hinterteil oben, die Rute wedelt locker und das
+            Maul ist offen. Er hüpft oft hin und her. Weil er dabei locker und tief steht, wirkt er nicht bedrohlich,
+            und der andere versteht: Ich will spielen.
+          - **Ohren allein:** Flache Ohren gibt es bei einem Hund, der unsicher ist, und bei einem, der freundlich begrüßt. Der
+            Unterschied liegt im übrigen Körper: locker und weich wedelnd oder starr und eingeklemmt.
+      - type: note
+        title: "Das Protokoll der Klasse 6b, Zeilen 2 und 3"
+        blocks:
+          - type: text
+            text: |
+              - **Zeile 2, Beobachtung:** Mika hat den Vorderkörper tief, das Hinterteil oben, die Rute wedelt locker, das Maul ist offen.
+              - **Zeile 2, Deutung:** Mika fordert zum Spielen auf. **Signalart:** Körperhaltung.
+              - **Zeile 3, Beobachtung:** Mika hat die Ohren flach, den Körper locker und wedelt weit.
+              - **Zeile 3, Deutung:** Mika begrüßt freundlich. **Signalart:** Körperhaltung.
+      - type: definition
+        term: Spielverbeugung
+        explanation: Bei der Spielverbeugung senkt ein Hund den Vorderkörper, lässt das Hinterteil oben und lädt damit zum Spielen ein.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Ein Signal allein reicht oft nicht. Erst mehrere Beobachtungen zusammen machen eine Deutung sicherer. Reichen sie nicht, bleibt die Deutung offen. Bei einem fremden Hund: Abstand halten und eine erwachsene Person fragen."
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: open-task
+        id: zeichnung-beschreiben
+        task: "Sieh dir noch einmal die Zeichnung an. Schreib eine Protokollzeile: Was siehst du (Beobachtung)? Was könnte es heißen (Deutung)? Wie sicher bist du, und was müsstest du noch beobachten?"
+        points:
+          - text: "In der Beobachtung stehen nur sichtbare Dinge, zum Beispiel Vorderkörper tief, Hinterteil oben, Maul offen, Ohren hängen."
+            source: "/verstaendigung/spielen-oder-drohen/#erklaerung"
+          - text: "Die Deutung sagt, was es heißen könnte, zum Beispiel Spielaufforderung oder freundliche Haltung, und kein menschliches Gefühl wie „schämt sich“."
+            source: "/verstaendigung/spielen-oder-drohen/#erklaerung"
+          - text: "Es steht, dass die Deutung nicht ganz sicher ist und welche Beobachtung noch fehlt, zum Beispiel Rute, Körperspannung, Ohren."
+            source: "/verstaendigung/spielen-oder-drohen/#erklaerung"
+        solution: |
+          Beobachtung: Der Vorderkörper ist tief, das Hinterteil oben, das Maul offen, die Ohren hängen, der Kopf ist gereckt.
+          Deutung: Das könnte eine Aufforderung zum Spielen sein, ähnlich der Spielverbeugung. Darwin nannte diese Haltung 1872
+          „demütig und zugewandt“. Wir wissen nicht sicher, welche Deutung stimmt, denn wir sehen nur ein Bild. Wir müssten noch
+          die Rute und die Körperspannung beobachten. Signalart: Körperhaltung.
+      - type: single-choice
+        id: hund-zaun
+        text: "Jona sieht einen Hund mit flachen Ohren und locker wedelnder Rute. Sein Körper ist starr, der Blick geht fest auf Jona. Jona will hingehen. Was ist die beste Entscheidung?"
+        options:
+          - text: Hingehen, denn der Hund wedelt, also ist er freundlich.
+            correct: false
+            info: Wedeln zeigt Erregung. Der starre Körper und der feste Blick sprechen gegen Freundlichkeit.
+          - text: Stehen bleiben, denn die Signale widersprechen sich.
+            correct: true
+            info: Richtig. Wedeln zeigt Erregung. Der starre Körper und der Blick sprechen eher gegen Freundlichkeit. Jona hält Abstand und fragt eine erwachsene Person.
+          - text: Hingehen, denn flache Ohren zeigen eine freundliche Begrüßung.
+            correct: false
+            info: Flache Ohren gibt es bei Begrüßung und bei Unsicherheit. Sie reichen allein nicht für eine Entscheidung.
+          - text: Zurückweichen, denn ein starrer Körper heißt Drohen.
+            correct: false
+            info: Ein starrer Körper zeigt Anspannung, aber nicht sicher Drohen. Jona bleibt trotzdem besser stehen.
+        explanation: Wenn Signale sich widersprechen, ist die Deutung unsicher. Dann hält man Abstand, statt zu raten.
+      - type: single-choice
+        id: welche-beobachtung
+        text: Ein Hund hat die Ohren flach am Kopf. Mia fragt, ob der Hund unsicher ist oder freundlich begrüßt. Welche zweite Beobachtung hilft dir am meisten?
+        options:
+          - text: Wie alt der Hund ist und wie groß er ist.
+            correct: false
+            info: Das Alter sagt wenig über die Stimmung. Entscheidend sind Signale, die der Hund gerade zeigt.
+          - text: Welche Farbe sein Fell hat und wie lang es ist.
+            correct: false
+            info: Die Fellfarbe zeigt keine Stimmung. Sie ändert sich nicht, wenn der Hund unsicher oder froh ist.
+          - text: Ob sein Körper starr oder locker ist.
+            correct: true
+            info: Richtig. Ein lockerer Körper spricht für Begrüßung, ein starrer für Unsicherheit. Erst Ohren und Körper zusammen helfen.
+          - text: Ob er gerade atmet oder hechelt.
+            correct: false
+            info: Hecheln zeigt Erregung oder Hitze, trennt aber Begrüßung und Unsicherheit nicht. Der Körper tut es.
+        explanation: Flache Ohren gibt es bei Begrüßung und bei Unsicherheit. Erst eine zweite Beobachtung, wie Körperspannung, macht die Deutung sicherer.
+      - type: single-choice
+        id: langes-fell
+        text: Ein Hund hat so langes Fell vor dem Maul, dass man das Maul kaum sieht. Welches Signal dieser Seite ist bei ihm schwer zu lesen, und warum?
+        options:
+          - text: Das Zähnezeigen, denn das Fell verdeckt die Lefzen.
+            correct: true
+            info: Richtig. Das Zähnezeigen braucht freie Sicht auf die Lippen. Unter langem Fell sieht man es kaum.
+          - text: Die Spielverbeugung, denn man sieht seine Beine nicht.
+            correct: false
+            info: Die Spielverbeugung zeigt der ganze Körper. Langes Fell vor dem Maul verdeckt die Beine nicht.
+          - text: Die flachen Ohren, denn langes Fell macht den Hund taub.
+            correct: false
+            info: Fell vor dem Maul macht nicht taub. Die Ohren sind trotzdem zu sehen.
+          - text: Alles, denn ohne sichtbares Maul gibt es keine Signale.
+            correct: false
+            info: Ein Hund zeigt viel mit Körper, Ohren und Rute. Nur das Maul ist hier verdeckt.
+        explanation: Weil das Zähnezeigen nur wirkt, wenn man die Lefzen sieht, ist es unter langem Fell schwer zu erkennen. Körper, Ohren und Rute bleiben lesbar.
+      - type: matching
+        id: beobachtung-deutung
+        text: Ordne jeder Beobachtung die Deutung zu, die am besten dazu passt.
+        pairs:
+          - left: Mika senkt die Vorderbeine zum Boden, das Hinterteil bleibt oben, er springt zur Seite und wieder zurück
+            right: Mika fordert zum Spielen auf
+          - left: Ohren flach, Körper weich, Mika drückt sich an Selins Bein, die Rute wedelt tief
+            right: Mika begrüßt freundlich
+          - left: Ohren flach, Körper weder starr noch locker, das Foto ist verwackelt
+            right: Das reicht nicht für eine Deutung
+          - left: Rute steil hoch, Haare im Nacken gesträubt, Körper steif
+            right: Mika wirkt groß und droht
+        distractors:
+          - Mika schämt sich
+          - Mika ist wütend auf Selin
+        explanation: Zu jeder Deutung gehören mehrere Beobachtungen zusammen. Reichen sie nicht aus, bleibt die Deutung offen.
+  - type: section
+    id: ausblick
+    title: Vom Hund zu anderen Tieren
+    blocks:
+      - type: text
+        text: |
+          Mika zeigt viel mit seiner Haltung. Andere Tiere sind laut oder bunt. Auf der nächsten Seite beobachtet die Klasse 6b am
+          Teich eine Graugans und einen Stichling. Du übst weiter: erst beschreiben, dann deuten, und sagen, wie sicher du bist.

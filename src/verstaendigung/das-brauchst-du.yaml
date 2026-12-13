@@ -1,0 +1,33 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: biologie/wirbeltierklassen
+scope: |
+  Wiederholung der fünf Wirbeltierklassen (Fische, Lurche, Kriechtiere, Vögel, Säugetiere) mit Körperbedeckung, Atmung, Körpertemperatur
+  und Fortpflanzung. Die Honigbiene ist ein Insekt. Keine neuen Inhalte.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Du kannst die fünf Wirbeltierklassen an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung
+      unterscheiden und ein Tier einer Klasse zuordnen. In diesem Kapitel kommen ein Hund, eine Graugans und ein Stichling vor.
+      Honigbiene und Ameise sind Insekten und keine Wirbeltiere: Sie haben keine Wirbelsäule, sondern einen Panzer.
+  - type: text
+    text: |
+      - **Fische** (Stichling): Schuppen, atmen mit Kiemen, wechselwarm, legen Eier im Wasser.
+      - **Lurche** (Frosch): feuchte Haut, als Larve Kiemen, später Lungen, wechselwarm, legen Eier im Wasser.
+      - **Kriechtiere** (Eidechse): trockene Schuppen, Lungen, wechselwarm, legen Eier mit Schale an Land.
+      - **Vögel** (Graugans): Federn, Lungen, gleichwarm, legen Eier mit Hartschale.
+      - **Säugetiere** (Hund): Haare, Lungen, gleichwarm, bringen lebende Junge zur Welt und säugen sie.
+  - type: self-test
+    question: Ein Pinguin lebt im Wasser, kann nicht fliegen und hat einen Schnabel. Zu welcher Klasse gehört er?
+    options:
+      - text: Fische, weil er im Wasser lebt
+        correct: false
+        info: Fische haben Schuppen und atmen mit Kiemen. Ein Pinguin atmet mit Lungen und hat Federn.
+      - text: Säugetiere, weil er warm ist
+        correct: false
+        info: Auch Vögel sind gleichwarm. Säugetiere haben Haare und säugen ihre Jungen, ein Pinguin nicht.
+      - text: Vögel, weil er Federn hat
+        correct: true
+        info: Richtig. Federn und Eier mit Hartschale gehören zu den Vögeln, auch wenn ein Pinguin nicht fliegt.
+    right: Richtig, ein Pinguin ist ein Vogel.
+    wrong: Schau auf die Körperbedeckung und darauf, wie die Jungen zur Welt kommen. Wo ein Tier lebt, entscheidet nicht.

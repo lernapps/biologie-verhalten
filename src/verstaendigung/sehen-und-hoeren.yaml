@@ -1,0 +1,210 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Laute und Farben als Signale
+description: "Beschreiben, wie Graugans und Stichling mit Lauten, Haltung und Farbe etwas zeigen, und erklären, warum ein Signal zum Sinn des Empfängers passen muss."
+competencies: [tierkommunikation]
+scope: |
+  Ein Signal wirkt nur, wenn der Empfänger es mit einem Sinn wahrnehmen kann. Laute tragen weit, laufen um Hindernisse und
+  brauchen keine Sicht. Farben und Körperhaltung braucht freie Sicht. Die Graugans zeigt mit gestrecktem Hals und hohem Kopf
+  Wachsamkeit, sie ruft und zischt. Der Stichling bekommt in der Laichzeit eine rote Kehle und einen roten Bauch, das Männchen
+  verteidigt sein Revier und tanzt vor dem Weibchen. Eine Deutung bleibt offen, solange die Beobachtungen zwei Deutungen
+  zulassen. Die Tierkarte hat die Felder Klasse, Lebensraum, Fortpflanzung und Signale.
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Die Klasse 6b macht einen Ausflug an einen Teich. Sie bleibt weit weg und füttert nichts. Frau Berg fragt: Wie zeigt
+          eine Gans, dass sie etwas bemerkt hat? Und wie zeigt ein Fisch, dass ihm ein Stück Ufer gehört? Nach dieser Seite kannst du
+          erklären, warum ein Signal zu dem Sinn passen muss, mit dem der Empfänger es wahrnimmt.
+  - type: section
+    id: einstieg
+    title: Erst beschreiben
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Geh nach draußen und hör zwei Minuten still zu. Schreib auf, welche Tierlaute du hörst und wie oft. Bleib weit weg von
+              den Tieren und stör sie nicht.
+      - type: figure
+        image: images/graugans-drohend.webp
+        alt: "Eine Gans läuft auf die Kamera zu. Die Flügel sind weit nach oben gestreckt, der Schnabel ist offen und man sieht die rosa Zunge, der Kopf ist nach vorn gestreckt, der Körper ist schräg nach vorn geneigt."
+        caption: "Eine Gans läuft nach vorn. Frau Berg sagt: Schreibt nur auf, was ihr seht."
+        source: "iNaturalist-Beobachtung 107582628, https://www.inaturalist.org/observations/107582628; verkleinert, als WebP gespeichert; Lizenz laut GBIF-Medienangabe CC BY 4.0"
+        author: Alexis Lours
+        licence: CC-BY-4.0
+  - type: section
+    id: erklaerung
+    title: Wie Gänse und Fische etwas zeigen
+    blocks:
+      - type: section
+        id: laute
+        title: Laute und Haltung bei der Graugans
+        blocks:
+          - type: text
+            text: |
+              Ein **Laut** ist ein Signal für die Ohren. Schall breitet sich in alle Richtungen aus und läuft um Büsche und
+              Schilf herum. Darum hört man einen Ruf, auch wenn man den Rufer nicht sieht. Vögel haben Ohren: kleine Öffnungen
+              seitlich am Kopf, von Federn bedeckt. Weil Rufe weit tragen und keine Sicht brauchen, eignen sie sich zum Warnen.
+              Graugänse rufen, und der NABU schreibt: Eine Gans kann den ganzen Trupp warnen. Zu ihren Lauten gehören auch zischende. Auf dem Foto am Anfang sind der Schnabel offen und die Flügel hoch. Ob die Gans droht, ruft oder zischt, kann man dem Bild nicht ansehen.
+          - type: text
+            text: |
+              Eine **Haltung** ist ein Signal für die Augen. Auf dem Foto der Tierkarte stehen junge Gänse mit gestrecktem Hals und hoch gehobenem Kopf. Weil sie so weit sehen und
+              von den anderen gut gesehen werden, könnte das heißen: Sie achten auf etwas. Das ist nur eine Deutung. Ob sie wirklich
+              wachsam sind oder nur nach Futter schauen, sieht man dem Bild nicht an.
+          - type: note
+            title: "Die fertige Tierkarte der Graugans"
+            blocks:
+              - type: figure
+                image: images/graugans-schar.webp
+                alt: "Junge Graugänse stehen im hohen Gras zwischen weißen Blumen. Mehrere haben den Hals gestreckt und den Kopf hoch gehoben. Im Vordergrund liegt ein weißer Höckerschwan."
+                caption: "Junge Graugänse mit gestrecktem Hals, vorn ein Höckerschwan."
+                source: "iNaturalist-Beobachtung 375785886, https://www.inaturalist.org/observations/375785886; verkleinert, als WebP gespeichert; Lizenz laut GBIF-Medienangabe CC BY 4.0"
+                author: Dave
+                licence: CC-BY-4.0
+              - type: text
+                text: |
+                  - **Klasse:** Vögel
+                  - **Lebensraum:** Seen, Teiche, Ufer, Wiesen
+                  - **Fortpflanzung:** legt Eier mit Hartschale
+                  - **Signale:** kurze Rufe, Zischen, Hals gestreckt
+      - type: section
+        id: farben
+        title: Farbe und Tanz beim Stichling
+        blocks:
+          - type: text
+            text: |
+              Eine **Farbe** ist ein Signal für die Augen. Der Dreistachlige Stichling ist ein kleiner Fisch. In der Laichzeit, wenn Fische Eier legen, im
+              Frühjahr werden Kehle und Bauch des Männchens rot. Das Männchen verteidigt dann ein Stück Ufer, sein Revier.
+              Taucht ein Weibchen auf, schwimmt das Männchen im Zickzack vor ihm her. Weil Fische Augen haben, die Farben sehen,
+              können andere Stichlinge das Rot erkennen. Weil Farbe nur im Licht und in klarem Wasser gut zu sehen ist, braucht
+              dieses Signal freie Sicht.
+          - type: note
+            title: "Die fertige Tierkarte des Stichlings"
+            blocks:
+              - type: figure
+                image: images/stichling-maennchen.webp
+                alt: "Ein kleiner Fisch liegt in einer Hand. Kehle und Bauch sind leuchtend rot, der Rücken ist grünlich, das Auge ist türkis. Die Schwanzflosse ist durchscheinend."
+                caption: "Ein Stichlingsmännchen im Frühjahr, kurz von Forschenden gehalten. Kehle und Bauch sind rot."
+                source: "iNaturalist-Beobachtung 353702095, https://www.inaturalist.org/observations/353702095; zugeschnitten, verkleinert, als WebP gespeichert; Lizenz laut GBIF-Medienangabe CC BY 4.0"
+                author: Joshua O’Leary
+                licence: CC-BY-4.0
+              - type: text
+                text: |
+                  - **Klasse:** Fische
+                  - **Lebensraum:** flache Ufer von Teichen und Bächen
+                  - **Fortpflanzung:** legt Eier in ein Nest
+                  - **Signale:** rote Kehle, Zickzacktanz
+          - type: note
+            title: "Das Protokoll der Klasse 6b, Zeilen 4 bis 6"
+            blocks:
+              - type: text
+                text: |
+                  - **Zeile 4, Beobachtung:** Gänse stehen still, Hals gestreckt, Kopf hoch. **Deutung:** Sie achten vielleicht auf etwas, ob sie warnen, ist offen. **Signalart:** Körperhaltung.
+                  - **Zeile 5, Beobachtung:** Eine Gans hat den Schnabel offen und die Flügel hoch. **Deutung:** Sie droht, verteidigt sich oder ruft, das ist offen. **Signalart:** Körperhaltung, vielleicht Laut.
+                  - **Zeile 6, Beobachtung:** Ein Stichling hat im Frühjahr eine rote Kehle. **Deutung:** Er verteidigt ein Revier oder wirbt um ein Weibchen. **Signalart:** Farbe.
+          - type: definition
+            term: Revier
+            explanation: Ein Revier ist ein Stück Land oder Wasser, das ein Tier gegen andere seiner Art verteidigt.
+          - type: note
+            title: Merke
+            blocks:
+              - type: text
+                text: Ein Signal wirkt nur, wenn der Empfänger es mit einem seiner Sinne wahrnehmen kann. Laute brauchen keine Sicht, Farben und Haltung brauchen sie.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: single-choice
+        id: signal-schilf
+        text: Zwei Vögel leben im dichten Schilf. Sie sehen sich nur selten, brauchen aber ein Signal, um sich zu finden. Welches Signal passt besser?
+        options:
+          - text: Ein auffälliger bunter Fleck am Hals, den der andere sehen muss
+            correct: false
+            info: Im dichten Schilf versperren Halme die Sicht. Der Fleck würde meist nicht gesehen.
+          - text: Ein lauter, weit tragender Ruf, der durch die Halme dringt
+            correct: true
+            info: Richtig. Schall läuft um Halme herum. Der Partner hört den Ruf, auch wenn er den Rufer nicht sieht.
+          - text: Ein Tanz mit weit ausgebreiteten Flügeln vor dem Partner
+            correct: false
+            info: Auch ein Tanz braucht freie Sicht. Im Schilf sieht der Partner ihn nicht.
+          - text: Ein starker Duft, der nur im Dunkeln wirkt
+            correct: false
+            info: Ein Duft wirkt auch am Tag, er ist nicht an die Dunkelheit gebunden. Im Schilf trägt ihn der Wind nur langsam zum Partner.
+        explanation: Weil Schall um Hindernisse läuft und keine Sicht braucht, passt ein Ruf zum Leben im Schilf. Farben und Tänze brauchen freie Sicht.
+      - type: single-choice
+        id: stichling-truebe
+        text: Nach einem starken Regen ist das Wasser eines Teichs lehmig und trüb. Was passiert wahrscheinlich mit dem roten Bauch eines Stichlingsmännchens als Signal?
+        options:
+          - text: Das Männchen färbt sich blau, damit man es besser sieht.
+            correct: false
+            info: Ein Stichling ändert seine Farbe nicht nach dem Wetter. Das Rot gehört zur Laichzeit.
+          - text: Nichts ändert sich, weil die Farbe auf dem Fisch bleibt.
+            correct: false
+            info: Die Farbe bleibt, aber ein Signal gehört dem Sender und dem Empfänger. Wenn der Empfänger es nicht sieht, kommt es nicht an.
+          - text: Das Rot leuchtet im Trüben noch heller als im klaren Wasser.
+            correct: false
+            info: Im trüben Wasser wird Licht gestreut und geschluckt. Farben sieht man dort schlechter.
+          - text: Das Rot wirkt schwächer, denn man sieht es schlechter.
+            correct: true
+            info: Richtig. Ein Signal wirkt nur, wenn der Empfänger es wahrnehmen kann. Trübes Wasser schluckt Licht und Farbe.
+        explanation: Ob ein Signal wirkt, hängt vom Sender und vom Empfänger ab. Der Empfänger muss das Rot sehen können. Im trüben Wasser gelingt das schlechter.
+      - type: multiple-choice
+        id: sender-empfaenger
+        text: Ein Stichlingsmännchen zeigt im Frühjahr seine rote Kehle. Wer ist dabei der Empfänger, also wer versteht das Signal?
+        options:
+          - text: ein Weibchen in der Nähe, das Eier legen will
+            correct: true
+            info: "Richtig. Für ein Weibchen zeigt das Rot vermutlich: Hier ist ein Männchen in Laichstimmung. Ein Beweis dafür steht hier nicht."
+          - text: ein Fischreiher am Ufer, der den Fisch sieht
+            correct: false
+            info: Der Reiher sieht das Rot, aber er versteht kein Signal darin. Ein Empfänger ist, wer das Signal versteht.
+          - text: ein anderes Stichlingsmännchen im Revier
+            correct: true
+            info: "Richtig. Für ein Männchen heißt das Rot: Das Revier ist besetzt."
+          - text: das Nest im Sand
+            correct: false
+            info: Ein Nest nimmt nichts wahr. Ein Empfänger ist immer ein Tier.
+        explanation: Empfänger sind Tiere, die das Signal verstehen, hier vermutlich das Weibchen und sicher andere Männchen im Revier. Ein Tier, das nur zufällig hinsieht, ist kein Empfänger.
+      - type: open-task
+        id: gans-protokoll
+        task: "Sieh dir das Foto der Gans am Anfang der Seite noch einmal an. Schreib eine Protokollzeile: Was siehst du (Beobachtung)? Welche zwei Deutungen sind möglich? Was müsstest du noch beobachten, um sicher zu sein?"
+        points:
+          - text: "In der Beobachtung stehen nur sichtbare Dinge, zum Beispiel Schnabel offen, Flügel hoch, Kopf nach vorn gestreckt."
+            source: "/verstaendigung/sehen-und-hoeren/#erklaerung"
+          - text: "Es stehen zwei Deutungen, zum Beispiel droht oder verteidigt sich, und ruft oder warnt."
+            source: "/verstaendigung/sehen-und-hoeren/#erklaerung"
+          - text: "Es steht, was noch fehlt, zum Beispiel ein Laut, die Reaktion anderer Gänse oder die Situation davor."
+            source: "/verstaendigung/sehen-und-hoeren/#erklaerung"
+        solution: |
+          Beobachtung: Der Schnabel ist offen, die Flügel sind hoch, der Kopf ist nach vorn gestreckt, die Gans läuft nach vorn.
+          Deutung: Sie droht oder verteidigt sich, oder sie ruft laut. Zum Entscheiden müsste ich einen Laut hören, sehen, wie
+          andere Gänse reagieren, und wissen, was kurz davor geschah. Signalart: Körperhaltung und vielleicht Laut.
+      - type: single-choice
+        id: gans-wache
+        text: "Selin sieht eine Gans, die still dasteht, den Hals gestreckt und den Kopf hoch. Sie sagt: „Sie warnt die anderen.“ Wie beurteilst du das?"
+        options:
+          - text: Das stimmt, denn ein gestreckter Hals bedeutet Warnung an die Schar.
+            correct: false
+            info: Ein gestreckter Hals zeigt zuerst Aufmerksamkeit. Dass sie warnt, ist eine Deutung.
+          - text: Vielleicht, aber Gänse zeigen eher mit Lauten etwas als mit Haltung.
+            correct: false
+            info: Gänse zeigen auch mit Körperhaltung etwas. Beide Wege gibt es.
+          - text: Dazu lässt sich nichts sagen, denn Tiere kann man nicht deuten.
+            correct: false
+            info: Man kann Tiere deuten, wenn man genau beobachtet. Man muss nur sagen, wie sicher die Deutung ist.
+          - text: "Sicher ist: Sie ist aufmerksam. Ob sie warnt, zeigt die Schar."
+            correct: true
+            info: Richtig. Die Beobachtung ist sicher, die Deutung offen. Erst wenn andere Gänse reagieren, wird sie besser begründet.
+        explanation: Die Haltung zeigt Aufmerksamkeit. Ob sie eine Warnung ist, sieht man erst daran, wie die anderen Gänse reagieren.
+  - type: section
+    id: ausblick
+    title: Was Augen und Ohren nicht zeigen
+    blocks:
+      - type: text
+        text: |
+          Gänse rufen, Stichlinge leuchten. Auf dem Heimweg vom Teich schnüffelt Frau Bergs Hund Mika an einem Pfosten, und niemand sieht oder hört etwas.
+          Auf der nächsten Seite geht es um Düfte, die Mikas Nase und die Fühler einer Ameise wahrnehmen.
